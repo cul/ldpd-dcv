@@ -1,1 +1,5 @@
-//.keep
+/* Only adding the rule below so that our build process outputs this
+   otherwise blank scss file rather than skipping it. */
+.lcaaj-placeholder-rule {
+  display: block;
+}

@@ -86,6 +86,7 @@ namespace :dcv do
     task_stack.prepend('dcv:ci:docker_wrapper')
 
     duration = Benchmark.realtime do
+      ENV['CI'] = 'true'
       ENV['RAILS_ENV'] = 'test'
       Rails.env = ENV['RAILS_ENV']
 
