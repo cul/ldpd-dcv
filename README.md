@@ -1,24 +1,22 @@
-# README
+# DLC
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+The Digital Library Collections application at the Columbia University Libraries.
 
-Things you may want to cover:
+# Setup
 
-* Ruby version
+- `bundle install`
+- `npm install`
+- `npm run docker-setup`
+- `bundle exec rails db:migrate`
+- `bundle exec rails db:seed`
 
-* System dependencies
+# Running the app (for development)
 
-* Configuration
+First, start docker services (Solr, Redis, and Fedora): `npm run docker-development`
 
-* Database creation
+Then open two windows/tabs/panels:
 
-* Database initialization
+Terminal 1: `npm run start:dev` # Run the vite server
+Terminal 2: `rails s` # Run the rails server
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Then visit: `http://localhost:3000`

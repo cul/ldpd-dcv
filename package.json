@@ -2,7 +2,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start:dev": "./bin/vite dev"
+    "start:dev": "./bin/vite dev",
+    "docker-setup": "cp -n ./docker/templates/* ./docker/",
+    "docker-development-up": "docker compose -f docker/docker-compose.development.yml up -d",
+    "docker-development-stop": "docker compose -f docker/docker-compose.development.yml stop",
+    "docker-development-down": "docker compose -f docker/docker-compose.development.yml down",
+    "docker-test-up": "docker compose -f docker/docker-compose.test.yml up -d",
+    "docker-test-stop": "docker compose -f docker/docker-compose.test.yml stop",
+    "docker-test-down": "docker compose -f docker/docker-compose.test.yml down"
   },
   "devDependencies": {
     "vite": "^8.4.1",

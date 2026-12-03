@@ -8,7 +8,7 @@
 en:
   home:
     title: "Digital Library Collections"
-    no_subsites: "There are no collections yet."
+    no_subsites: "There are no subsites yet."
   language_switcher:
     label: "Language"
   subsites:

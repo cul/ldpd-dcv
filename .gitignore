@@ -43,3 +43,6 @@ node_modules
 # https://vite.dev/guide/env-and-mode.html#env-files
 *.local
 
+# Docker ignores (so these can be customized per-development-environment if needed)
+/docker/docker-compose.*.yml
+/docker/fedora.*.env
