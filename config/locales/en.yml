@@ -1,31 +1,24 @@
-# Files in the config/locales directory are used for internationalization and
-# are automatically loaded by Rails. If you want to use locales other than
-# English, add the necessary files in this directory.
-#
-# To use the locales, use `I18n.t`:
-#
-#     I18n.t "hello"
-#
-# In views, this is aliased to just `t`:
-#
-#     <%= t("hello") %>
-#
-# To use a different locale, set it with `I18n.locale`:
-#
-#     I18n.locale = :es
-#
-# This would use the information in config/locales/es.yml.
-#
-# To learn more about the API, please read the Rails Internationalization guide
-# at https://guides.rubyonrails.org/i18n.html.
+# UI strings. Add a file per language (e.g. es.yml, mr.yml) with the same keys to translate them;
+# any key missing in the requested locale falls back to English (see config/initializers/locales.rb).
 #
 # Be aware that YAML interprets the following case-insensitive strings as
 # booleans: `true`, `false`, `on`, `off`, `yes`, `no`. Therefore, these strings
-# must be quoted to be interpreted as strings. For example:
-#
-#     en:
-#       "yes": yup
-#       enabled: "ON"
+# must be quoted to be interpreted as strings.
 
 en:
-  hello: "Hello world"
+  home:
+    title: "Digital Library Collections"
+    no_subsites: "There are no collections yet."
+  language_switcher:
+    label: "Language"
+  subsites:
+    nav:
+      home: "Home"
+      search: "Search"
+    search:
+      title: "Search %{subsite}"
+      query_label: "Search terms"
+      submit: "Search"
+      filters_heading: "This search is limited to"
+      results_for: "Results for “%{query}”"
+      no_backend: "Search results are not available yet."

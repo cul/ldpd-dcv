@@ -1,0 +1,11 @@
+<%# locals: (records:) %>
+<%# Offers the languages that any of the given records have content in, plus the current one. %>
+<nav aria-label="<%= t('language_switcher.label') %>">
+  <% switcher_locales(*records).each do |locale| %>
+    <% if locale == I18n.locale.to_s %>
+      <strong lang="<%= locale %>"><%= language_name(locale) %></strong>
+    <% else %>
+      <%= link_to language_name(locale), path_for_locale(locale), lang: locale, hreflang: locale %>
+    <% end %>
+  <% end %>
+</nav>

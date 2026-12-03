@@ -1,6 +1,9 @@
 {
   "private": true,
   "type": "module",
+  "scripts": {
+    "start:dev": "./bin/vite dev"
+  },
   "devDependencies": {
     "vite": "^8.4.1",
     "vite-plugin-ruby": "^5.2.6"

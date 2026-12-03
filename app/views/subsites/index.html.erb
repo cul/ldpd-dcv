@@ -1,0 +1,17 @@
+<% content_for :title, t('home.title') %>
+<header>
+  <h1><%= t('home.title') %></h1>
+  <%= render 'shared/language_switcher', records: @subsites %>
+</header>
+
+<main>
+  <% if @subsites.any? %>
+    <ul>
+      <% @subsites.each do |subsite| %>
+        <li><%= link_to subsite.title, subsite_path(subsite) %></li>
+      <% end %>
+    </ul>
+  <% else %>
+    <p><%= t('home.no_subsites') %></p>
+  <% end %>
+</main>

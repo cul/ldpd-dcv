@@ -1,0 +1,29 @@
+<% content_for :title, t('subsites.search.title', subsite: @subsite.title) %>
+<%= render 'subsites/header', subsite: @subsite %>
+
+<main>
+  <h2><%= t('subsites.search.title', subsite: @subsite.title) %></h2>
+
+  <%= form_with url: subsite_search_path(@subsite), method: :get do |form| %>
+    <%= form.label :q, t('subsites.search.query_label') %>
+    <%= form.search_field :q, value: @query %>
+    <%= form.submit t('subsites.search.submit'), name: nil %>
+  <% end %>
+
+  <% if @search_filters.any? %>
+    <section>
+      <h3><%= t('subsites.search.filters_heading') %></h3>
+      <dl>
+        <% @search_filters.each do |field, values| %>
+          <dt><%= field %></dt>
+          <dd><%= values.to_sentence %></dd>
+        <% end %>
+      </dl>
+    </section>
+  <% end %>
+
+  <% if @query.present? %>
+    <h3><%= t('subsites.search.results_for', query: @query) %></h3>
+    <p><%= t('subsites.search.no_backend') %></p>
+  <% end %>
+</main>

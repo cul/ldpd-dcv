@@ -1,0 +1,23 @@
+# Each language's name written in that language, used by the language switcher.
+# Stored under :en only because the names don't depend on the current locale.
+# Codes missing here are displayed as the bare ISO 639-1 code.
+en:
+  language_names:
+    ar: "العربية"
+    bn: "বাংলা"
+    de: "Deutsch"
+    en: "English"
+    es: "Español"
+    fa: "فارسی"
+    fr: "Français"
+    he: "עברית"
+    hi: "हिन्दी"
+    it: "Italiano"
+    ja: "日本語"
+    ko: "한국어"
+    mr: "मराठी"
+    pt: "Português"
+    ru: "Русский"
+    ta: "தமிழ்"
+    ur: "اردو"
+    zh: "中文"

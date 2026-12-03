@@ -1,0 +1,17 @@
+es:
+  home:
+    title: "Colecciones de la Biblioteca Digital"
+    no_subsites: "Todavía no hay colecciones."
+  language_switcher:
+    label: "Idioma"
+  subsites:
+    nav:
+      home: "Inicio"
+      search: "Buscar"
+    search:
+      title: "Buscar en %{subsite}"
+      query_label: "Términos de búsqueda"
+      submit: "Buscar"
+      filters_heading: "Esta búsqueda se limita a"
+      results_for: "Resultados para «%{query}»"
+      no_backend: "Los resultados de búsqueda aún no están disponibles."

@@ -1,0 +1,8 @@
+<% content_for :title, "#{@page.title} | #{@subsite.title}" %>
+<%= render 'subsites/header', subsite: @subsite, page: @page %>
+
+<main>
+  <h2><%= @page.title %></h2>
+  <%# Page bodies are HTML authored by staff; sanitize strips scripts and other unsafe markup. %>
+  <%= sanitize @page.body %>
+</main>
