@@ -16,6 +16,17 @@
 				<li class="nav-item">
 					<a class="nav-link text-secondary" href="/services/askalibrarian.html">Ask a Librarian</a>
 				</li>
+				<% if user_signed_in? %>
+					<li class="nav-item d-flex align-items-center">
+						<span class="nav-link text-secondary pe-1"><%= current_user.uid %></span>
+						<%= button_to '(Log out)', destroy_user_session_path, method: :delete,
+						              form_class: 'd-flex', class: 'nav-link btn btn-link border-0 rounded-0 text-secondary ps-0' %>
+					</li>
+				<% else %>
+					<li class="nav-item">
+						<%= link_to 'Log in', new_user_session_path, class: 'nav-link text-secondary' %>
+					</li>
+				<% end %>
 				<%= render 'shared/language_switcher', locales: language_menu_locales %>
 			</ul>
 		</nav>
