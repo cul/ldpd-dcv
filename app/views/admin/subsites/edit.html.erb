@@ -1,0 +1,6 @@
+<% content_for :title, "Edit #{@subsite.key_in_database} | Admin" %>
+<main class="container py-4">
+  <p><%= link_to '← All subsites', admin_subsites_path %></p>
+  <h1 class="h2 mb-3">Edit subsite <code><%= @subsite.key_in_database %></code></h1>
+  <%= render 'form', subsite: @subsite %>
+</main>

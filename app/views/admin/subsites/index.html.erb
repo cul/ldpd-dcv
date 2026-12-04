@@ -1,0 +1,37 @@
+<% content_for :title, 'Subsites | Admin' %>
+<main class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h2 mb-0">Subsites</h1>
+    <%= link_to 'New subsite', new_admin_subsite_path, class: 'btn btn-primary' %>
+  </div>
+
+  <% if @subsites.any? %>
+    <table class="table align-middle">
+      <thead>
+        <tr>
+          <th scope="col">Key</th>
+          <th scope="col">Title (<%= I18n.default_locale %>)</th>
+          <th scope="col">Languages</th>
+          <th scope="col">Pages</th>
+          <th scope="col"><span class="visually-hidden">Actions</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @subsites.each do |subsite| %>
+          <tr>
+            <td><%= link_to subsite.key, admin_subsite_path(subsite) %></td>
+            <td><%= subsite.title(I18n.default_locale) %></td>
+            <td><%= subsite.supported_locales.join(', ') %></td>
+            <td><%= subsite.pages.size %></td>
+            <td class="text-end">
+              <%= link_to 'Edit', edit_admin_subsite_path(subsite), class: 'btn btn-sm btn-outline-secondary' %>
+              <%= link_to 'View site', subsite_path(subsite, locale: I18n.default_locale), class: 'btn btn-sm btn-outline-secondary' %>
+            </td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% else %>
+    <p>There are no subsites yet.</p>
+  <% end %>
+</main>

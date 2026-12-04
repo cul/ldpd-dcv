@@ -24,6 +24,12 @@ Rails.application.routes.draw do
     end
   end
 
+  # Admin section. Declared before the locale-less redirect below, which would otherwise catch /admin/subsites.
+  namespace :admin do
+    get '/', to: redirect('/admin/subsites')
+    resources :subsites, param: :subsite_key, constraints: { subsite_key: Subsite::KEY_PATTERN }
+  end
+
   # The home page, rendered in the default locale (default_locale in config/dlc.yml) since the url has none
   root to: 'subsites#index'
 

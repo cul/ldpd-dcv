@@ -329,6 +329,9 @@
             <div class="col-md-12">
                 <div id="main-flashes" class="">
                     <div class="flash_messages">
+                        <% flash.each do |type, message| %>
+                            <div class="alert <%= type.to_s == 'notice' ? 'alert-success' : 'alert-danger' %> mt-3" role="alert"><%= message %></div>
+                        <% end %>
                     </div>
                 </div>
             </div>

@@ -1,0 +1,80 @@
+<%# locals: (subsite:) %>
+<%# Use the key as saved, so a failed key change doesn't send the form to a url that doesn't exist. %>
+<% url = subsite.persisted? ? admin_subsite_path(subsite.key_in_database) : admin_subsites_path %>
+<%= form_with model: subsite, scope: :subsite, url: url do |form| %>
+  <% if subsite.errors.any? %>
+    <div class="alert alert-danger" role="alert">
+      <p class="mb-1">This subsite could not be saved:</p>
+      <ul class="mb-0">
+        <% subsite.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="mb-3">
+    <%= form.label :key, class: 'form-label' %>
+    <%= form.text_field :key, class: 'form-control', required: true, aria: { describedby: 'key-help' } %>
+    <div id="key-help" class="form-text">
+      Used in urls, e.g. /<%= I18n.default_locale %>/<strong>key</strong>. Lowercase letters and numbers, separated by - or _.
+      Changing it changes every url of this subsite.
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :supported_locales_text, 'Supported languages', class: 'form-label' %>
+    <%= form.text_field :supported_locales_text, class: 'form-control', aria: { describedby: 'locales-help' } %>
+    <div id="locales-help" class="form-text">
+      ISO 639-1 codes separated by spaces, e.g. "en es mr". Must include <%= I18n.default_locale %>.
+      Save to add translation fields for newly added languages.
+    </div>
+  </div>
+
+  <fieldset class="mb-3">
+    <legend class="h5">Title and description</legend>
+    <p class="form-text">Languages left blank fall back to <%= language_name(I18n.default_locale) %>.</p>
+    <% subsite.editable_locales.each do |locale| %>
+      <div class="card mb-2">
+        <div class="card-body">
+          <h3 class="h6 card-title"><%= language_name(locale) %> (<%= locale %>)</h3>
+          <div class="mb-2">
+            <%= label_tag "subsite_title_translations_#{locale}", 'Title', class: 'form-label' %>
+            <%= text_field_tag "subsite[title_translations][#{locale}]", subsite.title_translations[locale],
+                               id: "subsite_title_translations_#{locale}", class: 'form-control', lang: locale,
+                               required: locale == I18n.default_locale.to_s %>
+          </div>
+          <div>
+            <%= label_tag "subsite_description_translations_#{locale}", 'Description', class: 'form-label' %>
+            <%= text_area_tag "subsite[description_translations][#{locale}]", subsite.description_translations[locale],
+                              id: "subsite_description_translations_#{locale}", class: 'form-control', lang: locale, rows: 3 %>
+          </div>
+        </div>
+      </div>
+    <% end %>
+  </fieldset>
+
+  <% if subsite.persisted? %>
+    <div class="mb-3">
+      <%= form.label :home_page_id, 'Home page', class: 'form-label' %>
+      <%= form.collection_select :home_page_id, subsite.pages, :id, :slug,
+                                 { include_blank: 'Default (title and description)' },
+                                 class: 'form-select', aria: { describedby: 'home-page-help' } %>
+      <div id="home-page-help" class="form-text">The page shown at /<%= I18n.default_locale %>/<%= subsite.key_in_database %>.</div>
+    </div>
+  <% end %>
+
+  <div class="mb-3">
+    <%= form.label :search_filters_json, 'Search filters', class: 'form-label' %>
+    <%= form.text_area :search_filters_json, class: 'form-control font-monospace', rows: 6,
+                                             aria: { describedby: 'search-filters-help' } %>
+    <div id="search-filters-help" class="form-text">
+      JSON object of field names to lists of values applied to every search in this subsite,
+      e.g. <code>{ "collection": ["Maps"] }</code>.
+    </div>
+  </div>
+
+  <%= form.submit subsite.persisted? ? 'Save changes' : 'Create subsite', class: 'btn btn-primary' %>
+  <%= link_to 'Cancel', subsite.persisted? ? admin_subsite_path(subsite.key_in_database) : admin_subsites_path,
+              class: 'btn btn-link' %>
+<% end %>

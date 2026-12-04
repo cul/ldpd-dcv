@@ -1,0 +1,66 @@
+<% content_for :title, "#{@subsite.key} | Subsites | Admin" %>
+<main class="container py-4">
+  <p><%= link_to '← All subsites', admin_subsites_path %></p>
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h2 mb-0"><%= @subsite.title(I18n.default_locale) %> <small class="text-body-secondary">(<%= @subsite.key %>)</small></h1>
+    <div>
+      <%= link_to 'View site', subsite_path(@subsite, locale: I18n.default_locale), class: 'btn btn-outline-secondary' %>
+      <%= link_to 'Edit', edit_admin_subsite_path(@subsite), class: 'btn btn-primary' %>
+    </div>
+  </div>
+
+  <dl class="row">
+    <dt class="col-sm-3">Key</dt>
+    <dd class="col-sm-9"><code><%= @subsite.key %></code></dd>
+
+    <dt class="col-sm-3">Supported languages</dt>
+    <dd class="col-sm-9">
+      <% @subsite.supported_locales.each do |locale| %>
+        <%= link_to "#{language_name(locale)} (#{locale})", subsite_path(@subsite, locale: locale), class: 'me-2' %>
+      <% end %>
+    </dd>
+
+    <dt class="col-sm-3">Home page</dt>
+    <dd class="col-sm-9"><%= @subsite.home_page&.slug || 'Default (title and description)' %></dd>
+
+    <dt class="col-sm-3">Search filters</dt>
+    <dd class="col-sm-9"><pre class="mb-0"><%= @subsite.search_filters_json %></pre></dd>
+
+    <dt class="col-sm-3">Pages</dt>
+    <dd class="col-sm-9">
+      <% if @subsite.pages.any? %>
+        <ul class="list-unstyled mb-0">
+          <% @subsite.pages.each do |page| %>
+            <li><%= link_to page.slug, subsite_page_path(@subsite, page, locale: I18n.default_locale) %> — <%= page.title(I18n.default_locale) %></li>
+          <% end %>
+        </ul>
+      <% else %>
+        None
+      <% end %>
+    </dd>
+  </dl>
+
+  <h2 class="h4 mt-4">Translations</h2>
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Language</th>
+        <th scope="col">Title</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @subsite.editable_locales.each do |locale| %>
+        <tr>
+          <td><%= language_name(locale) %> (<%= locale %>)</td>
+          <td lang="<%= locale %>"><%= @subsite.title_translations[locale].presence || tag.em('Not translated', class: 'text-body-secondary') %></td>
+          <td lang="<%= locale %>"><%= @subsite.description_translations[locale].presence || tag.em('Not translated', class: 'text-body-secondary') %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+
+  <%= button_to 'Delete subsite', admin_subsite_path(@subsite), method: :delete, class: 'btn btn-outline-danger mt-3',
+                form: { onsubmit: "return confirm('Delete this subsite and all of its pages?')" } %>
+</main>

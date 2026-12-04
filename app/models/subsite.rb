@@ -37,6 +37,35 @@ class Subsite < ApplicationRecord
     pages.reject { |page| page.id == home_page_id }
   end
 
+  # Locales to show translation fields for when editing: the default locale first, then the
+  # supported locales, then any other locale that already has a translation.
+  def editable_locales
+    ([I18n.default_locale.to_s] + Array(supported_locales) +
+      title_translations.keys + description_translations.keys).uniq
+  end
+
+  # supported_locales as text for a form field, e.g. "en es mr". Accepts codes separated by spaces or commas.
+  def supported_locales_text
+    Array(supported_locales).join(' ')
+  end
+
+  def supported_locales_text=(text)
+    self.supported_locales = text.to_s.downcase.split(/[\s,]+/).compact_blank.uniq
+  end
+
+  # search_filters as JSON text for a form field. Invalid JSON is kept as typed and reported as a validation error.
+  def search_filters_json
+    @search_filters_json || JSON.pretty_generate(search_filters || {})
+  end
+
+  def search_filters_json=(json)
+    @search_filters_json = json
+    @search_filters_json_invalid = false
+    self.search_filters = json.blank? ? {} : JSON.parse(json)
+  rescue JSON::ParserError
+    @search_filters_json_invalid = true
+  end
+
   private
 
   def supported_locales_valid
@@ -63,6 +92,8 @@ class Subsite < ApplicationRecord
 
   # search_filters must be a hash of field name => array of string values.
   def search_filters_shape
+    return errors.add(:search_filters, 'is not valid JSON') if @search_filters_json_invalid
+
     valid = search_filters.is_a?(Hash) && search_filters.all? do |field, values|
       field.is_a?(String) && values.is_a?(Array) && values.all?(String)
     end
