@@ -14,7 +14,7 @@ Rails.application.routes.draw do
   # Every public page lives under a two-letter ISO 639-1 locale, e.g. /en/maps or /es/maps/search
   scope ':locale', constraints: { locale: Dlc::Locales::ROUTE_CONSTRAINT } do
     # Home page: links to every subsite
-    get '/', to: 'subsites#index', as: :home
+    get '/', to: 'pages#home', as: :home
 
     scope ':subsite_key', constraints: { subsite_key: Subsite::KEY_PATTERN } do
       get '/', to: 'subsites#show', as: :subsite
@@ -31,7 +31,7 @@ Rails.application.routes.draw do
   end
 
   # The home page, rendered in the default locale (default_locale in config/dlc.yml) since the url has none
-  root to: 'subsites#index'
+  root to: 'pages#home'
 
   # Other urls without a locale redirect to the same page in the default locale:
   # "/example" -> "/en/example", "/example/search?q=x" -> "/en/example/search?q=x"

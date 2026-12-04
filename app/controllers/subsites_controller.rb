@@ -1,13 +1,7 @@
 # frozen_string_literal: true
 
 class SubsitesController < ApplicationController
-  before_action :load_subsite, except: :index
-
-  # GET /:locale
-  def index
-    # Sorted by title in the current locale, since that's the text visitors see
-    @subsites = Subsite.all.sort_by { |subsite| subsite.title.to_s.downcase }
-  end
+  before_action :load_subsite
 
   # GET /:locale/:subsite_key
   # Renders the subsite's chosen home page if it has one, otherwise the default subsite home page.
