@@ -30,7 +30,7 @@ namespace :dcv do
 
     def running?
       status = `docker compose -f #{Rails.root.join(docker_compose_file_path)} ps`
-      status.split("n").count > 1
+      status.split("\n").count > 1
     end
 
     task setup_config_files: :environment do
