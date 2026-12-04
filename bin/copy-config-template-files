@@ -1,0 +1,24 @@
+#!/bin/bash
+
+for file in config/templates/*.template.yml; do
+  filename=$(basename "$file")
+  dest="config/${filename//.template.yml/.yml}"
+  if [ -f "$dest" ]; then
+    echo "File already exists (skipping): $dest"
+  else
+    cp "$file" "$dest"
+    echo "Created file at: $dest"
+  fi
+done
+
+for file in docker/templates/*.template*; do
+  [ -e "$file" ] || continue
+  filename=$(basename "$file")
+  dest="docker/${filename/.template/}"
+  if [ -f "$dest" ]; then
+    echo "File already exists (skipping): $dest"
+  else
+    cp "$file" "$dest"
+    echo "Created file at: $dest"
+  fi
+done

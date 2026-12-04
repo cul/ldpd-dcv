@@ -37,6 +37,16 @@
 /config/database.yml
 /config/dlc.yml
 
+# OS files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+\#*\#
+
 # Vite Ruby
 /public/vite*
 node_modules

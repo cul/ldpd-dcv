@@ -3,7 +3,6 @@
   "type": "module",
   "scripts": {
     "start:dev": "./bin/vite dev",
-    "docker-setup": "cp -n ./docker/templates/* ./docker/",
     "docker-development-up": "docker compose -f docker/docker-compose.development.yml up -d",
     "docker-development-stop": "docker compose -f docker/docker-compose.development.yml stop",
     "docker-development-down": "docker compose -f docker/docker-compose.development.yml down",
