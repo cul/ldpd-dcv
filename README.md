@@ -19,7 +19,7 @@ The Digital Library Collections application at the Columbia University Libraries
 
 First, start Docker on your computer.
 
-Then start the Docker Compose services for this application (Solr, Redis, and Fedora) by running: `npm run docker-development-start`
+Then start the Docker Compose services for this application (Solr, Redis, and Fedora) by running: `npm run docker-development-up`
 
 Then open two windows/tabs/panels:
 
