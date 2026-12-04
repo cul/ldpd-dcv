@@ -22,7 +22,7 @@
     </dd>
 
     <dt class="col-sm-3">Home page</dt>
-    <dd class="col-sm-9"><%= @subsite.home_page&.slug || 'Default (title and description)' %></dd>
+    <dd class="col-sm-9"><%= @subsite.home_page&.slug || 'None (show the search page)' %></dd>
 
     <dt class="col-sm-3">Search filters</dt>
     <dd class="col-sm-9"><pre class="mb-0"><%= @subsite.search_filters_json %></pre></dd>

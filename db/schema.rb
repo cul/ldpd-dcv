@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_03_050036) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_04_000001) do
   create_table "bookmarks", force: :cascade do |t|
     t.integer "user_id", null: false
     t.string "user_type"
@@ -39,6 +39,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_03_050036) do
     t.json "body_translations", default: {}, null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "layout", default: "standard", null: false
     t.index ["subsite_id", "slug"], name: "index_subsite_pages_on_subsite_id_and_slug", unique: true
     t.index ["subsite_id"], name: "index_subsite_pages_on_subsite_id"
   end

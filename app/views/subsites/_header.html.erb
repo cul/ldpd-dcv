@@ -1,12 +1,13 @@
 <%# locals: (subsite:) %>
 <header class="subsite-header">
-  <p><%= link_to t('home.title'), home_path %></p>
-  <h1><%= link_to subsite.title, subsite_path(subsite) %></h1>
-  <nav>
-    <%= link_to t('subsites.nav.home'), subsite_path(subsite) %>
+  <nav class="d-flex flex-row mb-3">
+    <%= link_to t('home.title'), home_path %> &nbsp;|&nbsp;
+    <%= link_to subsite.title, subsite_path(subsite) %> &nbsp;|&nbsp;
     <%= link_to t('subsites.nav.search'), subsite_search_path(subsite) %>
-    <% subsite.navigation_pages.each do |subsite_page| %>
-      <%= link_to subsite_page.title, subsite_page_path(subsite, subsite_page) %>
-    <% end %>
+    <div class="ms-auto">
+      <% subsite.navigation_pages.each do |subsite_page| %>
+        <%= link_to subsite_page.title, subsite_page_path(subsite, subsite_page) %>
+      <% end %>
+    </div>
   </nav>
 </header>

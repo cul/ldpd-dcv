@@ -1,29 +1,686 @@
 <% content_for :title, t('subsites.search.title', subsite: @subsite.title) %>
-<%= render 'subsites/header', subsite: @subsite %>
 
-<main>
-  <h2><%= t('subsites.search.title', subsite: @subsite.title) %></h2>
+<main role="main">
 
-  <%= form_with url: subsite_search_path(@subsite), method: :get do |form| %>
-    <%= form.label :q, t('subsites.search.query_label') %>
-    <%= form.search_field :q, value: @query %>
-    <%= form.submit t('subsites.search.submit'), name: nil %>
-  <% end %>
+    <section id="primary">
 
-  <% if @search_filters.any? %>
-    <section>
-      <h3><%= t('subsites.search.filters_heading') %></h3>
-      <dl>
-        <% @search_filters.each do |field, values| %>
-          <dt><%= field %></dt>
-          <dd><%= values.to_sentence %></dd>
-        <% end %>
-      </dl>
+        <div class="py-4 bg-body-light">
+            <div class="container">
+
+                <div class="py-4">
+                  <%= render 'subsites/header', subsite: @subsite %>
+                    <div class="row g-4">
+
+                        <div class="col-md-8 col-lg-9 order-last">
+                            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                <div class="flex-grow-1">
+                                    <h2 class="h4 mb-1">Search Results</h2>
+                                    <p class="small text-secondary mb-0">Showing 1–8 of 3,852 results</p>
+                                </div>
+                                <div class="d-flex align-items-center gap-2">
+                                    <select aria-label="Sort results by" id="sort-results"
+                                        class="form-select form-select-sm">
+                                        <option>Relevance</option>
+                                        <option>Title A–Z</option>
+                                        <option>Title Z–A</option>
+                                        <option>Date Newest</option>
+                                        <option>Date Oldest</option>
+                                    </select>
+                                </div>
+                                <div class="d-flex align-items-center gap-2">
+                                    <select aria-label="Number of results per page" id="sort-results"
+                                        class="form-select form-select-sm">
+                                        <option>20 per page</option>
+                                        <option>60 per page</option>
+                                        <option>9000 per page</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="py-3 mb-1 border-top">
+
+                                <article class="card mb-3">
+                                    <div class="row g-0">
+                                        <div class="col-4 col-sm-3 col-lg-2">
+                                            <div class="rounded-start border-end h-100 w-100">
+                                                <img src="https://library.columbia.edu/content/dam/locations/eastasian.jpg"
+                                                    alt="Lorem Ipsum Dolor Archive"
+                                                    class="w-100 h-100 object-fit-cover rounded-start">
+                                            </div>
+                                        </div>
+                                        <div class="col-8 col-sm-9 col-lg-10">
+                                            <div class="card-body">
+                                                <h2 class="h5 fw-light mb-3">
+                                                    <a href="#"
+                                                        class="link-underline link-underline-opacity-0 link-underline-opacity-100-hover">
+                                                        Lorem Ipsum Dolor Archive
+                                                    </a>
+                                                </h2>
+
+                                                <div class="row fw-light g-3">
+
+                                                    <div class="col-12 col-sm-4 col-md-3">
+
+                                                        <address class="text-break mb-0">
+
+                                                            <div>
+                                                                123 Lorem Hall<br>
+                                                                4321 Ipsum Ave.<br>
+                                                                New York, NY 10027
+                                                            </div>
+
+                                                            <div class="d-flex gap-1 mt-3">
+
+                                                                <a href="mailto:lorem@ipsum.dolor"
+                                                                    class="btn btn-outline-info btn-sm"
+                                                                    aria-label="Email the Lorem Ipsum Dolor Archive">
+                                                                    <span class="d-md-none d-lg-inline">Email </span>
+                                                                    <i class="fa-duotone fa-light fa-envelope-dot"
+                                                                        aria-hidden="true"></i>
+                                                                </a>
+
+                                                                <a href="tel:XXX-XXX-XXXX"
+                                                                    class="btn btn-outline-info btn-sm"
+                                                                    aria-label="Call the Lorem Ipsum Dolor Archive">
+                                                                    <span class="d-md-none d-lg-inline">Call </span>
+                                                                    <i class="fa-duotone fa-light fa-mobile"
+                                                                        aria-hidden="true"></i>
+                                                                </a>
+
+                                                            </div>
+
+                                                        </address>
+
+                                                    </div>
+
+                                                    <div class="col-12 col-sm">
+                                                        The Lorem Ipsum Dolor Archive sit amet consectetur adipiscing
+                                                        elit.
+                                                        Quisque faucibus ex sapien vitae pellentesque sem placerat.
+                                                        In id cursus mi pretium tellus duis convallis.
+                                                        Tempus leo eu aenean sed diam urna tempor.
+                                                        Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+
+                                <div id="appliedParams"
+                                    class="constraints-container d-flex flex-wrap align-items-center gap-2">
+
+                                    <h2 class="visually-hidden">Search Constraints</h2>
+
+                                    <a class="catalog_startOverLink btn btn-primary btn-md" href="/archives">
+                                        Start Over
+                                    </a>
+
+                                    <span class="constraints-label visually-hidden">
+                                        You searched for:
+                                    </span>
+
+                                    <span class="input-group input-group-md w-auto">
+                                        <span class="input-group-text text-secondary border-success bg-transparent">
+                                            highlight
+                                        </span>
+                                        <a class="btn btn-outline-success" href="#" title="Remove constraint"
+                                            aria-label="Remove constraint" data-bs-toggle="tooltip"
+                                            data-bs-placement="top" data-bs-title="Remove">
+                                            <i class="fa-sharp fa-solid fa-xmark" aria-hidden="true"></i>
+                                            <span class="visually-hidden">Remove constraint highlight</span>
+                                        </a>
+                                    </span>
+
+                                    <span class="input-group input-group-md w-auto">
+                                        <span class="input-group-text text-success border-success bg-transparent">
+                                            Repository: Lorem ipsum Dolor Archive
+                                        </span>
+                                        <a class="btn btn-outline-success" href="#" title="Remove constraint"
+                                            aria-label="Remove constraint" data-bs-toggle="tooltip"
+                                            data-bs-placement="top" data-bs-title="Remove">
+                                            <i class="fa-sharp fa-solid fa-xmark" aria-hidden="true"></i>
+                                            <span class="visually-hidden">Remove constraint Repository: Lorem ipsum
+                                                dolor</span>
+                                        </a>
+                                    </span>
+
+                                </div>
+                            </div>
+
+
+                            <article class="card mb-3">
+                                <div class="row g-0">
+                                    <div class="col-4 col-sm-3 col-lg-2">
+                                        <div class="rounded-start border-end h-100 w-100">
+                                            <a href="#"><img
+                                                    src="https://placehold.co/300/e9ecef/6c757d?text=Image+1+sq"
+                                                    class="w-100 h-100 object-fit-cover rounded-start"
+                                                    alt="Lorem ipsum"></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-8 col-sm-9 col-lg-10">
+                                        <div class="card-body">
+                                            <h2 class="h5"><a href="#" class="text-decoration-none">Lorem Ipsum Dolor
+                                                    Sit Amet</a></h2>
+                                            <p class="small text-secondary mb-2">
+                                                <i class="fa-solid fa-building-columns"></i>
+                                                <span class="blacklight-lib_collection_ssm"><a
+                                                        class="blacklight-lib_collection_ssm" href="#">Lorem Ipsum
+                                                        Institution</a></span>
+                                                &bull; <span class="blacklight-lib_date_textual_ssm">1924</span>
+                                            </p>
+                                            <p class="small mb-2">
+                                                <span
+                                                    class="blacklight-lib_name_ssm text-secondary visually-hidden">Name:</span>
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Aliqua, Magna</a>
+                                                    (Interviewer)</span>,
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Ipsum, Lorem</a>
+                                                    (Interviewee)</span>
+                                            </p>
+                                            <p>Lorem ipsum dolor sit amet, <mark>highlight</mark> adipiscing elit. Sed
+                                                do
+                                                eiusmod tempor incididunt.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card mb-3">
+                                <div class="row g-0">
+                                    <div class="col-4 col-sm-3 col-lg-2">
+                                        <div class="rounded-start border-end h-100 w-100">
+                                            <a href="#"><img
+                                                    src="https://placehold.co/300/e9ecef/6c757d?text=Image+2+sq"
+                                                    class="w-100 h-100 object-fit-cover rounded-start"
+                                                    alt="Lorem ipsum"></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-8 col-sm-9 col-lg-10">
+                                        <div class="card-body">
+                                            <h2 class="h5"><a href="#" class="text-decoration-none">Lorem Ipsum
+                                                    Consectetur
+                                                    Adipiscing <i class="fa-sharp fa-solid fa-trophy-star"></i></a>
+                                            </h2>
+                                            <p class="small text-secondary mb-2">
+                                                <i class="fa-solid fa-building-columns"></i>
+                                                <span class="blacklight-lib_collection_ssm"><a
+                                                        class="blacklight-lib_collection_ssm" href="#">Lorem Ipsum
+                                                        Archive</a></span>
+                                                &bull; <span class="blacklight-lib_date_textual_ssm">1956</span>
+                                            </p>
+                                            <p class="small mb-2">
+                                                <span
+                                                    class="blacklight-lib_name_ssm text-secondary visually-hidden">Name:</span>
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Aliqua, Magna</a>
+                                                    (Interviewer)</span>,
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Ipsum, Lorem</a>
+                                                    (Interviewee)</span>
+                                            </p>
+                                            <p class="mb-0">Ut enim ad minim veniam, quis nostrud <mark>highlight</mark>
+                                                ullamco laboris
+                                                nisi ut aliquip ex ea commodo.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card mb-3">
+                                <div class="row g-0">
+                                    <div class="col-4 col-sm-3 col-lg-2">
+                                        <div class="rounded-start border-end h-100 w-100">
+                                            <a href="#"><img
+                                                    src="https://placehold.co/300/e9ecef/6c757d?text=Image+3+sq"
+                                                    class="w-100 h-100 object-fit-cover rounded-start"
+                                                    alt="Lorem ipsum"></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-8 col-sm-9 col-lg-10">
+                                        <div class="card-body">
+                                            <h2 class="h5"><a href="#" class="text-decoration-none">Lorem
+                                                    <mark>Highlight</mark>
+                                                    Incididunt</a></h2>
+                                            <p class="small text-secondary mb-2">
+                                                <i class="fa-solid fa-building-columns"></i>
+                                                <span class="blacklight-lib_collection_ssm"><a
+                                                        class="blacklight-lib_collection_ssm" href="#">Lorem Ipsum
+                                                        Collection</a></span>
+                                                &bull; <span class="blacklight-lib_date_textual_ssm">1993</span>
+                                            </p>
+                                            <p class="small mb-2">
+                                                <span
+                                                    class="blacklight-lib_name_ssm text-secondary visually-hidden">Name:</span>
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Aliqua, Magna</a>
+                                                    (Interviewer)</span>,
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Ipsum, Lorem</a>
+                                                    (Interviewee)</span>
+                                            </p>
+                                            <p class="mb-0">Duis aute irure dolor in reprehenderit in voluptate velit
+                                                esse
+                                                <mark>highlight</mark> dolore
+                                                eu fugiat nulla pariatur.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card mb-3">
+                                <div class="row g-0">
+                                    <div class="col-4 col-sm-3 col-lg-2">
+                                        <div class="rounded-start border-end h-100 w-100">
+                                            <a href="#"><img
+                                                    src="https://placehold.co/300/e9ecef/6c757d?text=Image+4+sq"
+                                                    class="w-100 h-100 object-fit-cover rounded-start"
+                                                    alt="Lorem ipsum"></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-8 col-sm-9 col-lg-10">
+                                        <div class="card-body">
+                                            <h2 class="h5"><a href="#" class="text-decoration-none">Lorem Ipsum Dolor
+                                                    Magna</a></h2>
+                                            <p class="small text-secondary mb-2">
+                                                <i class="fa-solid fa-building-columns"></i>
+                                                <span class="blacklight-lib_collection_ssm"><a
+                                                        class="blacklight-lib_collection_ssm" href="#">Lorem Ipsum
+                                                        Library</a></span>
+                                                &bull; <span class="blacklight-lib_date_textual_ssm">1982</span>
+                                            </p>
+                                            <p class="small mb-2">
+                                                <span
+                                                    class="blacklight-lib_name_ssm text-secondary visually-hidden">Name:</span>
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Aliqua, Magna</a>
+                                                    (Interviewer)</span>,
+                                                <span class="blacklight-lib_name_ssm"><a href="#">Ipsum, Lorem</a>
+                                                    (Interviewee)</span>
+                                            </p>
+                                            <p>Excepteur sint <mark>highlight</mark> cupidatat non proident, sunt in
+                                                culpa
+                                                qui officia
+                                                deserunt mollit anim id est laborum.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <nav aria-label="Search results pages">
+                                <ul class="pagination justify-content-center">
+                                    <li class="page-item disabled"><a class="page-link">&laquo;</a></li>
+                                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">&raquo;</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                        <aside class="col-md-4 col-lg-3 order-first">
+                            <div class="p-3 border rounded">
+                                <div class="d-flex align-items-center justify-content-between">
+
+                                    <h3 class="fs-6 mb-0">Refine your search</h3>
+
+                                    <button class="btn d-md-none" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#sidebarFacets" aria-expanded="false"
+                                        aria-controls="sidebarFacets" aria-label="Toggle search filters">
+                                        <i class="fa-solid fa-bars sidebar-toggle-icon" aria-hidden="true"></i>
+                                    </button>
+
+                                </div>
+
+                                <div class="collapse d-md-block" id="sidebarFacets">
+
+                                    <hr>
+
+
+                                    <div class="facet mb-3">
+
+                                        <div class="facet-header d-flex align-items-center gap-2">
+
+                                            <button
+                                                class="btn btn-link facet-toggle text-decoration-none text-dark p-0 flex-grow-1 d-flex align-items-center justify-content-between"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#facet-content-00" aria-expanded="true"
+                                                aria-controls="facet-content-00">
+                                                Repository
+                                                <i class="fa-solid fa-chevron-right facet-chevron small ms-2"
+                                                    aria-hidden="true"></i>
+                                            </button>
+
+                                        </div>
+
+                                        <div id="facet-content-00" class="collapse show">
+
+                                            <ul class="list-unstyled mt-2 mb-0">
+
+                                                <li
+                                                    class="py-1 d-flex align-items-center justify-content-between gap-2">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <a href="#" class="text-decoration-none text-success">Lorem
+                                                            Ipsum
+                                                            Dolor Archive</a>
+                                                        <a href="#" class="text-success-emphasis"
+                                                            title="Remove constraint" aria-label="Remove constraint"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            data-bs-title="Remove">
+                                                            <i class="fa-regular fa-circle-xmark small"></i>
+                                                        </a>
+                                                    </div>
+                                                    <a href="#"
+                                                        class="text-success-emphasis text-decoration-none">3,852</a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+
+                                    <hr>
+
+                                    <div class="facet mb-3">
+
+                                        <div class="facet-header d-flex align-items-center gap-2">
+
+                                            <button
+                                                class="btn btn-link facet-toggle text-decoration-none text-dark p-0 flex-grow-1 d-flex align-items-center justify-content-between"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#facet-content-0" aria-expanded="true"
+                                                aria-controls="facet-content-0">
+                                                Name
+                                                <i class="fa-solid fa-chevron-right facet-chevron small ms-2"
+                                                    aria-hidden="true"></i>
+                                            </button>
+
+                                        </div>
+
+                                        <div id="facet-content-0" class="collapse show">
+
+                                            <ul class="list-unstyled mt-2 mb-0">
+
+                                                <li
+                                                    class="py-1 d-flex align-items-center justify-content-between gap-2">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <a href="#" class="text-decoration-none">Lorem ipsum dolor</a>
+                                                        <a href="#" class="text-secondary" title="More information"
+                                                            aria-label="More information" data-bs-toggle="tooltip"
+                                                            data-bs-placement="top" data-bs-title="More information">
+                                                            <i class="fa-solid fa-circle-info small"
+                                                                aria-hidden="true"></i>
+                                                        </a>
+                                                    </div>
+                                                    <a href="#" class="text-secondary text-decoration-none">3,852</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">161</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">147</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">18</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">8</a>
+                                                </li>
+
+                                                <li class="more_facets pt-2">
+                                                    <a href="#" data-bs-toggle="modal" data-bs-target="#moreFacetsModal"
+                                                        data-turbo="false">
+                                                        More <span class="visually-hidden">Lorem Ipsum</span> »
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+
+                                    <hr>
+
+                                    <div class="facet mb-3">
+
+                                        <div class="facet-header d-flex align-items-center gap-2">
+
+                                            <button
+                                                class="btn btn-link facet-toggle text-decoration-none text-dark p-0 flex-grow-1 d-flex align-items-center justify-content-between"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#facet-content-1" aria-expanded="true"
+                                                aria-controls="facet-content-1">
+                                                Format/Genre
+                                                <i class="fa-solid fa-chevron-right facet-chevron small ms-2"
+                                                    aria-hidden="true"></i>
+                                            </button>
+
+                                        </div>
+
+                                        <div id="facet-content-1" class="collapse show">
+
+                                            <ul class="list-unstyled mt-2 mb-0">
+
+                                                <li
+                                                    class="py-1 d-flex align-items-center justify-content-between gap-2">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <a href="#" class="text-decoration-none">Lorem ipsum dolor</a>
+                                                        <a href="#" class="text-secondary" title="More information"
+                                                            aria-label="More information" data-bs-toggle="tooltip"
+                                                            data-bs-placement="top" data-bs-title="More information">
+                                                            <i class="fa-solid fa-circle-info small"
+                                                                aria-hidden="true"></i>
+                                                        </a>
+                                                    </div>
+                                                    <a href="#" class="text-secondary text-decoration-none">1,312</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">212</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">161</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">23</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">7</a>
+                                                </li>
+
+                                                <li class="more_facets pt-2">
+                                                    <a href="#" data-bs-toggle="modal" data-bs-target="#moreFacetsModal"
+                                                        data-turbo="false">
+                                                        More <span class="visually-hidden">Lorem Ipsum</span> »
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+
+                                    <hr>
+                                    <div class="dropdown"> <a
+                                            class="d-flex align-items-center link-body-emphasis text-decoration-none dropdown-toggle"
+                                            href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> <i
+                                                class="fa-light fa-gear me-2"></i>
+                                            <span>Lorem</span></a>
+                                        <ul class="dropdown-menu shadow">
+                                            <li><a class="dropdown-item" href="#">Lorem...</a></li>
+                                            <li><a class="dropdown-item" href="#">Ipsum dolor</a></li>
+                                            <li><a class="dropdown-item" href="#">Sit</a></li>
+                                            <li>
+                                                <hr class="dropdown-divider">
+                                            </li>
+                                            <li><a class="dropdown-item" href="#">Amet consectetur</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </aside>
+
+                    </div>
+                </div>
+
+                <div class="modal fade" id="moreFacetsModal" tabindex="-1" aria-labelledby="moreFacetsModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-scrollable">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h2 class="modal-title fs-5" id="moreFacetsModalLabel">Lorem Ipsum</h2>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="py-2 border-bottom d-flex justify-content-between"><a href="#">Lorem
+                                            ipsum
+                                            dolor</a><span>3,852</span></li>
+                                    <li class="py-2 border-bottom d-flex justify-content-between"><a href="#">Lorem
+                                            ipsum
+                                            consectetur</a><span>1,825</span></li>
+                                    <li class="py-2 border-bottom d-flex justify-content-between"><a href="#">Lorem
+                                            ipsum
+                                            adipiscing</a><span>945</span></li>
+                                    <li class="py-2 border-bottom d-flex justify-content-between"><a href="#">Lorem
+                                            ipsum
+                                            tempor</a><span>720</span></li>
+                                    <li class="py-2 border-bottom d-flex justify-content-between"><a href="#">Lorem
+                                            ipsum
+                                            incididunt</a><span>415</span></li>
+                                    <li class="py-2 d-flex justify-content-between"><a href="#">Lorem ipsum
+                                            exercitation</a><span>280</span></li>
+                                </ul>
+                            </div>
+                            <div class="modal-footer d-flex justify-content-between">
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary"><i
+                                            class="fa-solid fa-chevron-left"></i> Previous</button>
+                                    <button type="button" class="btn btn-outline-secondary">Next <i
+                                            class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary">A–Z</button>
+                                    <button type="button" class="btn btn-outline-secondary">Numerical</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
     </section>
-  <% end %>
 
-  <% if @query.present? %>
-    <h3><%= t('subsites.search.results_for', query: @query) %></h3>
-    <p><%= t('subsites.search.no_backend') %></p>
-  <% end %>
+    <div class="modal fade" id="moreFacetsModal" tabindex="-1" aria-labelledby="moreFacetsModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="moreFacetsModalLabel">
+                        Lorem Ipsum
+                    </h2>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <ul class="list-unstyled mb-0">
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum dolor</a>
+                            <span class="text-secondary">3,852</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum dolor sit amet</a>
+                            <span class="text-secondary">2,450</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum consectetur</a>
+                            <span class="text-secondary">1,825</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum adipiscing</a>
+                            <span class="text-secondary">945</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum tempor</a>
+                            <span class="text-secondary">720</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum incididunt</a>
+                            <span class="text-secondary">415</span>
+                        </li>
+
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <a href="#">Lorem ipsum exercitation</a>
+                            <span class="text-secondary">280</span>
+                        </li>
+
+                        <li class="py-2 d-flex justify-content-between">
+                            <a href="#">Lorem ipsum ullamco</a>
+                            <span class="text-secondary">125</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="modal-footer d-flex flex-wrap justify-content-between">
+
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Facet pagination">
+                        <button type="button" class="btn btn-outline-secondary">
+                            <i class="fa-solid fa-chevron-left me-1" aria-hidden="true"></i>
+                            Previous
+                        </button>
+
+                        <button type="button" class="btn btn-outline-secondary">
+                            Next
+                            <i class="fa-solid fa-chevron-right ms-1" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Sort facets">
+                        <button type="button" class="btn btn-outline-secondary">
+                            A–Z
+                        </button>
+
+                        <button type="button" class="btn btn-outline-secondary">
+                            Numerical
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
 </main>

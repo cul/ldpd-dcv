@@ -4,12 +4,15 @@ class SubsitesController < ApplicationController
   before_action :load_subsite
 
   # GET /:locale/:subsite_key
-  # Renders the subsite's chosen home page if it has one, otherwise the default subsite home page.
+  # Renders the subsite's chosen home page if it has one, otherwise its search page.
   def show
-    return if @subsite.home_page.nil?
-
-    @page = @subsite.home_page
-    render :page
+    if @subsite.home_page
+      @page = @subsite.home_page
+      render_page
+    else
+      search
+      render :search
+    end
   end
 
   # GET /:locale/:subsite_key/search
@@ -23,10 +26,17 @@ class SubsitesController < ApplicationController
   def page
     @page = @subsite.pages.find_by!(slug: params[:slug])
     # Serve the home page at a single url. Not a permanent redirect, since the home page can change.
-    redirect_to subsite_path(@subsite) if @page.home_page?
+    return redirect_to subsite_path(@subsite) if @page.home_page?
+
+    render_page
   end
 
   private
+
+  # Renders @page with the view for its layout: app/views/subsites/layouts/#{layout}
+  def render_page
+    render "subsites/layouts/#{@page.layout}"
+  end
 
   # A subsite's pages offer that subsite's languages; the site home page offers every subsite's languages.
   def language_menu_locales

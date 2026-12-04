@@ -8,6 +8,12 @@ class SubsitePage < ApplicationRecord
 
   translates :title, :body
 
+  # The page renders with app/views/subsites/layouts/#{layout}:
+  #   standard     - a simple full-width page
+  #   subsite_home - a wide image header and a small right-hand sidebar
+  # Methods are prefixed (layout_standard?, SubsitePage.layout_subsite_home) to keep the names unambiguous.
+  enum :layout, { standard: 'standard', subsite_home: 'subsite_home' }, default: :standard, prefix: true, validate: true
+
   belongs_to :subsite, inverse_of: :pages
 
   validates :slug, presence: true,

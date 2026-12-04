@@ -14,7 +14,7 @@ class Subsite < ApplicationRecord
   attribute :supported_locales, default: -> { [I18n.default_locale.to_s] }
 
   has_many :pages, -> { order(:slug) }, class_name: 'SubsitePage', dependent: :destroy, inverse_of: :subsite
-  # Optional page rendered at /:locale/:subsite_key in place of the default subsite home page.
+  # Optional page rendered at /:locale/:subsite_key. Without one, the subsite's search page is rendered there.
   belongs_to :home_page, class_name: 'SubsitePage', optional: true
 
   validates :key, presence: true, uniqueness: true, format: { with: KEY_FORMAT }

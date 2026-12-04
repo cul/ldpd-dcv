@@ -1,0 +1,97 @@
+<%# Layout for SubsitePages with layout: standard. A simple full-width page. %>
+<% content_for :title, "#{@page.title} | #{@subsite.title}" %>
+
+<main role="main">
+
+    <section id="primary">
+
+        <div id="dlc-hero" class="dlc-hero"></div>
+
+        <div class="py-2 bg-body-light">
+            <div class="container">
+
+                <div class="py-4">
+
+                  <%= render 'subsites/header', subsite: @subsite %>
+
+                    <div class="row justify-content-center gap-2">
+
+                        <div class="col-md-8 col-xl-7 order-last order-md-first px-md-4">
+
+                            <header>
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                    <div class="flex-grow-1">
+                                        <h2 class="h3 mb-1"><%= @page.title %></h2>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <button type="button" class="btn btn-sm btn-outline-primary"
+                                            aria-label="This button's accessible name"><i
+                                                class="fa-light fa-tree"></i></button>
+                                        <button type="button" class="btn btn-sm btn-outline-dark"
+                                            aria-label="This button's accessible name"><i
+                                                class="fa-solid fa-books"></i></button>
+                                    </div>
+                                </div>
+                            </header>
+                            <hr>
+                            <article class="mb-3">
+                                <div class="row g-0">
+                                    <div class="col">
+                                        <%= render 'subsites/page_content', page: @page %>
+                                    </div>
+                                </div>
+                            </article>
+
+
+
+                        </div>
+
+                        <aside class="col-md-3 col-xl-2 p-2 mb-4 order-first order-md-last align-self-start">
+
+                            <div class="d-flex align-items-center justify-content-center gap-2">
+
+                                <h3 class="d-md-none fs-6 mb-0">Table of Contents</h3>
+                                <button class="btn btn-sm btn-outline-secondary d-md-none" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#sidebarContent" aria-expanded="false"
+                                    aria-controls="sidebarContent"
+                                    aria-label="Toggle table of contents and related pages">
+                                    <i class="fa-solid fa-bars sidebar-toggle-icon" aria-hidden="true"></i>
+                                </button>
+                            </div>
+
+                            <div class="collapse d-md-block px-md-4 px-lg-0" id="sidebarContent">
+                                <section>
+                                    <h3 class="h6">On this page</h3>
+                                    <ul class="list-unstyled">
+                                        <li><a href="#about">About</a></li>
+                                        <li><a href="#blockquotes">Blockquotes</a></li>
+                                        <li><a href="#example-lists">Example Lists</a></li>
+                                        <li><a href="#inline-elements">Inline-elements</a></li>
+                                    </ul>
+                                </section>
+                                <section>
+                                    <h3 class="h6">Related pages</h3>
+                                    <ul class="list-unstyled">
+                                        <li><a href="#">Related article one</a></li>
+                                        <li><a href="#">Related article two</a>
+                                            <ul>
+                                                <li> <a href="#">Lorem ipsum </a> </li>
+                                                <li> <a href="#">Dolor sit amet </a> </li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="#">Related article three</a></li>
+                                    </ul>
+                                </section>
+                            </div>
+
+                        </aside>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+</main>

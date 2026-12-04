@@ -58,7 +58,7 @@
     <div class="mb-3">
       <%= form.label :home_page_id, 'Home page', class: 'form-label' %>
       <%= form.collection_select :home_page_id, subsite.pages, :id, :slug,
-                                 { include_blank: 'Default (title and description)' },
+                                 { include_blank: 'None (show the search page)' },
                                  class: 'form-select', aria: { describedby: 'home-page-help' } %>
       <div id="home-page-help" class="form-text">The page shown at /<%= I18n.default_locale %>/<%= subsite.key_in_database %>.</div>
     </div>

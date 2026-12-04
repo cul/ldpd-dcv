@@ -1,0 +1,14 @@
+<% if @subsite.present? %>
+  <%= form_with url: subsite_search_path(@subsite), method: :get, data: {id: 'hero-search-form'}, class: 'd-flex mb-2 justify-content-between position-relative', html: {role: 'search'} do |form| %>
+      <%= form.search_field :q, value: @query, required: true, autofocus: true, tabindex: 0,
+                                class: 'py-2 w-100 form-control border-primary fs-5 tt-input rounded-pill',
+                                placeholder: "\u{1F50D} " + t('subsites.search.title', subsite: @subsite&.title || collections_subsite&.title || '') + '…',
+                                aria: { label: 'Search CLIO & the Libraries' }, data: { id: 'quicksearch' } %>
+      <%= form.button type: 'reset', name: nil, title: 'Clear the query', class: 'btn btn-link fs-5',
+                      style: 'position:absolute;right:0.3em;', aria: { label: 'Clear the query' } do %>
+        <i class="fal fa-times"></i>
+      <% end %>
+
+    <%= form.submit t('subsites.search.submit'), name: nil, class: 'd-none' %>
+  <% end %>
+<% end %>

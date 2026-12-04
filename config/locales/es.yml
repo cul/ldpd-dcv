@@ -15,3 +15,7 @@ es:
       filters_heading: "Esta búsqueda se limita a"
       results_for: "Resultados para «%{query}»"
       no_backend: "Los resultados de búsqueda aún no están disponibles."
+    sidebar:
+      label: "Acerca de esta colección"
+      search_heading: "Buscar en esta colección"
+      pages_heading: "Más sobre esta colección"

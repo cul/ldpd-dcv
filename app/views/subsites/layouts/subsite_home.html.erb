@@ -1,0 +1,274 @@
+<%# Layout for SubsitePages with layout: subsite_home. A wide image header, then the page content %>
+<%# beside a small right-hand sidebar. %>
+<% content_for :title, "#{@page.title} | #{@subsite.title}" %>
+
+<main role="main">
+
+    <section id="primary">
+
+        <div id="dlc-hero" class="dlc-hero"></div>
+
+        <div class="py-2 bg-body-light">
+            <div class="container">
+
+                <div class="py-4">
+
+                  <%= render 'subsites/header', subsite: @subsite %>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-8 px-md-4">
+
+                            <header>
+                                <hr />
+
+
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                    <div class="flex-grow-1">
+                                        <h2 class="display-5 mb-1"><%= @page.title %></h2>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <button type="button" class="btn btn-sm btn-outline-primary"
+                                            aria-label="This button's accessible name"><i
+                                                class="fa-light fa-tree"></i></button>
+                                        <button type="button" class="btn btn-sm btn-outline-dark"
+                                            aria-label="This button's accessible name"><i
+                                                class="fa-solid fa-books"></i></button>
+                                    </div>
+                                </div>
+                            </header>
+                            <hr>
+                            <article class="mb-3">
+                                <div class="row g-0">
+                                    <div class="col">
+                                        <%= render 'subsites/page_content', page: @page %>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+                        <aside class="col-md-4 p-2 border rounded align-self-start">
+                            <div class="thumbnails">
+                                <div class="">
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#fullscreenModal"
+                                        aria-label="Look closer in the Viewer"><img alt=""
+                                            src="https://triclops.library.columbia.edu/iiif/2/standard/cul:3n5tb2rc1f/full/768,/0/default.jpg"
+                                            class="img-fluid"></a>
+                                    <div class="py-2 d-flex justify-content-between">
+                                        <button type="button"
+                                            class="btn btn-sm text-success-emphasis bg-success-subtle rounded-pill border-success-subtle"
+                                            data-bs-toggle="modal" data-bs-target="#fullscreenModal">Look closer <i
+                                                class="fa-duotone fa-solid fa-expand-wide"></i></button>
+                                        <button type="button" class="btn btn-sm btn-outline-info text-info-emphasis"
+                                            data-bs-toggle="modal" data-bs-target="#downloadModal">Browse All <i
+                                                class="fa-light fa-telescope"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="row row-cols-3 g-1 d-none">
+                                    <div class="col">
+                                        <img alt="" role="presentation" class="img-thumbnail"
+                                            src="https://triclops.library.columbia.edu/iiif/2/featured/cul:1ns1rn8pwt/full/!256,256/0/default.jpg"><span
+                                            class="mui-1aq2yar-IIIFThumbnail-label small">Lorem 1</span>
+                                    </div>
+                                    <div class="col">
+                                        <img alt="" role="presentation" class="img-thumbnail"
+                                            src="https://triclops.library.columbia.edu/iiif/2/featured/cul:05qfttdzcb/full/!256,256/0/default.jpg"><span
+                                            class="mui-1aq2yar-IIIFThumbnail-label small">Lorem 2</span>
+                                    </div>
+                                    <div class="col">
+                                        <img alt="" role="presentation" class="img-thumbnail"
+                                            src="https://triclops.library.columbia.edu/iiif/2/featured/cul:2ngf1vhj1b/full/!256,256/0/default.jpg"><span
+                                            class="mui-1aq2yar-IIIFThumbnail-label small">Lorem 3</span>
+                                    </div>
+                                </div>
+
+                                <div class="px-2 collapse d-md-block" id="sidebarFacets">
+
+                                    <hr>
+
+                                    <div class="facet mb-3">
+
+                                        <div class="facet-header d-flex align-items-center gap-2">
+
+                                            <button
+                                                class="btn btn-link facet-toggle text-decoration-none text-dark p-0 flex-grow-1 d-flex align-items-center justify-content-between"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#facet-content-0" aria-expanded="false"
+                                                aria-controls="facet-content-0">
+                                                Lorem
+                                                <i class="fa-solid fa-chevron-right facet-chevron small ms-2"
+                                                    aria-hidden="true"></i>
+                                            </button>
+
+                                        </div>
+
+                                        <div id="facet-content-0" class="collapse">
+
+                                            <ul class="list-unstyled mt-2 mb-0">
+
+                                                <li
+                                                    class="py-1 d-flex align-items-center justify-content-between gap-2">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <a href="#" class="text-decoration-none">Lorem ipsum dolor</a>
+                                                        <a href="#" class="text-secondary" title="More information"
+                                                            aria-label="More information" data-bs-toggle="tooltip"
+                                                            data-bs-placement="top" data-bs-title="Tooltip on top">
+                                                            <i class="fa-solid fa-circle-info small"
+                                                                aria-hidden="true"></i>
+                                                        </a>
+                                                    </div>
+                                                    <a href="#" class="text-secondary text-decoration-none">3,852</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">161</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">147</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">18</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">8</a>
+                                                </li>
+
+                                                <li class="more_facets pt-2">
+                                                    <a href="#" data-bs-toggle="modal" data-bs-target="#moreFacetsModal"
+                                                        data-turbo="false">
+                                                        More <span class="visually-hidden">Lorem Ipsum</span> »
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+
+                                    <hr>
+
+                                    <div class="facet mb-3">
+
+                                        <div class="facet-header d-flex align-items-center gap-2">
+
+                                            <button
+                                                class="btn btn-link facet-toggle text-decoration-none text-dark p-0 flex-grow-1 d-flex align-items-center justify-content-between"
+                                                type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#facet-content-1" aria-expanded="false"
+                                                aria-controls="facet-content-1">
+                                                Ipsum/Dolor
+                                                <i class="fa-solid fa-chevron-right facet-chevron small ms-2"
+                                                    aria-hidden="true"></i>
+                                            </button>
+
+                                        </div>
+
+                                        <div id="facet-content-1" class="collapse">
+
+                                            <ul class="list-unstyled mt-2 mb-0">
+
+                                                <li
+                                                    class="py-1 d-flex align-items-center justify-content-between gap-2">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <a href="#" class="text-decoration-none">Lorem ipsum dolor</a>
+                                                        <a href="#" class="text-secondary" title="More information"
+                                                            aria-label="More information">
+                                                            <i class="fa-solid fa-circle-info small"
+                                                                aria-hidden="true"></i>
+                                                        </a>
+                                                    </div>
+                                                    <a href="#" class="text-secondary text-decoration-none">1,312</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">212</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">161</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">23</a>
+                                                </li>
+
+                                                <li class="py-1 d-flex justify-content-between gap-2">
+                                                    <a href="#" class="text-decoration-none">Lorem ipsum dolor sit
+                                                        amet</a>
+                                                    <a href="#" class="text-secondary text-decoration-none">7</a>
+                                                </li>
+
+                                                <li class="more_facets pt-2">
+                                                    <a href="#" data-bs-toggle="modal" data-bs-target="#moreFacetsModal"
+                                                        data-turbo="false">
+                                                        More <span class="visually-hidden">Lorem Ipsum</span> »
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+                        </aside>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <div class="modal fade" id="fullscreenModal" tabindex="-1" aria-labelledby="fullscreenModal" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="moreFacetsModalLabel">
+                        Lorem Ipsum fullscreenModal modal-header!
+                    </h2>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img alt="" src="../assets/dlc-1332-mirador_viewer.gif" class="img-fluid mh-100 mx-auto">
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <p>Useful fullscreenModal footer stuff can go here</p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</main>
+

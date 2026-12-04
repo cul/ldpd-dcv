@@ -22,3 +22,7 @@ en:
       filters_heading: "This search is limited to"
       results_for: "Results for “%{query}”"
       no_backend: "Search results are not available yet."
+    sidebar:
+      label: "About this collection"
+      search_heading: "Search this collection"
+      pages_heading: "More about this collection"

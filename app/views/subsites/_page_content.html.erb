@@ -1,0 +1,6 @@
+<%# locals: (page:) %>
+<%# A page's body, placed in the main content area of each view in subsites/layouts/. %>
+<%# Page bodies are HTML authored by staff; sanitize strips scripts and other unsafe markup. %>
+<div class="subsite-page-content">
+  <%= sanitize page.body %>
+</div>

@@ -41,16 +41,13 @@
             </div>
         </nav>
         <nav id="search-hero" class="navbar navbar-expand-md navbar-light bg-light py-0 pt-3 pb-2 bg-opacity-75">
-            <div class="container">
-        		<div data-id="hero-search" class="mx-auto col-8 col-md-6 col col-md-4">
-        			<form data-id="hero-search-form" class="d-flex mb-2 justify-content-between position-relative" role="search" method="get" action="https://clio.columbia.edu/quicksearch">
-        					<input required class="py-2 w-100 form-control border-primary fs-5 tt-input rounded-pill fs-5 w-100" type="search" aria-label="Search CLIO & the Libraries" placeholder="&#x1F50D; Search Digital Collections&hellip;" name="q" data-id="quicksearch" tabindex="0" autofocus>
-        					<button type="reset" title="Clear the query" class="btn btn-link fs-5" style="position:absolute;right:0.3em;" aria-label="Clear the query">
-        							<i class="fal fa-times"></i>
-        					</button>
-        			</form>
-                   </div>
-            </div>
+					<% if @subsite && !controller_path.start_with?('admin/')  %>
+							<div class="container">
+								<div data-id="hero-search" class="mx-auto col-8 col-md-6 col col-md-4">
+									<%= render 'shared/search_form' %>
+								</div>
+							</div>
+					<% end %>
         </nav>
 	<div class="offcanvas offcanvas-end" tabindex="-1" id="CULsidebar" aria-labelledby="CULsidebarLabel">
 		<div class="offcanvas-header">
