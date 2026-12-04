@@ -24,6 +24,18 @@ Rails.application.routes.draw do
     end
   end
 
-  # "/" has no locale, so send visitors to the home page in the default locale
-  root to: redirect("/#{I18n.default_locale}")
+  # The home page, rendered in the default locale (default_locale in config/dlc.yml) since the url has none
+  root to: 'subsites#index'
+
+  # Other urls without a locale redirect to the same page in the default locale:
+  # "/example" -> "/en/example", "/example/search?q=x" -> "/en/example/search?q=x"
+  # A temporary redirect, since the default locale is configurable
+  to_default_locale = redirect(status: 302) do |_params, request|
+    "/#{I18n.default_locale}#{request.fullpath.delete_suffix('/')}"
+  end
+  # Only when the first segment isn't a locale, so that unknown pages like /en/nope still 404 instead of redirecting
+  constraints(->(request) { Dlc::Locales::ISO_639_1_CODES.exclude?(request.path.split('/')[1]) }) do
+    get ':subsite_key(/:slug)', to: to_default_locale,
+                                constraints: { subsite_key: Subsite::KEY_PATTERN, slug: Subsite::KEY_PATTERN }
+  end
 end

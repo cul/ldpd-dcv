@@ -22,8 +22,14 @@ module Dlc
   end
 end
 
+# The locale used when a url has none (e.g. "/"), from default_locale in config/dlc.yml.
+default_locale = Rails.application.config.dlc[:default_locale].to_s
+unless Dlc::Locales::ISO_639_1_CODES.include?(default_locale)
+  raise "default_locale in config/dlc.yml must be an ISO 639-1 code (got #{default_locale.inspect})"
+end
+
 Rails.application.config.i18n.available_locales = Dlc::Locales::ISO_639_1_CODES.map(&:to_sym)
-Rails.application.config.i18n.default_locale = :en
+Rails.application.config.i18n.default_locale = default_locale.to_sym
 # When a UI string or a piece of subsite content has no translation in the
-# requested locale, fall back to English instead of showing nothing.
-Rails.application.config.i18n.fallbacks = [:en]
+# requested locale, fall back to the default locale instead of showing nothing.
+Rails.application.config.i18n.fallbacks = [default_locale.to_sym]
