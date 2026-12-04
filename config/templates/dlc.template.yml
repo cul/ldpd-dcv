@@ -1,0 +1,8 @@
+default: &default
+  default_locale: en
+
+development:
+  <<: *default
+
+test:
+  <<: *default

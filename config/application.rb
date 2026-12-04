@@ -25,6 +25,9 @@ module Dlc
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
 
+    # Load custom configs
+    config.dlc = config_for(:dlc)
+
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.
