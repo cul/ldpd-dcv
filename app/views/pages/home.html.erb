@@ -1,16 +1,451 @@
 <% content_for :title, t('home.title') %>
-<header>
-  <h1><%= t('home.title') %></h1>
-</header>
 
-<main>
-  <% if @subsites.any? %>
-    <ul>
-      <% @subsites.each do |subsite| %>
-        <li><%= link_to subsite.title, subsite_path(subsite) %></li>
-      <% end %>
-    </ul>
-  <% else %>
-    <p><%= t('home.no_subsites') %></p>
-  <% end %>
+<main role="main">
+
+    <section id="primary">
+        <nav class="cul-icon_links py-5 mb-3">
+        	<h2 class="h5 mb-3 text-center text-muted">Search Collections In</h2>
+
+        	<div class="nav container pt-3">
+        		<div class="d-flex align-items-center w-100">
+
+        			<div class="wayfinder w-100 overflow-hidden">
+        				<div class="overflow-auto flex-grow-1 hide-scrollbar" id="navScrollWayfinder">
+        					<div class="row flex-nowrap">
+
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-palette fa-3x"></i>
+        									<div class="mt-1">Art Properties</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-scale-balanced fa-3x"></i>
+        									<div class="mt-1">Arthur W. Diamond Law Library</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-caduceus fa-3x"></i>
+        									<div class="mt-1">Augustus C. Long Health Sciences Library</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-compass-drafting fa-3x"></i>
+        									<div class="mt-1">Avery Drawings &amp; Archives</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-wreath-laurel fa-3x"></i>
+        									<div class="mt-1">Barnard Archives &amp; Special Collections</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-scroll-old fa-3x"></i>
+        									<div class="mt-1">Burke Library at Union Theological Seminary</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-earth-asia fa-3x"></i>
+        									<div class="mt-1">C.V. Starr East Asian Library</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-music fa-3x"></i>
+        									<div class="mt-1">Gabe M. Wiener Music & Arts Library</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-book-sparkles fa-3x"></i>
+        									<div class="mt-1">Rare Book &amp; Manuscript Library</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-box-archive fa-3x"></i>
+        									<div class="mt-1">Columbia University Archives</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-messages fa-3x"></i>
+        									<div class="mt-1">Oral History Archives at Columbia</div>
+        								</a>
+        							</div>
+        						</div>
+        						<div class="wayfinder-item col-6 col-sm-4 col-md-3 col-lg-2">
+        							<div class="nav-item flex-shrink-0">
+        								<a class="nav-link btn btn-link" href="#">
+        									<i class="fas fa-light fa-crown fa-rotate-180 fa-3x"></i>
+        									<div class="mt-1">Non-Columbia Location</div>
+        								</a>
+        							</div>
+        						</div>
+        					</div> <!--//.row-->
+        				</div> <!--//.overflow-->
+        				<button type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Click or Scroll"
+        					class="nav-scroll-hint nav-scroll-hint-left text-success text-opacity-50"
+        					aria-label="Scroll navigation left">
+        					<i class="fa-solid fa-chevrons-left"></i>
+        				</button>
+
+        				<button type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Click or Scroll"
+        					class="nav-scroll-hint nav-scroll-hint-right text-success text-opacity-50"
+        					aria-label="Scroll navigation right">
+        					<i class="fa-solid fa-chevrons-right"></i>
+        				</button>
+        			</div> <!--//.wrapper-->
+        		</div>
+
+        	</div>
+
+        </nav>
+
+
+        <script>
+
+        	document.addEventListener('DOMContentLoaded', () => {
+        		const nav = document.getElementById('navScrollWayfinder');
+        		const wayfinder = nav?.closest('.wayfinder');
+
+        		if (!nav || !wayfinder) return;
+
+        		const prev = wayfinder.querySelector('.nav-scroll-hint-left');
+        		const next = wayfinder.querySelector('.nav-scroll-hint-right');
+
+        		if (!prev || !next) return;
+
+        		const updateScrollState = () => {
+        			const maxScroll = nav.scrollWidth - nav.clientWidth;
+        			const atStart = nav.scrollLeft <= 1;
+        			const atEnd = nav.scrollLeft >= maxScroll - 1;
+
+        			wayfinder.classList.toggle('at-start', atStart);
+        			wayfinder.classList.toggle('at-end', atEnd);
+
+        			prev.disabled = atStart;
+        			next.disabled = atEnd;
+        		};
+
+        		const scrollByItem = (direction) => {
+        			const item = nav.querySelector('.wayfinder-item');
+        			if (!item) return;
+
+        			const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        			nav.scrollBy({
+        				left: item.offsetWidth * direction,
+        				behavior: reducedMotion ? 'auto' : 'smooth'
+        			});
+        		};
+
+        		prev.addEventListener('click', () => scrollByItem(-1));
+        		next.addEventListener('click', () => scrollByItem(1));
+
+        		nav.addEventListener('scroll', updateScrollState);
+        		window.addEventListener('resize', updateScrollState);
+
+        		if (window.ResizeObserver) {
+        			new ResizeObserver(updateScrollState).observe(nav);
+        		}
+
+        		updateScrollState();
+        	});
+
+
+        </script>    </section>
+
+    <section id="collections_carousel">
+        <div class="collections_carousel">
+            <section class="cul-collections_carousel bg-dark py-5">
+                <div class="container-fluid p-md-0">
+
+                    <div class="bg-dark">
+                        <div id="collections_carousel" class="carousel slide" data-ride="false">
+                            <ol class="carousel-indicators invisible">
+                                <li data-target="#collections_carousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#collections_carousel" data-slide-to="1" class=""></li>
+                            </ol>
+                            <div class="carousel-inner text-white">
+
+
+                                <div class="carousel-item active">
+                                    <div class="row h-100">
+
+                                        <div class="col-sm-2 px-sm-0">
+                                            <div class="card bg-dark border-0">
+                                                <article class="card-body d-flex p-0"
+                                                    style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Avery_C_4346_039%20-compressed.jpg);">
+                                                    <a class="d-flex w-100 p-2 px-sm-4 disabled" aria-disabled="true">
+                                                        <div class="d-flex align-content-end flex-wrap">
+                                                            <h3 class="card-title h5 w-100">
+                                                                The grammar of ornament / by Owen Jones.
+                                                            </h3>
+                                                            <p class="card-text d-none d-md-block"></p>
+                                                        </div>
+                                                    </a>
+                                                </article>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4 px-sm-0 d-flex flex-column">
+                                            <div class="d-flex flex-md-wrap h-100">
+                                                <div class="card bg-dark w-50 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Ozu-compress.png);">
+                                                        <a class="d-flex w-100 p-2 disabled" aria-disabled="true">
+                                                            <div class="d-flex align-content-end flex-wrap">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    Daniel Talbot Papers, 1923-2010, bulk 1960-2008
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                                <div class="card bg-dark w-50 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/locations/eastasian/koreanstudies/120022003-2.JPG);">
+                                                        <a class="d-flex w-100 p-2 disabled" aria-disabled="true">
+                                                            <div class="d-flex align-content-end flex-wrap">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    Theodore Richards Conant Collection, 1949-2010, bulk
+                                                                    1953-2000
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex flex-wrap h-100">
+                                                <div class="card bg-dark w-50 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Roosevelt-compress.jpg);">
+                                                        <a class="d-flex w-100 p-2 disabled" aria-disabled="true">
+                                                            <div class="d-flex align-content-end flex-wrap">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    Frances Perkins papers, 1895-1965
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                                <div class="card bg-dark w-50 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Norton-compress.png);">
+                                                        <a class="d-flex w-100 p-2 disabled" aria-disabled="true">
+                                                            <div class="d-flex align-content-end flex-wrap">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    W.W. Norton &amp; Company records, 1923-1967
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6 px-sm-0">
+                                            <div class="card bg-dark border-0">
+                                                <article class="card-body d-flex p-0"
+                                                    style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Fight%20of%20the%20Century-compress.jpg);">
+                                                    <a class="d-flex w-100 p-2 disabled" aria-disabled="true">
+                                                        <div class="d-flex align-content-end flex-wrap">
+                                                            <h3 class="card-title h5 w-100">
+                                                                Pulitzer Prizes collection, 1917-2017
+                                                            </h3>
+                                                            <p class="card-text d-none d-md-block"></p>
+                                                        </div>
+                                                    </a>
+                                                </article>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item ">
+                                    <div class="row h-100">
+
+                                        <div class="col-sm-6 px-sm-0 d-flex flex-column">
+                                            <div class="d-flex flex-wrap h-100">
+                                                <div class="card bg-dark w-100 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Plimpton%20322-compress.jpg);">
+                                                        <a href="https://clio.columbia.edu/catalog/17016768"
+                                                            class="d-flex w-100 p-2">
+                                                            <div class="d-flex align-content-end flex-wrap px-md-3">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    Batholomaeus Anglicus manuscript, ca. 1425-1460
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex flex-wrap h-100">
+                                                <div class="card bg-dark w-100 border-0">
+                                                    <article class="card-body d-flex p-0"
+                                                        style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/Avery_3615_02-compress.jpg);">
+                                                        <a href="https://www.jstor.org/stable/community.35217203"
+                                                            class="d-flex w-100 p-2">
+                                                            <div class="d-flex align-content-end flex-wrap px-md-3">
+                                                                <h3 class="card-title h5 w-100">
+                                                                    "Los Manantiales" Restaurant (Xochimilco, Mexico
+                                                                    City,
+                                                                    Mexico), undated Workers constructing concrete shell
+                                                                </h3>
+                                                                <p class="card-text d-none d-md-block"></p>
+                                                            </div>
+                                                        </a>
+                                                    </article>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6 px-sm-0">
+                                            <div class="card bg-dark border-0">
+                                                <article class="card-body d-flex p-0"
+                                                    style="background-image:url(https://library.columbia.edu/content/dam/libraryweb/homepage/carousel/Fall2025/The%20Thinker-compress.jpg);">
+                                                    <a href="https://findingaids.library.columbia.edu/archives/cul-9704985"
+                                                        class="d-flex w-100 p-2">
+                                                        <div class="d-flex align-content-end flex-wrap">
+                                                            <h3 class="card-title h5 w-100">
+                                                                Maison française records, 1930s-2000s
+                                                            </h3>
+                                                            <p class="card-text d-none d-md-block"></p>
+                                                        </div>
+                                                    </a>
+                                                </article>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <a disabled class="carousel-control-prev text-light h1" role="button" data-slide="prev">
+                                <i class="fas fa-chevron-circle-left" aria-hidden="true"></i>
+                                <span class="sr-only">Previous</span>
+                            </a>
+                            <a disabled class="carousel-control-next text-light h1" role="button" data-slide="next">
+                                <i class="fas fa-chevron-circle-right" aria-hidden="true"></i>
+                                <span class="sr-only">Next</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-center small mt-3 mb-0 d-none"><a
+                        href="https://library.columbia.edu/collections/digital-collections.html"
+                        class="text-primary">View
+                        All Collections</a></p>
+
+            </section>
+        </div>
+    </section>
+
+    <section id="about" class="bg-secondary text-bg-secondary">
+        <div class="col-lg-6 col-md-8 mx-auto">
+            <div class="text-center my-0 py-5 lead">
+                <p>
+                    The DLC repository includes more than 880,000 files comprising over 305,000 unique items, a portion
+                    of
+                    which are restricted to onsite viewing in the Libraries. It will continue to grow as more of our
+                    earlier
+                    digital projects are loaded in, as more of our special collections are digitized and described, and
+                    as
+                    hybrid and born-digital archival collections are acquired. The DLC does not at present include scans
+                    of
+                    our rare or out-of-copyright digitized books or digitized newspapers, however; these and other
+                    historical digital content can be located by searching our <span class="d-inline-block"><a
+                            class="text-bg-secondary link-underline-light link-offset-1 link-underline-opacity-50 link-underline-opacity-100-hover"
+                            href="https://clio.columbia.edu">CLIO</a> discovery system</span>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured">
+        <div class="album py-5 bg-body-tertiary">
+            <div class="mb-4 text-center">
+                <h2 class="h5 text-muted">Featured Collections</h2>
+            </div>
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 col-xl-10 mx-xl-auto g-3 justify-content-center">
+                    <% if @subsites.any? %>
+                      <% @subsites.each do |subsite| %>
+                        <div class="col d-flex">
+                          <div class="card h-100 w-100 shadow-sm">
+                            <div class="ratio ratio-4x3">
+                              <a href="<%= subsite_path(subsite) %>" aria-label="View <%= subsite.title%>">
+                                <img src="https://triclops.library.columbia.edu/iiif/2/featured/cul:jsxksn0b1d/full/!256,256/0/default.jpg"
+                                      class="w-100 h-100 object-fit-cover" alt="Placeholder image">
+                              </a>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                              <h3 class="card-title h5">
+                                <a href="#" class="link-secondary"><%= link_to subsite.title, subsite_path(subsite) %></a>
+                              </h3>
+                              <p class="card-text d-none d-sm-block">
+                                <%= subsite.description %>
+                              </p>
+                            </div>
+                            <div class="card-menu-button mt-auto small text-body-secondary ms-auto">
+                              <div class="dropdown dropstart">
+                                <button class="btn btn-sm btn-link text-body-secondary" type="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="More info">
+                                  <i class="fa-light fa-circle-ellipsis fa-beat"></i>
+                                </button>
+                                <ul class="dropdown-menu border-4">
+                                  <li>
+                                      <h6 class="dropdown-header border-bottom">More info:</h6>
+                                  </li>
+                                  <li><a class="dropdown-item" href="#">Learn more about this item</a></li>
+                                  <li><a class="dropdown-item" href="#">View in DLC</a></li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      <% end %>
+                    <% else %>
+                      <p><%= t('home.no_subsites') %></p>
+                    <% end %>
+                </div>
+            </div>
+        </div>
+    </section>
+
 </main>
