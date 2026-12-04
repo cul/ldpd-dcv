@@ -18,15 +18,27 @@
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
 
+    <script>
+      window.CUL = window.CUL || {};
+    </script>
+
     <%# When using import map: Includes all stylesheet files in app/assets/stylesheets %>
     <%#= stylesheet_link_tag :app %>
     <%#= javascript_importmap_tags %>
+
+    <!-- TODO: Pull this in via package.json IF jQuery is actually needed -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script type="module" src="https://toolkit-dev.library.columbia.edu/v5/assets/main.js"></script>
+    <link rel="stylesheet" href="https://toolkit-dev.library.columbia.edu/v5/assets/main.css">
 
     <%= vite_client_tag %>
     <%= vite_typescript_tag 'application' %>
   </head>
 
   <body>
+    <%= render "shared/header" %>
     <%= yield %>
+    <%= render "shared/footer" %>
   </body>
 </html>
