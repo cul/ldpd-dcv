@@ -1,4 +1,5 @@
 {
+  "name": "dlc",
   "private": true,
   "type": "module",
   "scripts": {
