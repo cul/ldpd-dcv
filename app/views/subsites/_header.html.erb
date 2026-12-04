@@ -1,4 +1,4 @@
-<%# locals: (subsite:, page: nil) %>
+<%# locals: (subsite:) %>
 <header class="subsite-header">
   <p><%= link_to t('home.title'), home_path %></p>
   <h1><%= link_to subsite.title, subsite_path(subsite) %></h1>
@@ -9,5 +9,4 @@
       <%= link_to subsite_page.title, subsite_page_path(subsite, subsite_page) %>
     <% end %>
   </nav>
-  <%= render 'shared/language_switcher', records: [subsite, page] %>
 </header>

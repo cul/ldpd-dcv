@@ -51,6 +51,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_03_050036) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.integer "home_page_id"
+    t.json "supported_locales", default: [], null: false
     t.index ["home_page_id"], name: "index_subsites_on_home_page_id"
     t.index ["key"], name: "index_subsites_on_key", unique: true
   end

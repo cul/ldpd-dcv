@@ -1,11 +1,23 @@
-<%# locals: (records:) %>
-<%# Offers the languages that any of the given records have content in, plus the current one. %>
-<nav aria-label="<%= t('language_switcher.label') %>">
-  <% switcher_locales(*records).each do |locale| %>
-    <% if locale == I18n.locale.to_s %>
-      <strong lang="<%= locale %>"><%= language_name(locale) %></strong>
-    <% else %>
-      <%= link_to language_name(locale), path_for_locale(locale), lang: locale, hreflang: locale %>
-    <% end %>
-  <% end %>
-</nav>
+<%# locals: (locales:) %>
+<%# Language menu for the site header's nav bar: a dropdown of the given ISO 639-1 codes. %>
+<%# Not shown when there is no other language to choose. %>
+<% if (locales - [I18n.locale.to_s]).any? %>
+  <li id="language-switcher" class="nav-item dropdown">
+    <a class="nav-link text-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"
+       aria-label="<%= t('language_switcher.label') %>: <%= language_name(I18n.locale) %>">
+      <span class="fa-light fa-globe" aria-hidden="true"></span>
+      <span lang="<%= I18n.locale %>"><%= language_name(I18n.locale) %></span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end">
+      <% locales.each do |locale| %>
+        <li>
+          <% if locale == I18n.locale.to_s %>
+            <span class="dropdown-item active" aria-current="true" lang="<%= locale %>"><%= language_name(locale) %></span>
+          <% else %>
+            <%= link_to language_name(locale), path_for_locale(locale), class: 'dropdown-item', lang: locale, hreflang: locale %>
+          <% end %>
+        </li>
+      <% end %>
+    </ul>
+  </li>
+<% end %>

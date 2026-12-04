@@ -9,7 +9,14 @@ class ApplicationController < ActionController::Base
 
   around_action :switch_locale
 
+  helper_method :language_menu_locales
+
   private
+
+  # ISO 639-1 codes listed in the language menu in the site header. Controllers override this.
+  def language_menu_locales
+    [I18n.default_locale.to_s]
+  end
 
   # The :locale url segment is already restricted to ISO 639-1 codes by the route constraint.
   def switch_locale(&)

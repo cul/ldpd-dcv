@@ -34,6 +34,11 @@ class SubsitesController < ApplicationController
 
   private
 
+  # A subsite's pages offer that subsite's languages; the site home page offers every subsite's languages.
+  def language_menu_locales
+    @subsite ? @subsite.supported_locales : Subsite.all_supported_locales
+  end
+
   def load_subsite
     @subsite = Subsite.find_by!(key: params[:subsite_key])
   end

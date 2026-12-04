@@ -13,7 +13,8 @@ if Rails.env.development?
       'en' => 'An example subsite.',
       'es' => 'Un subsitio de ejemplo.'
     },
-    search_filters: { 'collection' => ['Example Collection'] }
+    search_filters: { 'collection' => ['Example Collection'] },
+    supported_locales: %w[en es]
   )
 
   page = subsite.pages.find_or_initialize_by(slug: 'about')

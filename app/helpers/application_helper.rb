@@ -18,9 +18,4 @@ module ApplicationHelper
   def language_name(locale)
     t("language_names.#{locale}", locale: I18n.default_locale, default: locale.to_s)
   end
-
-  # Locales offered in the language switcher: those the given records have content in, plus the current one.
-  def switcher_locales(*records)
-    (records.compact.flat_map(&:translated_locales) + [I18n.locale.to_s]).uniq.sort
-  end
 end

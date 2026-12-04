@@ -9,6 +9,10 @@ class Subsite < ApplicationRecord
 
   translates :title, :description
 
+  # ISO 639-1 codes of the languages offered in this subsite's language menu. Always includes the
+  # default locale, since that's the language untranslated content falls back to.
+  attribute :supported_locales, default: -> { [I18n.default_locale.to_s] }
+
   has_many :pages, -> { order(:slug) }, class_name: 'SubsitePage', dependent: :destroy, inverse_of: :subsite
   # Optional page rendered at /:locale/:subsite_key in place of the default subsite home page.
   belongs_to :home_page, class_name: 'SubsitePage', optional: true
@@ -17,6 +21,12 @@ class Subsite < ApplicationRecord
   validate :default_locale_title_present
   validate :search_filters_shape
   validate :home_page_belongs_to_subsite
+  validate :supported_locales_valid
+
+  # Languages offered by any subsite, plus the default locale.
+  def self.all_supported_locales
+    (pluck(:supported_locales).flatten + [I18n.default_locale.to_s]).uniq.sort
+  end
 
   def to_param
     key
@@ -28,6 +38,16 @@ class Subsite < ApplicationRecord
   end
 
   private
+
+  def supported_locales_valid
+    unless supported_locales.is_a?(Array) && (supported_locales - Dlc::Locales::ISO_639_1_CODES).empty?
+      return errors.add(:supported_locales, 'must be a list of ISO 639-1 codes')
+    end
+
+    return if supported_locales.include?(I18n.default_locale.to_s)
+
+    errors.add(:supported_locales, "must include the default locale (#{I18n.default_locale})")
+  end
 
   def home_page_belongs_to_subsite
     return if home_page.nil? || (persisted? && home_page.subsite_id == id)
