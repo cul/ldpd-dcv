@@ -45,4 +45,34 @@ describe Dcv::Solr::FedoraIndexer, type: :unit do
 			end
 		end
 	end
+	describe '#export_filename' do
+		it "replaces non-alphanumeric characters with underscores" do
+			expect(described_class.export_filename('abc:123')).to eql('abc_123.json')
+			expect(described_class.export_filename('cul:a.b-c')).to eql('cul_a_b_c.json')
+		end
+	end
+	describe '#export_pid' do
+		let(:pid) { 'abc:123' }
+		let(:output_dir) { Dir.mktmpdir }
+		let(:solr_docs) { [{ 'id' => pid }, { 'id' => 'proxy', 'proxyIn_ssi' => "info:fedora/#{pid}" }] }
+		let(:adapter) { instance_double(Dcv::Solr::DocumentAdapter::ActiveFedora, solr_documents: solr_docs) }
+		after { FileUtils.remove_entry(output_dir) }
+		it "writes the solr documents as a JSON array without indexing them" do
+			expect(ActiveFedora::Base).to receive(:find).with(pid, any_args).and_return(ActiveFedora::Base.new)
+			expect(Dcv::Solr::DocumentAdapter).to receive(:ActiveFedora).and_return(adapter)
+			expect(ActiveFedora::SolrService).not_to receive(:add)
+			path = described_class.export_pid(pid, output_dir)
+			expect(path).to eql(File.join(output_dir, 'abc_123.json'))
+			expect(JSON.parse(File.read(path))).to eql(solr_docs)
+		end
+		it "returns nil and writes nothing when the object cannot be loaded" do
+			expect(ActiveFedora::Base).to receive(:find).and_raise(ActiveFedora::ObjectNotFoundError)
+			expect(described_class.export_pid(pid, output_dir)).to be_nil
+			expect(Dir.children(output_dir)).to be_empty
+		end
+		it "raises when reraise is set" do
+			expect(ActiveFedora::Base).to receive(:find).and_raise(ActiveFedora::ObjectNotFoundError)
+			expect { described_class.export_pid(pid, output_dir, reraise: true) }.to raise_error(ActiveFedora::ObjectNotFoundError)
+		end
+	end
 end

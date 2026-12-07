@@ -71,6 +71,42 @@ namespace :dcv do
       puts "WARNING: start_at pid #{start_at} was never found. Nothing was indexed." unless started
     end
 
+    # Write solr JSON for each pid to output_dir/<pid with non-alphanumerics as underscores>.json
+    # instead of indexing it. Each file holds an array: the object's doc, then any proxy docs.
+    # e.g. bundle exec rake dcv:index:export list=tmp/fixture_pids.txt output_dir=tmp/fixtures
+    task :export => :environment do
+      Dlc::Index.log_level = Logger::INFO
+
+      output_dir = ENV['output_dir'].to_s.strip
+      raise "output_dir is required (e.g. output_dir=/path/to/some/directory)" if output_dir.empty?
+      FileUtils.mkdir_p(output_dir)
+
+      start_at   = ENV['start_at'].to_s.strip
+      started    = start_at.empty? # If start_at was given, process everything.
+      failed     = []
+
+      start_time = Time.now
+      Dlc::Pids.each(ENV['pid'], ENV['list']) do |pid, current, len|
+        unless started
+          if pid.to_s.strip == start_at
+            started = true
+            puts "Starting at #{pid} (#{current} of #{len})"
+          else
+            next
+          end
+        end
+
+        if (path = Dcv::Solr::FedoraIndexer.export_pid(pid, output_dir))
+          puts "Exported #{pid} to #{path} | #{current} of #{len} | #{Time.now - start_time} seconds"
+        else
+          failed << pid
+        end
+      end
+
+      puts "WARNING: start_at pid #{start_at} was never found. Nothing was exported." unless started
+      puts "WARNING: #{failed.length} pid(s) could not be exported: #{failed.join(', ')}" if failed.any?
+    end
+
     task :queue => :environment do
       Dlc::Index.log_level = Logger::INFO
 
