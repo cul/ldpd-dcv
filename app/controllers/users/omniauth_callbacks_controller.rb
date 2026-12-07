@@ -24,6 +24,7 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
     sign_in_and_redirect user, event: :authentication # this will throw if user is not activated
   end
 
+  # rubocop:disable Metrics/AbcSize, Metrics/MethodLength
   # POST /users/auth/columbia_cas/callback
   def columbia_cas
     callback_url = user_columbia_cas_omniauth_callback_url # The columbia_cas callback route in this application
@@ -47,6 +48,7 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
     flash[:alert] = error_message
     redirect_to root_path
   end
+  # rubocop:enable Metrics/AbcSize, Metrics/MethodLength
 
   private
 
