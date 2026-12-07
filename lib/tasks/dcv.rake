@@ -73,6 +73,13 @@ namespace :dcv do
 
     # Write solr JSON for each pid to output_dir/<pid with non-alphanumerics as underscores>.json
     # instead of indexing it. Each file holds an array: the object's doc, then any proxy docs.
+    # By default this also exports, once each:
+    #   - each listed pid's direct members in the Fedora resource index (one level, not recursive);
+    #     turn off with include_members=false. A member is skipped unless it is published to a site
+    #     and is public (or has no access level), because Fedora also returns closed and unpublished
+    #     members that prod does not index.
+    #   - the publish targets (sites) in publisher_ssim of each listed pid and member, but not the
+    #     publish targets' own publishers or members; turn off with include_publishers=false
     # e.g. bundle exec rake dcv:index:export list=tmp/fixture_pids.txt output_dir=tmp/fixtures
     task :export => :environment do
       Dlc::Index.log_level = Logger::INFO
@@ -81,11 +88,46 @@ namespace :dcv do
       raise "output_dir is required (e.g. output_dir=/path/to/some/directory)" if output_dir.empty?
       FileUtils.mkdir_p(output_dir)
 
-      start_at   = ENV['start_at'].to_s.strip
-      started    = start_at.empty? # If start_at was given, process everything.
-      failed     = []
+      start_at           = ENV['start_at'].to_s.strip
+      started            = start_at.empty? # If start_at was given, process everything.
+      include_members    = (ENV['include_members'] != 'false')
+      include_publishers = (ENV['include_publishers'] != 'false')
+      failed             = []
+      skipped            = [] # members that are not public and published
+      exported           = Set.new # each pid is exported at most once, however many ways it is reached
+      start_time         = Time.now
 
-      start_time = Time.now
+      # Export pid unless it has already been exported, then (if include_publishers and follow_publishers)
+      # its publish targets. Publish targets are exported with follow_publishers false, so the
+      # publish targets they are themselves published to (which prod may not index) are left out.
+      # @param description [String] how this pid was reached, for progress output
+      # @param public_only [Boolean] skip the pid unless it is public and published to a site
+      # @return [Boolean] false if the export failed
+      export = lambda do |pid, description, indent: '', follow_publishers: true, public_only: false|
+        return true if exported.include?(pid) || skipped.include?(pid)
+        solr_docs = Dcv::Solr::FedoraIndexer.export_documents(pid)
+        unless solr_docs
+          failed << pid
+          return false
+        end
+        if public_only && !Dcv::Solr::FedoraIndexer.public_and_published?(solr_docs.first)
+          skipped << pid
+          puts "#{indent}Skipped #{pid} because it is not public and published to a site | #{description}"
+          return true
+        end
+        path = Dcv::Solr::FedoraIndexer.write_export(pid, solr_docs, output_dir)
+        exported << pid
+        puts "#{indent}Exported #{pid} to #{path} | #{description} | #{Time.now - start_time} seconds"
+        if include_publishers && follow_publishers
+          main_doc = solr_docs.first
+          publisher_uris = Array(main_doc['publisher_ssim'])
+          publisher_uris.map { |uri| uri.to_s.sub('info:fedora/', '') }.each do |publisher_pid|
+            export.call(publisher_pid, "publisher of #{pid}", indent: '  ', follow_publishers: false)
+          end
+        end
+        true
+      end
+
       Dlc::Pids.each(ENV['pid'], ENV['list']) do |pid, current, len|
         unless started
           if pid.to_s.strip == start_at
@@ -96,14 +138,26 @@ namespace :dcv do
           end
         end
 
-        if (path = Dcv::Solr::FedoraIndexer.export_pid(pid, output_dir))
-          puts "Exported #{pid} to #{path} | #{current} of #{len} | #{Time.now - start_time} seconds"
-        else
-          failed << pid
+        next unless export.call(pid, "#{current} of #{len}")
+
+        next unless include_members
+        begin
+          member_pids = Cul::Hydra::RisearchMembers.get_direct_member_pids(pid)
+        rescue SystemExit, Interrupt
+          raise
+        rescue Exception => e
+          puts "Encountered problem looking up members of #{pid}.  Skipping its members.  Exception class: #{e.class.name}.  Message: #{e.message}"
+          failed << "#{pid} (members)"
+          next
+        end
+        member_pids.each.with_index(1) do |member_pid, member_current|
+          export.call(member_pid, "member #{member_current} of #{member_pids.length} of #{pid}", indent: '  ', public_only: true)
         end
       end
 
       puts "WARNING: start_at pid #{start_at} was never found. Nothing was exported." unless started
+      puts "Exported #{exported.length} pid(s) to #{output_dir}"
+      puts "Skipped #{skipped.length} member(s) that are not public and published: #{skipped.join(', ')}" if skipped.any?
       puts "WARNING: #{failed.length} pid(s) could not be exported: #{failed.join(', ')}" if failed.any?
     end
 
