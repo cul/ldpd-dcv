@@ -27,6 +27,7 @@ class Subsite < ApplicationRecord
   validate :search_filters_shape
   validate :home_page_belongs_to_subsite
   validate :supported_locales_valid
+  validate :access_restrictions_shape
 
   # Languages offered by any subsite, plus the default locale.
   def self.all_supported_locales
@@ -40,6 +41,24 @@ class Subsite < ApplicationRecord
   # Pages to list in the subsite navigation; the home page is reached through the subsite's Home link.
   def navigation_pages
     pages.reject { |page| page.id == home_page_id }
+  end
+
+  # Stored as JSON, so keys are strings once saved. Accept symbol keys too, e.g. { uids: ['abc123'] }.
+  def access_restrictions=(value)
+    super(value.is_a?(Hash) ? value.deep_stringify_keys : value)
+  end
+
+  def restricted_uids
+    Array(access_restrictions&.dig('uids'))
+  end
+
+  def access_restricted?
+    restricted_uids.any?
+  end
+
+  # Anyone can view an unrestricted subsite; a restricted one only by a user whose uid is listed.
+  def accessible_by?(user)
+    !access_restricted? || restricted_uids.include?(user&.uid)
   end
 
   # Locales to show translation fields for when editing: the default locale first, then the
@@ -103,5 +122,15 @@ class Subsite < ApplicationRecord
       field.is_a?(String) && values.is_a?(Array) && values.all?(String)
     end
     errors.add(:search_filters, 'must map field names to arrays of strings') unless valid
+  end
+
+  # access_restrictions must be a hash; its "uids" value, if present, must be a list of strings.
+  def access_restrictions_shape
+    uids = access_restrictions.is_a?(Hash) ? access_restrictions['uids'] : nil
+    # TO-DO- access_restrictions: should uids be the only allowed key for now
+    # (so a typo like uid is rejected on save), or should it allow other keys too, in case we add something later?
+    valid = access_restrictions.is_a?(Hash) &&
+            (uids.nil? || (uids.is_a?(Array) && uids.all?(String)))
+    errors.add(:access_restrictions, 'must be empty or have a "uids" list of strings') unless valid
   end
 end
