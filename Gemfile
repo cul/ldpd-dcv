@@ -29,7 +29,7 @@ gem 'vite_rails'
 gem 'rsolr', '~> 2.6'
 
 # Authentication
-gem 'devise', '~> 4.9'
+gem 'devise', '~> 5.0', '>= 5.0.4'
 gem 'omniauth', '~> 2.1'
 gem 'omniauth-cul', '~> 0.3'
 
