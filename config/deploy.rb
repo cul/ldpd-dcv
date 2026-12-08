@@ -3,10 +3,7 @@
 # config valid for current version and patch releases of Capistrano
 lock '~> 3.20.1'
 
-# Until we retire all old CentOS VMs, we need to set the rvm_custom_path because rvm is installed
-# in a non-standard location for our AlmaLinux VMs.  This is because our service accounts need to
-# maintain two rvm installations for two different Linux OS versions.
-set :rvm_custom_path, '~/.rvm-alma8'
+set :rbenv_path, '~/.rbenv'
 
 set :remote_user, 'ldpdserv'
 set :application, 'dlc'
@@ -40,26 +37,21 @@ set :keep_releases, 3
 set :log_level, :info
 
 # NVM Setup, for selecting the correct node version
-# NOTE: This NVM configuration MUST be configured before the RVM setup steps because:
-# This works:
-# nvm exec 26 ~/.rvm-alma8/bin/rvm example_app_dev do node --version
-# But this does not work:
-# ~/.rvm-alma8/bin/rvm example_app_dev do nvm exec 16 node --version
+# NOTE: This NVM configuration MUST be configured before the rbenv setup steps so that the
+# resulting command is: nvm exec <alias> ~/.rbenv/bin/rbenv exec <command>
 set :nvm_node_version, fetch(:deploy_name) # This NVM alias must exist on the server
 [:rake, :node, :npm, :yarn].each do |command_to_prefix|
   SSHKit.config.command_map.prefix[command_to_prefix].push("nvm exec #{fetch(:nvm_node_version)}")
 end
 
-# RVM Setup, for selecting the correct ruby version (instead of capistrano-rvm gem)
-set :rvm_ruby_version, fetch(:deploy_name) # This RVM alias must exist on the server
+# Use the version from this repo's .ruby-version file. This version must be installed on the server.
+set :rbenv_ruby_version, File.read(File.expand_path('../.ruby-version', __dir__)).strip
 [:rake, :gem, :bundle, :ruby].each do |command_to_prefix|
-  SSHKit.config.command_map.prefix[command_to_prefix].push(
-    "#{fetch(:rvm_custom_path, '~/.rvm')}/bin/rvm #{fetch(:rvm_ruby_version)} do"
-  )
+  SSHKit.config.command_map.prefix[command_to_prefix].push("#{fetch(:rbenv_path)}/bin/rbenv exec")
 end
 
 # Default value for default_env is {}
-set :default_env, NODE_ENV: 'production'
+set :default_env, NODE_ENV: 'production', RBENV_VERSION: fetch(:rbenv_ruby_version)
 
 # Default branch is :master
 # ask :branch, `git rev-parse --abbrev-ref HEAD`.chomp
