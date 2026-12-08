@@ -4,6 +4,11 @@
 lock '~> 3.20.1'
 
 set :rbenv_path, '~/.rbenv'
+# Use the version from this repo's .ruby-version file. This version must be installed on the server.
+set :rbenv_ruby_version, File.read(File.expand_path('../.ruby-version', __dir__)).strip
+
+# Default value for default_env is {}
+set :default_env, NODE_ENV: 'production', RBENV_VERSION: fetch(:rbenv_ruby_version)
 
 set :remote_user, 'ldpdserv'
 set :application, 'dlc'
@@ -44,14 +49,10 @@ set :nvm_node_version, fetch(:deploy_name) # This NVM alias must exist on the se
   SSHKit.config.command_map.prefix[command_to_prefix].push("nvm exec #{fetch(:nvm_node_version)}")
 end
 
-# Use the version from this repo's .ruby-version file. This version must be installed on the server.
-set :rbenv_ruby_version, File.read(File.expand_path('../.ruby-version', __dir__)).strip
+# rbenv setup, for selecting the correct ruby version
 [:rake, :gem, :bundle, :ruby].each do |command_to_prefix|
   SSHKit.config.command_map.prefix[command_to_prefix].push("#{fetch(:rbenv_path)}/bin/rbenv exec")
 end
-
-# Default value for default_env is {}
-set :default_env, NODE_ENV: 'production', RBENV_VERSION: fetch(:rbenv_ruby_version)
 
 # Default branch is :master
 # ask :branch, `git rev-parse --abbrev-ref HEAD`.chomp
