@@ -15,6 +15,10 @@ gem 'importmap-rails'
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem 'jbuilder'
 
+# Compile nokogiri from source: its precompiled x86_64-linux-gnu gem requires glibc >= 2.29,
+# but our AlmaLinux 8 servers have glibc 2.28.
+gem 'nokogiri', force_ruby_platform: true
+
 # Vite for css and js
 gem 'vite_rails'
 
