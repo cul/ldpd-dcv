@@ -4,12 +4,13 @@ source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem 'rails', '~> 8.1.4', '>= 8.1.4.1'
+
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem 'propshaft'
-# Use sqlite3 as the database for Active Record.
-# Compile from source: the precompiled x86_64-linux-gnu gem requires glibc >= 2.29,
-# but our AlmaLinux 8 servers have glibc 2.28.
-gem 'sqlite3', '>= 2.1', force_ruby_platform: true
+
+# Use mysql as the database in deployed environments
+gem 'mysql2', '~> 0.5.7'
+
 # Use the Puma web server [https://github.com/puma/puma]
 gem 'puma', '>= 5.0'
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -45,6 +46,9 @@ gem 'thruster', require: false
 # gem 'image_processing', '~> 1.2'
 
 group :development, :test do
+  # Use sqlite3 as the database in development and test environments.
+  gem 'sqlite3', '>= 2.1'
+
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem 'debug', platforms: %i[mri windows], require: 'debug/prelude'
 
