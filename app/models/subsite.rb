@@ -13,6 +13,7 @@ class Subsite < ApplicationRecord
   attribute :title_translations, default: -> { {} }
   attribute :description_translations, default: -> { {} }
   attribute :search_filters, default: -> { {} }
+  attribute :access_restrictions, default: -> { {} }
 
   # ISO 639-1 codes of the languages offered in this subsite's language menu. Always includes the
   # default locale, since that's the language untranslated content falls back to.
