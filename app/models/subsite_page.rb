@@ -8,6 +8,10 @@ class SubsitePage < ApplicationRecord
 
   translates :title, :body
 
+  # Defaults for JSON columns are set here, since MySQL doesn't allow database defaults on JSON columns.
+  attribute :title_translations, default: -> { {} }
+  attribute :body_translations, default: -> { {} }
+
   # The page renders with app/views/subsites/layouts/#{layout}:
   #   standard     - a simple full-width page
   #   subsite_home - a wide image header and a small right-hand sidebar

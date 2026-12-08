@@ -9,6 +9,11 @@ class Subsite < ApplicationRecord
 
   translates :title, :description
 
+  # Defaults for JSON columns are set here, since MySQL doesn't allow database defaults on JSON columns.
+  attribute :title_translations, default: -> { {} }
+  attribute :description_translations, default: -> { {} }
+  attribute :search_filters, default: -> { {} }
+
   # ISO 639-1 codes of the languages offered in this subsite's language menu. Always includes the
   # default locale, since that's the language untranslated content falls back to.
   attribute :supported_locales, default: -> { [I18n.default_locale.to_s] }
