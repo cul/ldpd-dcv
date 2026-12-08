@@ -28,6 +28,7 @@ class Subsite < ApplicationRecord
   validate :home_page_belongs_to_subsite
   validate :supported_locales_valid
   validate :access_restrictions_shape
+  before_validation :remove_empty_uids
 
   # Languages offered by any subsite, plus the default locale.
   def self.all_supported_locales
@@ -124,13 +125,20 @@ class Subsite < ApplicationRecord
     errors.add(:search_filters, 'must map field names to arrays of strings') unless valid
   end
 
-  # access_restrictions must be a hash; its "uids" value, if present, must be a list of strings.
+  # access_restrictions must be {} or { "uids" => [uid strings] }. Only "uids" is supported for now.
   def access_restrictions_shape
     uids = access_restrictions.is_a?(Hash) ? access_restrictions['uids'] : nil
-    # TO-DO- access_restrictions: should uids be the only allowed key for now
-    # (so a typo like uid is rejected on save), or should it allow other keys too, in case we add something later?
     valid = access_restrictions.is_a?(Hash) &&
+            (access_restrictions.keys - ['uids']).empty? &&
             (uids.nil? || (uids.is_a?(Array) && uids.all?(String)))
     errors.add(:access_restrictions, 'must be empty or have a "uids" list of strings') unless valid
+  end
+
+  # An empty uids list means the subsite is public, so drop the key: { "uids" => [] } becomes {}.
+  def remove_empty_uids
+    return unless access_restrictions.is_a?(Hash) && access_restrictions.key?('uids')
+    return if access_restrictions['uids'].present?
+
+    self.access_restrictions = access_restrictions.except('uids')
   end
 end
