@@ -62,5 +62,21 @@ namespace :dlc do
 
       puts 'Sample subsites set up: collections, example'
     end
+
+    desc 'Set up sample users for local development'
+    task sample_users: :environment do
+      abort 'Sample users are for development only.' if Rails.env.production?
+
+      [
+        { uid: 'testuser', email: 'testuser@example.com' },
+        { uid: 'otheruser', email: 'otheruser@example.com' },
+        { uid: 'devuser', email: 'devuser@example.com' }
+      ].each do |attrs|
+        user = User.find_or_initialize_by(uid: attrs[:uid])
+        user.update!(email: attrs[:email], password: 'password123')
+      end
+
+      puts 'Sample users set up: testuser, otheruser, devuser (password: password123)'
+    end
   end
 end
