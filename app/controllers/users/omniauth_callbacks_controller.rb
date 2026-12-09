@@ -49,12 +49,4 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
     redirect_to root_path
   end
   # rubocop:enable Metrics/AbcSize, Metrics/MethodLength
-
-  private
-
-  # Login urls have no :locale segment, and the CAS callback url must exactly match the service url
-  # CAS was given, so don't add ?locale=... here (see ApplicationController#default_url_options).
-  def default_url_options
-    {}
-  end
 end
