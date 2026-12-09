@@ -3,7 +3,8 @@
     <div class="col-md-6 col-lg-4">
       <h2>Log in</h2>
 
-        <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+        <%= form_for(resource, as: resource_name, url: session_path(resource_name, locale:nil)) do |f| %>
+          <%= hidden_field_tag :locale, I18n.locale %>
           <div class="field">
             <p><%= f.label :email %></p>
             <p><%= f.email_field :email, autofocus: true, autocomplete: "email" %></p>
@@ -13,6 +14,7 @@
             <p><%= f.label :password %></p>
             <p><%= f.password_field :password, autocomplete: "current-password" %></p>
           </div>
+
 
           <% if devise_mapping.rememberable? %>
             <div class="field">
