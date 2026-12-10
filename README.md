@@ -21,6 +21,9 @@ First, start Docker on your computer.
 
 Then start the Docker Compose services for this application (Solr, Redis, and Fedora) by running: `npm run docker-development-up`
 
+The first time (or any time you want to reset your local data), load the fixture Solr documents into Solr: `bundle exec rails dlc:index:fixtures clear=true`
+(See `spec/fixtures/solr_docs/README.md`. To load a different directory of exported documents, add `dir=/path/to/directory`.)
+
 Then open two windows/tabs/panels:
 
 Terminal 1: `npm run start:dev` # Run the vite server
@@ -33,3 +36,9 @@ Then visit: `http://localhost:3000`
 Stop the vite server and rails server processes, and then stop the Docker Compose services.
 
 You can stop the Docker Compose services by running `npm run docker-development-stop` (to stop) or `npm run docker-development-down` (to stop AND destroy the containers).
+
+# Running the tests
+
+Run the RSpec test suite with: `bundle exec rspec`
+
+The specs do not need Solr or any other Docker Compose service to be running.

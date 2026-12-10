@@ -81,3 +81,22 @@ jobs:
       - name: Lint code for consistent style
         run: bundle exec rubocop
 
+
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        ruby-version: ['4.0']
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Copy config files
+        run: bin/copy-config-template-files
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: ${{ matrix.ruby-version }}
+          bundler-cache: true
+      - name: Run specs
+        run: bundle exec rspec

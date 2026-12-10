@@ -25,6 +25,9 @@ gem 'nokogiri', force_ruby_platform: true
 # Vite for css and js
 gem 'vite_rails'
 
+# Solr client
+gem 'rsolr', '~> 2.6'
+
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 
@@ -60,6 +63,9 @@ group :development, :test do
 
   # Cul code styles
   gem 'rubocul', '~> 4.0'
+
+  # Testing framework
+  gem 'rspec-rails', '~> 8.0'
 end
 
 group :development do
