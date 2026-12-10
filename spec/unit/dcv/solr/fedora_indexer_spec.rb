@@ -45,4 +45,51 @@ describe Dcv::Solr::FedoraIndexer, type: :unit do
 			end
 		end
 	end
+	describe '#export_filename' do
+		it "replaces non-alphanumeric characters with underscores" do
+			expect(described_class.export_filename('abc:123')).to eql('abc_123.json')
+			expect(described_class.export_filename('cul:a.b-c')).to eql('cul_a_b_c.json')
+		end
+	end
+	describe '#export_pid' do
+		let(:pid) { 'abc:123' }
+		let(:output_dir) { Dir.mktmpdir }
+		let(:solr_docs) { [{ 'id' => pid }, { 'id' => 'proxy', 'proxyIn_ssi' => "info:fedora/#{pid}" }] }
+		let(:adapter) { instance_double(Dcv::Solr::DocumentAdapter::ActiveFedora, solr_documents: solr_docs) }
+		after { FileUtils.remove_entry(output_dir) }
+		it "writes the solr documents as a JSON array without indexing them" do
+			expect(ActiveFedora::Base).to receive(:find).with(pid, any_args).and_return(ActiveFedora::Base.new)
+			expect(Dcv::Solr::DocumentAdapter).to receive(:ActiveFedora).and_return(adapter)
+			expect(ActiveFedora::SolrService).not_to receive(:add)
+			expect(described_class.export_pid(pid, output_dir)).to eql(solr_docs)
+			expect(JSON.parse(File.read(File.join(output_dir, 'abc_123.json')))).to eql(solr_docs)
+		end
+		it "returns nil and writes nothing when the object cannot be loaded" do
+			expect(ActiveFedora::Base).to receive(:find).and_raise(ActiveFedora::ObjectNotFoundError)
+			expect(described_class.export_pid(pid, output_dir)).to be_nil
+			expect(Dir.children(output_dir)).to be_empty
+		end
+		it "raises when reraise is set" do
+			expect(ActiveFedora::Base).to receive(:find).and_raise(ActiveFedora::ObjectNotFoundError)
+			expect { described_class.export_pid(pid, output_dir, reraise: true) }.to raise_error(ActiveFedora::ObjectNotFoundError)
+		end
+	end
+	describe '#public_and_published?' do
+		let(:publisher) { ['info:fedora/cul:site1'] }
+		it 'is true for a published doc with public or no access levels' do
+			expect(described_class.public_and_published?({ publisher_ssim: publisher, access_control_levels_ssim: ['Public Access'] })).to be true
+			expect(described_class.public_and_published?({ 'publisher_ssim' => publisher })).to be true
+			expect(described_class.public_and_published?({ publisher_ssim: publisher, access_control_levels_ssim: [] })).to be true
+		end
+		it 'is false for an unpublished doc' do
+			expect(described_class.public_and_published?({ access_control_levels_ssim: ['Public Access'] })).to be false
+			expect(described_class.public_and_published?({ publisher_ssim: [] })).to be false
+		end
+		it 'is false when any access level is not public' do
+			['Closed', 'On-site Access', 'Embargoed', 'Specified Group/UNI Access'].each do |level|
+				expect(described_class.public_and_published?({ publisher_ssim: publisher, access_control_levels_ssim: [level] })).to be false
+				expect(described_class.public_and_published?({ publisher_ssim: publisher, access_control_levels_ssim: ['Public Access', level] })).to be false
+			end
+		end
+	end
 end

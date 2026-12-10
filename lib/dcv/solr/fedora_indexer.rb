@@ -92,6 +92,73 @@ module Dcv::Solr::FedoraIndexer
     index_opts
   end
 
+  # @param pid [String]
+  # @return [String] a file name for the pid, with every non-alphanumeric character replaced by an underscore
+  def self.export_filename(pid)
+    "#{pid.gsub(/[^A-Za-z0-9]/, '_')}.json"
+  end
+
+  # Write the solr documents for a pid to a JSON file in output_dir instead of indexing them.
+  # The file holds a JSON array: the object's document followed by any structMetadata proxy documents.
+  # Nothing is sent to solr, and no site import is run.
+  # @param pid [String]
+  # @param output_dir [String] an existing directory
+  # @param reraise [Boolean] raise errors instead of logging them and returning nil
+  # @return [Array<Hash>, nil] the documents written to output_dir/export_filename(pid), or nil if the export failed
+  def self.export_pid(pid, output_dir, reraise: false)
+    solr_docs = export_documents(pid, reraise: reraise)
+    write_export(pid, solr_docs, output_dir) if solr_docs
+    solr_docs
+  end
+
+  # @param pid [String]
+  # @param solr_docs [Array<Hash>] documents from export_documents
+  # @param output_dir [String] an existing directory
+  # @return [String] path of the written file
+  def self.write_export(pid, solr_docs, output_dir)
+    path = File.join(output_dir, export_filename(pid))
+    File.write(path, JSON.pretty_generate(solr_docs))
+    path
+  end
+
+  # Is this object published to a site and viewable by anyone? Objects with no access level are
+  # treated as public, as Ability does (UNSPECIFIED_ACCESS_DECISION).
+  # @param solr_doc [Hash] an object's main document, from export_documents
+  # @return [Boolean]
+  def self.public_and_published?(solr_doc)
+    solr_doc = solr_doc.stringify_keys
+    access_levels = Array(solr_doc['access_control_levels_ssim'])
+    Array(solr_doc['publisher_ssim']).any? &&
+      access_levels.all? { |level| level == Dcv::AccessLevels::ACCESS_LEVEL_PUBLIC }
+  end
+
+  # Build the solr documents for a pid, as export_pid would write them, without writing anything.
+  # @param pid [String]
+  # @param reraise [Boolean] raise errors instead of logging them and returning nil
+  # @return [Array<Hash>, nil] the object's document followed by any proxy documents, or nil if it failed
+  def self.export_documents(pid, reraise: false)
+    active_fedora_object = nil
+    NUM_FEDORA_RETRY_ATTEMPTS.times do |i|
+      begin
+        active_fedora_object = ActiveFedora::Base.find(pid, cast: false)
+        break
+      rescue RestClient::RequestTimeout, Errno::EHOSTUNREACH => e
+        remaining_attempts = (NUM_FEDORA_RETRY_ATTEMPTS-1) - i
+        raise if remaining_attempts == 0
+        Rails.logger.error "Error: Could not connect to fedora. (#{e.class}: #{e.message}).  Will retry #{remaining_attempts} more #{remaining_attempts == 1 ? 'time' : 'times'} (after a #{DELAY_BETWEEN_FEDORA_RETRY_ATTEMPTS} second delay)."
+        sleep DELAY_BETWEEN_FEDORA_RETRY_ATTEMPTS
+      end
+    end
+    Dcv::Solr::DocumentAdapter::ActiveFedora(active_fedora_object).solr_documents
+  rescue SystemExit, Interrupt
+    # Allow system interrupt (ctrl+c)
+    raise
+  rescue Exception => e
+    puts "Encountered problem with #{pid}.  Skipping record.  Exception class: #{e.class.name}.  Message: #{e.message}"
+    raise if reraise
+    nil
+  end
+
   # @return SolrDocument
   def self.index_pid(pid, *args)
     # We found an object with the desired PID. Let's reindex it
