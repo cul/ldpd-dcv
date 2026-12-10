@@ -1,0 +1,356 @@
+[
+  {
+    "system_create_dtsi": "2018-02-27T22:20:14Z",
+    "system_modified_dtsi": "2020-01-14T21:50:23Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:69p8cz8xrr",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.11\",\"dsCreateDate\":\"2020-01-14T21:50:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":577,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+DC+DC.11\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.11\",\"dsCreateDate\":\"2020-01-14T21:50:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1052,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+RELS-EXT+RELS-EXT.11\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.4\",\"dsCreateDate\":\"2020-01-14T21:50:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2867,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+hyacinth_core+hyacinth_core.4\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2018-02-27T23:26:37Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":18,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.6\",\"dsCreateDate\":\"2020-01-14T21:50:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4839,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+descMetadata+descMetadata.6\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.6\",\"dsCreateDate\":\"2020-01-14T21:50:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":204,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+structMetadata+structMetadata.6\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2020-01-14T21:50:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:69p8cz8xrr+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Carnegie Public Library, Peterborough, England\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:ContentAggregator\"],\"objCreateDate\":\"2018-02-27T22:20:14Z\",\"objLastModDate\":\"2020-01-14T21:50:23Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A69p8cz8xrr/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A69p8cz8xrr/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:0zpc866vpg",
+      "info:fedora/cul:3ffbg79d2p",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-mn7x-ab56"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Carnegie Public Library, Peterborough, England",
+      "Carnegie Digital Past and Future",
+      "Carnegie Corporation of New York Records",
+      "52.56949849999999,-0.2405299",
+      "England Peterborough",
+      "England",
+      "Peterborough",
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Peterborough (England)",
+      "correspondence",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Reel 36",
+      "Earliest and latest dates taken from PDF file.",
+      "Document may address grants to additional locations.",
+      "English",
+      "1904-08-15",
+      "15-Aug-04",
+      "Business correspondence",
+      "Home Trust Company",
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/no2016143707",
+      "http://id.loc.gov/vocabulary/relators/cre",
+      "http://id.loc.gov/authorities/genreForms/gf2014026054",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/909854",
+      "http://id.worldcat.org/fast/997395",
+      "http://id.worldcat.org/fast/1082640",
+      "http://id.loc.gov/authorities/names/n85046803",
+      "http://vocab.getty.edu/aat/300026877"
+    ],
+    "dc_identifier_ssim": [
+      "publiclibraries_jwf",
+      "cul:69p8cz8xrr",
+      "ed1c7dae-d3dc-46b6-ad3b-5387ad6ee7ee"
+    ],
+    "dc_title_ssm": [
+      "Carnegie Public Library, Peterborough, England"
+    ],
+    "dc_title_teim": [
+      "Carnegie Public Library, Peterborough, England"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Carnegie Public Library, Peterborough, England"
+    ],
+    "title_si": "CARNEGIE PUBLIC LIBRARY PETERBOROUGH ENGLAND",
+    "title_display_ssm": [
+      "Carnegie Public Library, Peterborough, England"
+    ],
+    "lib_collection_ssm": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "identifier_ssim": [
+      "publiclibraries_jwf",
+      "ed1c7dae-d3dc-46b6-ad3b-5387ad6ee7ee"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_country_ssim": [
+      "England"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "Peterborough"
+    ],
+    "subject_topic_sim": [
+      "Public libraries"
+    ],
+    "subject_topic_ssm": [
+      "Public libraries"
+    ],
+    "subject_geographic_sim": [
+      "Peterborough (England)"
+    ],
+    "physical_description_form_aat_ssm": [
+      "correspondence"
+    ],
+    "physical_description_form_aat_sim": [
+      "correspondence"
+    ],
+    "lib_format_ssm": [
+      "correspondence"
+    ],
+    "lib_format_sim": [
+      "correspondence"
+    ],
+    "physical_description_extent_teim": [
+      "microfilm, 16 mm, b&w"
+    ],
+    "physical_description_extent_ssm": [
+      "microfilm, 16 mm, b&w"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "digitized microfilm"
+    ],
+    "primary_name_ssm": [
+      "Home Trust Company"
+    ],
+    "primary_name_sim": [
+      "Home Trust Company"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1904-08-15"
+    ],
+    "lib_text_genre_ssim": [
+      "Business correspondence"
+    ],
+    "lib_genre_ssim": [
+      "Business correspondence"
+    ],
+    "title_ssm": [
+      "Carnegie Public Library, Peterborough, England"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "collection_key_ssim": [
+      "4079753"
+    ],
+    "lib_name_sim": [
+      "Home Trust Company"
+    ],
+    "lib_name_teim": [
+      "Home Trust Company"
+    ],
+    "lib_all_subjects_ssm": [
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Peterborough (England)"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Peterborough (England)"
+    ],
+    "lib_name_ssm": [
+      "Home Trust Company"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "15-Aug-04"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/no2016143707",
+      "http://id.loc.gov/vocabulary/relators/cre",
+      "http://id.loc.gov/authorities/genreForms/gf2014026054",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/909854",
+      "http://id.worldcat.org/fast/997395",
+      "http://id.worldcat.org/fast/1082640",
+      "http://id.loc.gov/authorities/names/n85046803",
+      "http://vocab.getty.edu/aat/300026877",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1904,
+    "lib_end_date_year_itsi": 1904,
+    "lib_date_year_range_si": "1904-1904",
+    "lib_date_year_range_ss": "1904-1904",
+    "geo": [
+      "52.56949849999999,-0.2405299"
+    ],
+    "has_geo_bsi": true,
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c\",\"dc:title\":\"Carnegie Corporation of New York Records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079753\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series II. Files on Microfilm\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A. Gifts and Grants\",\"@id\":\"_:n1\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A.1. Libraries\",\"@id\":\"_:n2\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A.1.a. Free Public Library Buildings\",\"@id\":\"_:n3\"}}}}]}]",
+    "role_creator_ssim": [
+      "Home Trust Company"
+    ],
+    "lib_reproduction_note_notes_ssm": [
+      "Reel 36"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Earliest and latest dates taken from PDF file."
+    ],
+    "lib_content_note_notes_ssm": [
+      "Document may address grants to additional locations."
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:905qfttgdm",
+    "fedora_pid_uri_ssi": "info:fedora/cul:69p8cz8xrr",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "fulltext_tesim": [
+      "Carnegie Public Library, Peterborough, England",
+      "\nSKrso Ca^stle, \nDornoch, \n\nSutherland. \n\n: J \n\n\" X , T \n\n' h J K . \n\nAue:u8t 15 th, 1904. \n\nBear Mr. jTranlcs, \nPlease lionor t3ie calls of the proper ^tithori ties of tlie \n\nfollowing towns for suhs as needed to âŷ i'̂ or their Library ' \nBuildings, to the extent stated In each (jase; --\nPe t e rh o r oijgh, g •, Six Tlious an d P oun ds S tg •, \nPrest'onpans, Scot#, Fifteen Himdred Poiinds Stg», \nThurso, Scot., • \"'Two thousand pounds Stg., \n.\"Diekinson Collejje, Carlisle,Pa.. Fifty aousand T>olla:'-8 to \nco^iete t̂ e Honcure B. Conwa:'' Preparatory Stjhool Building. \n\nalso t}̂ . f o l l o w ! € p i o u a t s previously . \n•alloi«?d for Library ' \" , \" • • \nBenison,. Iowa, Tweftty-ti^e Hundrê J \"Oollars, ' . ^ \nIdah Colo., Four Hundred and'Forty-three Dollars.-\n\nPlease send cheeks as follows, to pay half cost of Or£an« \nthis summer mid-now r«ady to-l^e paid, * AX'b«rt • \n\n. m. Witwer, ketiiodist Ohuraĥ  Mupkin^ dOj . r,''v, U >s ' \n\n\n"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:69p8cz8xrr/structMetadata/Carnegie_IIA1a_Peterborough_England.pdf",
+    "proxyIn_ssi": "info:fedora/cul:69p8cz8xrr",
+    "proxyFor_ssi": "cul:905qfttgdm",
+    "index_ssi": "1",
+    "label_ssi": "Carnegie_IIA1a_Peterborough_England.pdf"
+  }
+]

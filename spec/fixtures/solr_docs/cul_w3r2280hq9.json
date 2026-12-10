@@ -1,0 +1,320 @@
+[
+  {
+    "system_create_dtsi": "2018-01-10T22:32:44Z",
+    "system_modified_dtsi": "2026-08-19T05:36:46Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:w3r2280hq9",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.21\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":563,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+DC+DC.21\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.20\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":974,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+RELS-EXT+RELS-EXT.20\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.8\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2051,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+hyacinth_core+hyacinth_core.8\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2018-01-10T22:33:48Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":15,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.10\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4388,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+descMetadata+descMetadata.10\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.10\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":190,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+structMetadata+structMetadata.10\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2020-01-15T00:48:49Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w3r2280hq9+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Telegram to Robert A. Franks\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2018-01-10T22:32:44Z\",\"objLastModDate\":\"2026-08-19T05:36:46Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw3r2280hq9/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw3r2280hq9/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:sxksn02wxp",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-3y9r-dt86"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Telegram to Robert A. Franks",
+      "Carnegie Digital Past and Future",
+      "Carnegie Corporation of New York Records",
+      "40.712775, -74.005973",
+      "Charitable uses, trusts, and foundations",
+      "New York (N.Y.)",
+      "correspondence",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "English",
+      "1924-09",
+      "[September 1924]",
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943",
+      "Box no. 74",
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n88025992",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/852380",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300026877"
+    ],
+    "dc_identifier_ssim": [
+      "carnegie_centennial_elw",
+      "cul:w3r2280hq9",
+      "6ca2fb70-f57c-4546-aa29-c406e6f16c48"
+    ],
+    "dc_title_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "dc_title_teim": [
+      "Telegram to Robert A. Franks"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Telegram to Robert A. Franks"
+    ],
+    "title_si": "TELEGRAM TO ROBERT A FRANKS",
+    "title_display_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "lib_collection_ssm": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "identifier_ssim": [
+      "carnegie_centennial_elw",
+      "6ca2fb70-f57c-4546-aa29-c406e6f16c48"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Charitable uses, trusts, and foundations"
+    ],
+    "subject_topic_ssm": [
+      "Charitable uses, trusts, and foundations"
+    ],
+    "dlc_group_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6"
+    ],
+    "subject_geographic_sim": [
+      "New York (N.Y.)"
+    ],
+    "type_of_resource_ssm": [
+      "text"
+    ],
+    "physical_description_form_aat_ssm": [
+      "correspondence"
+    ],
+    "physical_description_form_aat_sim": [
+      "correspondence"
+    ],
+    "lib_format_ssm": [
+      "correspondence"
+    ],
+    "lib_format_sim": [
+      "correspondence"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "primary_name_ssm": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "primary_name_sim": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1924-09"
+    ],
+    "title_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "6ca2fb70-f57c-4546-aa29-c406e6f16c48",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "collection_key_ssim": [
+      "4079753"
+    ],
+    "lib_name_sim": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "lib_name_teim": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "lib_all_subjects_ssm": [
+      "Charitable uses, trusts, and foundations",
+      "New York (N.Y.)"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Charitable uses, trusts, and foundations",
+      "New York (N.Y.)"
+    ],
+    "lib_name_ssm": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "correspondence"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 74"
+    ],
+    "lib_shelf_box_sim": [
+      "74"
+    ],
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+      "Box no. 74"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "[September 1924]"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "New York (N.Y.)"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "New York (N.Y.)"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n88025992",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/852380",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300026877",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "lib_start_date_year_itsi": 1924,
+    "lib_end_date_year_itsi": 1924,
+    "lib_date_year_range_si": "1924-1924",
+    "lib_date_year_range_ss": "1924-1924",
+    "geo": [
+      "40.712775,-74.005973"
+    ],
+    "has_geo_bsi": true,
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c\",\"dc:title\":\"Carnegie Corporation of New York Records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079753\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series III. Grants\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"III.A. Grant files, ca.1911-1988\",\"@id\":\"_:n1\"}}]}]",
+    "role_author_ssim": [
+      "Keppel, Frederick P. (Frederick Paul), 1875-1943"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:489030",
+    "fedora_pid_uri_ssi": "info:fedora/cul:w3r2280hq9",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:w3r2280hq9/structMetadata/Telegram%20to%20Robert%20A.%20Franks",
+    "proxyIn_ssi": "info:fedora/cul:w3r2280hq9",
+    "proxyFor_ssi": "ldpd:489030",
+    "index_ssi": "1",
+    "label_ssi": "Telegram to Robert A. Franks"
+  }
+]

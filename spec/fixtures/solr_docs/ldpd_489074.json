@@ -1,0 +1,254 @@
+[
+  {
+    "system_create_dtsi": "2014-10-11T06:08:10Z",
+    "system_modified_dtsi": "2026-08-19T07:03:03Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "ldpd:489074",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.22\",\"dsCreateDate\":\"2026-08-19T07:03:03Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":818,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+DC+DC.22\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.23\",\"dsCreateDate\":\"2026-08-19T07:03:03Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1252,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+RELS-EXT+RELS-EXT.23\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"1200920028.tif\",\"dsVersionID\":\"content.4\",\"dsCreateDate\":\"2026-08-16T16:58:35Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_WORKING_BUCKET_NAME/fstore/archive/preservation/customer_orders/data/2012/order_120092/1200920028.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.3\",\"dsCreateDate\":\"2025-01-12T21:17:58Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1513,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+RELS-INT+RELS-INT.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.jpg\",\"dsVersionID\":\"thumbnail.0\",\"dsCreateDate\":\"2014-11-05T19:02:20Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jpeg\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22571,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+thumbnail+thumbnail.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"zoom\":{\"dsLabel\":\"zoom.jp2\",\"dsVersionID\":\"zoom.0\",\"dsCreateDate\":\"2014-11-05T20:16:29Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jp2\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3250560,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+zoom+zoom.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.3\",\"dsCreateDate\":\"2026-08-19T05:36:52Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":458,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+hyacinth_core+hyacinth_core.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2018-01-10T22:33:30Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.11\",\"dsCreateDate\":\"2026-08-19T05:36:53Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1863,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+descMetadata+descMetadata.11\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-19T07:03:03Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/4b/2d/7e/29/4b2d7e29-023d-4fcc-8d0e-754242c05310/4b2d7e29-023d-4fcc-8d0e-754242c05310-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.2\",\"dsCreateDate\":\"2026-08-19T05:36:53Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489074+accessControlMetadata+accessControlMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Tin Plate Rolodex Card for Helen Keller\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2014-10-11T06:08:10Z\",\"objLastModDate\":\"2026-08-19T07:03:03Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A489074/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A489074/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Resource",
+    "region_featured_ssim": "1052,277,1106,1106",
+    "cul_member_of_ssim": "info:fedora/cul:stqjq2bx3g",
+    "cul_obsolete_from_ssim": "info:fedora/cul:stqjq2bx3g",
+    "publisher_ssim": [
+      "info:fedora/cul:sxksn02wxp",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-mzk3-8e69"
+    ],
+    "ns4_region_featured_ssim": "1052,277,1106,1106",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "ns5_region_featured_ssim": "1052,277,1106,1106",
+    "all_text_teim": [
+      "Tin Plate Rolodex Card for Helen Keller",
+      "Carnegie Digital Past and Future",
+      "1200920028.tif",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_format_ssm": [
+      "image/tiff"
+    ],
+    "dc_format_sim": [
+      "image/tiff"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:489074",
+      "apt://columbia.edu/prd.custord/data/2012/order#120092/1200920028.tif",
+      "carnegie_centennial_hhg _000",
+      "4b2d7e29-023d-4fcc-8d0e-754242c05310"
+    ],
+    "dc_source_ssm": [
+      "/fstore/archive/ldpd/preservation/customer_orders/data/2012/order#120092/1200920028.tif"
+    ],
+    "dc_source_teim": [
+      "/fstore/archive/ldpd/preservation/customer_orders/data/2012/order#120092/1200920028.tif"
+    ],
+    "dc_title_ssm": [
+      "Tin Plate Rolodex Card for Helen Keller"
+    ],
+    "dc_title_teim": [
+      "Tin Plate Rolodex Card for Helen Keller"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "Tin Plate Rolodex Card for Helen Keller"
+    ],
+    "title_si": "TIN PLATE ROLODEX CARD FOR HELEN KELLER",
+    "title_display_ssm": [
+      "Tin Plate Rolodex Card for Helen Keller"
+    ],
+    "identifier_ssim": [
+      "apt://columbia.edu/prd.custord/data/2012/order#120092/1200920028.tif",
+      "carnegie_centennial_hhg _000",
+      "4b2d7e29-023d-4fcc-8d0e-754242c05310"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "dlc_group_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6"
+    ],
+    "title_ssm": [
+      "Tin Plate Rolodex Card for Helen Keller"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "4b2d7e29-023d-4fcc-8d0e-754242c05310",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "lib_original_file_name_notes_ssm": [
+      "1200920028.tif"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "ldpd:489074",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:489074",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail",
+      "zoom"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/ldpd:489074/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"24832061\"]},\"info:fedora/ldpd:489074/content\":{\"extent\":[\"26029856\"],\"format\":[\"image/tiff\"],\"image_length\":[\"1660\"],\"image_width\":[\"2611\"],\"resolution_unit\":[\"2\"],\"foaf_thumbnail\":[\"info:fedora/ldpd:489074/thumbnail\"],\"foaf_zooming\":[\"info:fedora/ldpd:489074/zoom\"]},\"info:fedora/ldpd:489074/thumbnail\":{\"extent\":[\"22571\"],\"format\":[\"jpg\"],\"format_of\":[\"info:fedora/ldpd:489074/thumbnail\"],\"image_length\":[\"162\"],\"image_width\":[\"256\"]},\"info:fedora/ldpd:489074/zoom\":{\"extent\":[\"3250560\"],\"format\":[\"jp2\"],\"format_of\":[\"info:fedora/ldpd:489074/zoom\"],\"image_length\":[\"1660\"],\"image_width\":[\"2611\"]}}",
+    "extent_ssim": "26029856",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+
+    ],
+    "image_width_isi": 2611,
+    "image_height_isi": 1660
+  }
+]

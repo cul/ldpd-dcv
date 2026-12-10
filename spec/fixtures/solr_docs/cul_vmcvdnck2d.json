@@ -1,0 +1,197 @@
+[
+  {
+    "system_create_dtsi": "2015-05-05T15:14:53Z",
+    "system_modified_dtsi": "2021-01-16T18:02:23Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "Concept",
+    "id": "cul:vmcvdnck2d",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.47\",\"dsCreateDate\":\"2021-01-16T18:02:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":484,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+DC+DC.47\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.79\",\"dsCreateDate\":\"2021-01-16T18:02:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1056,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+RELS-EXT+RELS-EXT.79\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"description\":{\"dsLabel\":\"Textual Description of Concept\",\"dsVersionID\":\"description.0\",\"dsCreateDate\":\"2016-11-27T18:43:40Z\",\"dsState\":\"A\",\"dsMIME\":\"text/markdown\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2193,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+description+description.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.21\",\"dsCreateDate\":\"2021-01-16T18:02:23Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":425,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+hyacinth_core+hyacinth_core.21\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2016-11-28T21:35:59Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.33\",\"dsCreateDate\":\"2018-03-13T21:40:10Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1000,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:vmcvdnck2d+descMetadata+descMetadata.33\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"DLC Catalog\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:Concept\"],\"objCreateDate\":\"2015-05-05T15:14:53Z\",\"objLastModDate\":\"2021-01-16T18:02:23Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Avmcvdnck2d/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Avmcvdnck2d/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "title_ssim": "Digital Library Collections",
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "source_ssim": "https://dlc.library.columbia.edu/catalog",
+    "ezid_doi_ssim": [
+      "doi:10.7916/D82N52S7"
+    ],
+    "short_title_ssim": "DLC Catalog",
+    "slug_ssim": "catalog",
+    "has_model_ssim": "info:fedora/ldpd:Concept",
+    "is_constituent_of_ssim": "info:fedora/cul:np5hqbzkwx",
+    "all_text_teim": [
+      "DLC Catalog",
+      "Publish Targets",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "cul:vmcvdnck2d",
+      "750c4a08-872a-4908-b7d3-0b78f318a58d"
+    ],
+    "dc_title_ssm": [
+      "DLC Catalog"
+    ],
+    "dc_title_teim": [
+      "DLC Catalog"
+    ],
+    "dc_type_ssm": [
+      "Publish Target"
+    ],
+    "dc_type_sim": [
+      "Publish Target"
+    ],
+    "title_teim": [
+      "DLC Catalog"
+    ],
+    "title_si": "DLC CATALOG",
+    "title_display_ssm": [
+      "DLC Catalog"
+    ],
+    "identifier_ssim": [
+      "750c4a08-872a-4908-b7d3-0b78f318a58d"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "DLC Catalog"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Publish Targets"
+    ],
+    "lib_project_full_ssim": [
+      "Publish Targets"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "concept"
+    ],
+    "index_type_label_ssi": [
+      "EMPTY"
+    ],
+    "cul_number_of_members_isi": 0,
+    "structured_bsi": false,
+    "fedora_pid_uri_ssi": "info:fedora/cul:vmcvdnck2d",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "descMetadata",
+      "description",
+      "hyacinth_core",
+      "hyacinth_struct"
+    ]
+  }
+]

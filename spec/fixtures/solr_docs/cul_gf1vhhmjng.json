@@ -1,0 +1,301 @@
+[
+  {
+    "system_create_dtsi": "2020-03-16T21:45:52Z",
+    "system_modified_dtsi": "2020-03-19T18:16:46Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:gf1vhhmjng",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.4\",\"dsCreateDate\":\"2020-03-19T18:16:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":549,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+DC+DC.4\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.4\",\"dsCreateDate\":\"2020-03-19T18:16:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1130,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+RELS-EXT+RELS-EXT.4\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2020-03-16T21:45:52Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1554,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2020-03-19T18:16:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3235,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2020-03-16T21:45:54Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.2\",\"dsCreateDate\":\"2020-03-16T22:08:02Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":35,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+hyacinth_struct+hyacinth_struct.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.0\",\"dsCreateDate\":\"2020-03-19T18:16:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":236,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gf1vhhmjng+structMetadata+structMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Amusements: Bug House\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:ContentAggregator\"],\"objCreateDate\":\"2020-03-16T21:45:52Z\",\"objLastModDate\":\"2020-03-19T18:16:46Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Agf1vhhmjng/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Agf1vhhmjng/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42",
+      "info:fedora/cul:j9kd51c5qb",
+      "info:fedora/cul:905qfttfbb"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-3ygj-wx84"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:w0vt4b8jvb",
+    "all_text_teim": [
+      "Amusements: Bug House",
+      "Photographs from the Frederick Fried Coney Island collection",
+      "Frederick Fried Coney Island collection",
+      "Amusements",
+      "photographs",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Bug House show front for amusement attraction, carried by a carnival. Ca. 1908.",
+      "1908",
+      "circa 1908",
+      "Box no. 1, Folder no. 1",
+      "http://id.library.columbia.edu/term/2094dc01-6e6c-4a09-b386-e6dd9d9b66fb",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/00808105",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "RBML_ci_00000002",
+      "cul:gf1vhhmjng",
+      "145dd96d-587f-4acf-8625-c1bf98fbc3dd"
+    ],
+    "dc_title_ssm": [
+      "Amusements: Bug House"
+    ],
+    "dc_title_teim": [
+      "Amusements: Bug House"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Amusements: Bug House"
+    ],
+    "title_si": "AMUSEMENTS BUG HOUSE",
+    "title_display_ssm": [
+      "Amusements: Bug House"
+    ],
+    "lib_collection_ssm": [
+      "Frederick Fried Coney Island collection"
+    ],
+    "identifier_ssim": [
+      "RBML_ci_00000002",
+      "145dd96d-587f-4acf-8625-c1bf98fbc3dd"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Amusements"
+    ],
+    "subject_topic_ssm": [
+      "Amusements"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_extent_teim": [
+      "3.75 x 5.75"
+    ],
+    "physical_description_extent_ssm": [
+      "3.75 x 5.75"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1908"
+    ],
+    "title_ssm": [
+      "Amusements: Bug House"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Frederick Fried Coney Island collection"
+    ],
+    "collection_key_ssim": [
+      "8857048"
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+      "Amusements"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Amusements"
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 1, Folder no. 1"
+    ],
+    "lib_shelf_box_sim": [
+      "1"
+    ],
+    "lib_shelf_folder_sim": [
+      "1"
+    ],
+    "location_shelf_locator_ssm": [
+      "Box no. 1, Folder no. 1"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "circa 1908"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/2094dc01-6e6c-4a09-b386-e6dd9d9b66fb",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/00808105",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Photographs from the Frederick Fried Coney Island collection"
+    ],
+    "lib_project_full_ssim": [
+      "Photographs from the Frederick Fried Coney Island collection"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1908,
+    "lib_end_date_year_itsi": 1908,
+    "lib_date_year_range_si": "1908-1908",
+    "lib_date_year_range_ss": "1908-1908",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/2094dc01-6e6c-4a09-b386-e6dd9d9b66fb\",\"dc:title\":\"Frederick Fried Coney Island collection\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/8857048\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series I: Photographs, 1894-2001 undated\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"Subseries I.1: Photographic Prints, 1894-2001, undated\",\"@id\":\"_:n1\"}}]}]",
+    "lib_untyped_notes_ssm": [
+      "Bug House show front for amusement attraction, carried by a carnival. Ca. 1908."
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:v15dv41qsz",
+    "fedora_pid_uri_ssi": "info:fedora/cul:gf1vhhmjng",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:gf1vhhmjng/structMetadata/Recto",
+    "proxyIn_ssi": "info:fedora/cul:gf1vhhmjng",
+    "proxyFor_ssi": "cul:v15dv41qsz",
+    "index_ssi": "1",
+    "label_ssi": "Recto"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:gf1vhhmjng/structMetadata/Verso",
+    "proxyIn_ssi": "info:fedora/cul:gf1vhhmjng",
+    "proxyFor_ssi": "cul:xd2547d9wf",
+    "index_ssi": "2",
+    "label_ssi": "Verso"
+  }
+]

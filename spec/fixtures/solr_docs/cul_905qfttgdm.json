@@ -1,0 +1,241 @@
+[
+  {
+    "system_create_dtsi": "2018-02-27T23:26:36Z",
+    "system_modified_dtsi": "2026-09-05T20:36:30Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "cul:905qfttgdm",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.13\",\"dsCreateDate\":\"2026-09-05T20:36:30Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":808,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+DC+DC.13\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.14\",\"dsCreateDate\":\"2026-09-05T20:36:30Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1438,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+RELS-EXT+RELS-EXT.14\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.3\",\"dsCreateDate\":\"2025-03-26T09:53:05Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1022,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+RELS-INT+RELS-INT.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"Carnegie_IIA1a_Peterborough_England.pdf\",\"dsVersionID\":\"content.1\",\"dsCreateDate\":\"2026-08-14T21:20:06Z\",\"dsState\":\"A\",\"dsMIME\":\"application/pdf\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_PRESERVATION_BUCKET_NAME/RBML/carnegiedpf/series_ii/4079753_carnegie_series_II_IIa1a_Free_Public_Library_Buildings_001-3df65ab3-2f9c-4457-a7f8-92195f77ef38/data/objects/PDFs_Roll_001-036/Carnegie_IIA1a_Peterborough_England.pdf\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"SHA-256\",\"dsChecksum\":\"ExceptionReadingStream\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.1\",\"dsCreateDate\":\"2020-01-14T21:50:24Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":276,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+hyacinth_core+hyacinth_core.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2018-02-27T23:26:36Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"fulltext\":{\"dsLabel\":\"fulltext\",\"dsVersionID\":\"fulltext.0\",\"dsCreateDate\":\"2018-02-27T23:26:40Z\",\"dsState\":\"A\",\"dsMIME\":\"text/plain\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":984,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+fulltext+fulltext.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.5\",\"dsCreateDate\":\"2025-12-31T18:28:06Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1596,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+descMetadata+descMetadata.5\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.pdf\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-23T02:32:48Z\",\"dsState\":\"A\",\"dsMIME\":\"application/pdf\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/11/15/14/f5/111514f5-fca0-46bd-ae07-44bd8e7f8861/111514f5-fca0-46bd-ae07-44bd8e7f8861-access.pdf\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"poster\":{\"dsLabel\":\"poster.png\",\"dsVersionID\":\"poster.1\",\"dsCreateDate\":\"2026-09-05T20:36:30Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/11/15/14/f5/111514f5-fca0-46bd-ae07-44bd8e7f8861/111514f5-fca0-46bd-ae07-44bd8e7f8861-poster.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.2\",\"dsCreateDate\":\"2025-12-31T18:28:06Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:905qfttgdm+accessControlMetadata+accessControlMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Carnegie_IIA1a_Peterborough_England.pdf\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2018-02-27T23:26:36Z\",\"objLastModDate\":\"2026-09-05T20:36:30Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A905qfttgdm/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A905qfttgdm/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Resource",
+      "http://pcdm.org/models#Object"
+    ],
+    "region_featured_ssim": "102,164,412,412",
+    "cul_member_of_ssim": "info:fedora/cul:69p8cz8xrr",
+    "publisher_ssim": [
+      "info:fedora/cul:0zpc866vpg",
+      "info:fedora/cul:3ffbg79d2p",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-th95-ba90"
+    ],
+    "ns4_region_featured_ssim": "102,164,412,412",
+    "original_name_ssim": "/PDFs_Roll_001-036/Carnegie_IIA1a_Peterborough_England.pdf",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Carnegie_IIA1a_Peterborough_England.pdf",
+      "Carnegie Digital Past and Future",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "publiclibraries_jwf_001",
+      "cul:905qfttgdm",
+      "111514f5-fca0-46bd-ae07-44bd8e7f8861"
+    ],
+    "dc_source_ssm": [
+      "/digital/preservation/RBML/carnegiedpf/series_ii/4079753_carnegie_series_II_IIa1a_Free_Public_Library_Buildings_001-3df65ab3-2f9c-4457-a7f8-92195f77ef38/data/objects/PDFs_Roll_001-036/Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "dc_source_teim": [
+      "/digital/preservation/RBML/carnegiedpf/series_ii/4079753_carnegie_series_II_IIa1a_Free_Public_Library_Buildings_001-3df65ab3-2f9c-4457-a7f8-92195f77ef38/data/objects/PDFs_Roll_001-036/Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "dc_title_ssm": [
+      "Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "dc_title_teim": [
+      "Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "dc_type_ssm": [
+      "Text"
+    ],
+    "dc_type_sim": [
+      "Text"
+    ],
+    "title_teim": [
+      "Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "title_si": "CARNEGIEIIA1APETERBOROUGHENGLANDPDF",
+    "title_display_ssm": [
+      "Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "identifier_ssim": [
+      "publiclibraries_jwf_001",
+      "111514f5-fca0-46bd-ae07-44bd8e7f8861"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "111514f5-fca0-46bd-ae07-44bd8e7f8861",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:905qfttgdm",
+    "fedora_pid_uri_ssi": "info:fedora/cul:905qfttgdm",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "fulltext",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "poster"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/cul:905qfttgdm/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"306966\"]},\"info:fedora/cul:905qfttgdm/content\":{\"extent\":[\"1624602\"],\"\":[\"urn:sha256:0a04a4b6b8f13c8a35201435965157830c82872a1d8673fdefae6e6e72f6acf5\",\"Carnegie_IIA1a_Peterborough_England.pdf\"],\"orientation\":[\"top-left\"]},\"info:fedora/cul:905qfttgdm/poster\":{\"extent\":[\"427697\"]}}",
+    "extent_ssim": "1624602",
+    "fulltext_tesim": [
+      "Carnegie_IIA1a_Peterborough_England.pdf",
+      "\nSKrso Ca^stle, \nDornoch, \n\nSutherland. \n\n: J \n\n\" X , T \n\n' h J K . \n\nAue:u8t 15 th, 1904. \n\nBear Mr. jTranlcs, \nPlease lionor t3ie calls of the proper ^tithori ties of tlie \n\nfollowing towns for suhs as needed to âŷ i'̂ or their Library ' \nBuildings, to the extent stated In each (jase; --\nPe t e rh o r oijgh, g •, Six Tlious an d P oun ds S tg •, \nPrest'onpans, Scot#, Fifteen Himdred Poiinds Stg», \nThurso, Scot., • \"'Two thousand pounds Stg., \n.\"Diekinson Collejje, Carlisle,Pa.. Fifty aousand T>olla:'-8 to \nco^iete t̂ e Honcure B. Conwa:'' Preparatory Stjhool Building. \n\nalso t}̂ . f o l l o w ! € p i o u a t s previously . \n•alloi«?d for Library ' \" , \" • • \nBenison,. Iowa, Tweftty-ti^e Hundrê J \"Oollars, ' . ^ \nIdah Colo., Four Hundred and'Forty-three Dollars.-\n\nPlease send cheeks as follows, to pay half cost of Or£an« \nthis summer mid-now r«ady to-l^e paid, * AX'b«rt • \n\n. m. Witwer, ketiiodist Ohuraĥ  Mupkin^ dOj . r,''v, U >s ' \n\n\n"
+    ],
+    "original_name_tesim": [
+      "PDFs_Roll_001-036 Carnegie_IIA1a_Peterborough_England.pdf"
+    ],
+    "image_width_isi": 609,
+    "image_height_isi": 768
+  }
+]

@@ -1,0 +1,238 @@
+[
+  {
+    "system_create_dtsi": "2017-10-26T16:21:03Z",
+    "system_modified_dtsi": "2026-08-22T05:00:20Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "cul:gtht76hg0c",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.11\",\"dsCreateDate\":\"2026-08-22T05:00:20Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":781,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+DC+DC.11\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.11\",\"dsCreateDate\":\"2026-08-22T05:00:19Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1340,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+RELS-EXT+RELS-EXT.11\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.4\",\"dsCreateDate\":\"2024-12-28T15:07:35Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1346,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+RELS-INT+RELS-INT.4\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"LCAAJ_75_AnsSheet_45273_BB1-10_003.tif\",\"dsVersionID\":\"content.1\",\"dsCreateDate\":\"2026-08-16T06:32:50Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_PRESERVATION_BUCKET_NAME/RBML/LCAAJ/LCAAJ_BlueBook_ur_01-b01084be-06be-47b7-ae2b-fec9cd79e12b/data/objects/Columbia_LCAAJ_14-003_Shipment001/LCAAJ_Box075/TIFFs/LCAAJ_75_AnsSheet_45273/LCAAJ_75_AnsSheet_45273_BB1-10_003.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"SHA-256\",\"dsChecksum\":\"ExceptionReadingStream\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2017-10-26T16:21:04Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":78,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2017-10-26T16:21:04Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.jpg\",\"dsVersionID\":\"thumbnail.0\",\"dsCreateDate\":\"2017-10-26T16:21:18Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jpeg\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":16881,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+thumbnail+thumbnail.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.2\",\"dsCreateDate\":\"2026-01-09T00:49:56Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1217,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+descMetadata+descMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-22T05:00:20Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/91/72/e4/dc/9172e4dc-03ff-4583-8775-385c27fe9685/9172e4dc-03ff-4583-8775-385c27fe9685-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-09T00:49:56Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":861,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:gtht76hg0c+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"blue book page 003\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2017-10-26T16:21:03Z\",\"objLastModDate\":\"2026-08-22T05:00:20Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Agtht76hg0c/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Agtht76hg0c/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Resource",
+      "http://pcdm.org/models#Object"
+    ],
+    "region_featured_ssim": "482,737,1924,1924",
+    "cul_member_of_ssim": "info:fedora/cul:gtht76hg0b",
+    "publisher_ssim": [
+      "info:fedora/cul:m0cfxpnx5d",
+      "info:fedora/cul:stqjq2bx04"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/D85M7BSW"
+    ],
+    "ns4_region_featured_ssim": "482,737,1924,1924",
+    "original_name_ssim": "LCAAJ_75_AnsSheet_45273_BB1-10_003.tif",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:5mkkwh713z",
+    "all_text_teim": [
+      "blue book page 003",
+      "Language and Culture Archive of Ashkenazic Jewry",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "bb45273_001_003",
+      "cul:gtht76hg0c",
+      "9172e4dc-03ff-4583-8775-385c27fe9685"
+    ],
+    "dc_source_ssm": [
+      "/digital/preservation/RBML/LCAAJ/LCAAJ_BlueBook_ur_01-b01084be-06be-47b7-ae2b-fec9cd79e12b/data/objects/Columbia_LCAAJ_14-003_Shipment001/LCAAJ_Box075/TIFFs/LCAAJ_75_AnsSheet_45273/LCAAJ_75_AnsSheet_45273_BB1-10_003.tif"
+    ],
+    "dc_source_teim": [
+      "/digital/preservation/RBML/LCAAJ/LCAAJ_BlueBook_ur_01-b01084be-06be-47b7-ae2b-fec9cd79e12b/data/objects/Columbia_LCAAJ_14-003_Shipment001/LCAAJ_Box075/TIFFs/LCAAJ_75_AnsSheet_45273/LCAAJ_75_AnsSheet_45273_BB1-10_003.tif"
+    ],
+    "dc_title_ssm": [
+      "blue book page 003"
+    ],
+    "dc_title_teim": [
+      "blue book page 003"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "blue book page 003"
+    ],
+    "title_si": "BLUE BOOK PAGE 003",
+    "title_display_ssm": [
+      "blue book page 003"
+    ],
+    "identifier_ssim": [
+      "bb45273_001_003",
+      "9172e4dc-03ff-4583-8775-385c27fe9685"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "blue book page 003"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "9172e4dc-03ff-4583-8775-385c27fe9685",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "lib_project_full_ssim": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "project_key_ssim": [
+      "LCAAJ"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:gtht76hg0c",
+    "fedora_pid_uri_ssi": "info:fedora/cul:gtht76hg0c",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/cul:gtht76hg0c/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"15251486\"]},\"info:fedora/cul:gtht76hg0c/content\":{\"extent\":[\"30336368\"],\"\":[\"urn:sha256:d4bb77244c8c33541d608dcdf3cc90c09029c9dd1a2f815231ba2813cc9918e2\",\"LCAAJ_75_AnsSheet_45273_BB1-10_003.tif\"],\"image_length\":[\"3499\"],\"image_width\":[\"2888\"],\"orientation\":[\"top-left\"],\"foaf_zooming\":[\"info:fedora/cul:gtht76hg0c/thumbnail\"]},\"info:fedora/cul:gtht76hg0c/thumbnail\":{\"extent\":[\"16881\"],\"format\":[\"jpg\"],\"image_length\":[\"3499\"],\"image_width\":[\"2888\"]}}",
+    "extent_ssim": "30336368",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+      "LCAAJ_75_AnsSheet_45273_BB1-10_003.tif"
+    ],
+    "image_width_isi": 2888,
+    "image_height_isi": 3499
+  }
+]

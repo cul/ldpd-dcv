@@ -1,0 +1,247 @@
+[
+  {
+    "system_create_dtsi": "2013-05-25T02:20:13Z",
+    "system_modified_dtsi": "2026-08-22T02:10:37Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "ldpd:138213",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.20\",\"dsCreateDate\":\"2026-08-22T02:10:37Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":858,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+DC+DC.20\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.10\",\"dsCreateDate\":\"2026-08-22T02:10:37Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1034,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+RELS-EXT+RELS-EXT.10\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.12\",\"dsCreateDate\":\"2025-01-04T06:34:34Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2129,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+RELS-INT+RELS-INT.12\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"rbml_css_0801v.tif\",\"dsVersionID\":\"content.3\",\"dsCreateDate\":\"2026-08-16T01:59:53Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_WORKING_BUCKET_NAME/fstore/diskonly/preservation/css-new/data/rbml_css_0801/rbml_css_0801v.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web850\":{\"dsLabel\":\"web850.png\",\"dsVersionID\":\"web850.0\",\"dsCreateDate\":\"2013-05-25T02:20:15Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2496932,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+web850+web850.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web1500\":{\"dsLabel\":\"web1500.png\",\"dsVersionID\":\"web1500.0\",\"dsCreateDate\":\"2013-05-25T02:20:15Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":7844407,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+web1500+web1500.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"techMetadata\":{\"dsLabel\":\"/fstore/archive/ldpd/preservation/css/bags/rbml_css_0801/data/rbml_css_0801/rbml_css_0801v.tif.fits.xml\",\"dsVersionID\":\"techMetadata.0\",\"dsCreateDate\":\"2013-05-25T02:20:16Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":8009,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+techMetadata+techMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"zoom\":{\"dsLabel\":\"zoom.jp2\",\"dsVersionID\":\"zoom.0\",\"dsCreateDate\":\"2014-07-25T05:25:22Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jp2\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":50848572,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+zoom+zoom.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.png\",\"dsVersionID\":\"thumbnail.6\",\"dsCreateDate\":\"2015-02-19T06:19:18Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":47113,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+thumbnail+thumbnail.6\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2023-03-29T12:15:45Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":350,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2023-03-29T12:15:45Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2026-01-01T20:35:03Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1729,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-22T02:10:37Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/7c/2d/ca/58/7c2dca58-41f5-4966-92be-8bceaf9da6fd/7c2dca58-41f5-4966-92be-8bceaf9da6fd-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-01T20:35:03Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138213+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"verso\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2013-05-25T02:20:13Z\",\"objLastModDate\":\"2026-08-22T02:10:37Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A138213/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A138213/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Resource",
+    "region_featured_ssim": "1489,499,1996,1996",
+    "cul_member_of_ssim": "info:fedora/ldpd:138211",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:v15dv41p6f"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/0m9h-jm47"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:kh189321tg",
+    "all_text_teim": [
+      "verso",
+      "Community Service Society Records",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_format_ssm": [
+      "image/tiff"
+    ],
+    "dc_format_sim": [
+      "image/tiff"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:138213",
+      "/fstore/archive/ldpd/preservation/css/bags/rbml_css_0801/data/rbml_css_0801/rbml_css_0801v.tif",
+      "rbml_css_0801v",
+      "rbml.css.0801_001_002",
+      "7c2dca58-41f5-4966-92be-8bceaf9da6fd"
+    ],
+    "dc_source_ssm": [
+      "/fstore/archive/ldpd/preservation/css/bags/rbml_css_0801/data/rbml_css_0801/rbml_css_0801v.tif"
+    ],
+    "dc_source_teim": [
+      "/fstore/archive/ldpd/preservation/css/bags/rbml_css_0801/data/rbml_css_0801/rbml_css_0801v.tif"
+    ],
+    "dc_title_ssm": [
+      "verso"
+    ],
+    "dc_title_teim": [
+      "verso"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "verso"
+    ],
+    "title_si": "VERSO",
+    "title_display_ssm": [
+      "verso"
+    ],
+    "identifier_ssim": [
+      "/fstore/archive/ldpd/preservation/css/bags/rbml_css_0801/data/rbml_css_0801/rbml_css_0801v.tif",
+      "rbml_css_0801v",
+      "rbml.css.0801_001_002",
+      "7c2dca58-41f5-4966-92be-8bceaf9da6fd"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "verso"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "7c2dca58-41f5-4966-92be-8bceaf9da6fd",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+      "https://css.cul.columbia.edu/catalog/rbml_css_0801"
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[{\"access\":\"object in context\",\"usage\":\"primary display\",\"url\":\"https://css.cul.columbia.edu/catalog/rbml_css_0801\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Community Service Society Records"
+    ],
+    "lib_project_full_ssim": [
+      "Community Service Society Records"
+    ],
+    "project_key_ssim": [
+      "community_service_society"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/CNE/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "ldpd:138213",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:138213",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "techMetadata",
+      "thumbnail",
+      "web1500",
+      "web850",
+      "zoom"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/ldpd:138213/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"66144177\"]},\"info:fedora/ldpd:138213/web1500\":{\"extent\":[\"7844407\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:138213/content\"],\"image_length\":[\"1074\"],\"image_width\":[\"1500\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:138213/web850\":{\"extent\":[\"2496932\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:138213/content\"],\"image_length\":[\"609\"],\"image_width\":[\"850\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:138213/zoom\":{\"format\":[\"image/jp2\"],\"format_of\":[\"info:fedora/ldpd:138213/content\"],\"image_length\":[\"2995\"],\"image_width\":[\"4182\"]},\"info:fedora/ldpd:138213/thumbnail\":{\"extent\":[\"47113\"],\"format\":[\"png\"],\"format_of\":[\"info:fedora/ldpd:138213/thumbnail\"],\"image_length\":[\"183\"],\"image_width\":[\"256\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:138213/content\":{\"image_length\":[\"2995\"],\"image_width\":[\"4182\"],\"foaf_thumbnail\":[\"info:fedora/ldpd:138213/thumbnail\"],\"foaf_zooming\":[\"info:fedora/ldpd:138213/zoom\"]}}",
+    "extent_ssim": "0",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+
+    ],
+    "image_width_isi": 4182,
+    "image_height_isi": 2995
+  }
+]

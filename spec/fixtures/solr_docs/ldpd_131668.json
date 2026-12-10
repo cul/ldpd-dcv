@@ -1,0 +1,351 @@
+[
+  {
+    "system_create_dtsi": "2012-07-23T22:38:04Z",
+    "system_modified_dtsi": "2023-05-05T19:51:22Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "ldpd:131668",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.6\",\"dsCreateDate\":\"2023-05-05T19:51:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":572,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+DC+DC.6\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.14\",\"dsCreateDate\":\"2023-05-05T19:51:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":934,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+RELS-EXT+RELS-EXT.14\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"descMetadata.8\",\"dsCreateDate\":\"2023-05-05T19:51:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":4856,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+descMetadata+descMetadata.8\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"rightsMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"rightsMetadata.0\",\"dsCreateDate\":\"2012-07-23T22:38:04Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":594,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+rightsMetadata+rightsMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.2\",\"dsCreateDate\":\"2023-05-05T19:51:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":230,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+structMetadata+structMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.3\",\"dsCreateDate\":\"2023-05-05T19:51:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2511,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+hyacinth_core+hyacinth_core.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2023-04-25T20:12:53Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":29,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2023-04-25T20:26:02Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131668+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Winter View of Lake Pelican, Orr, Minnesota\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:ContentAggregator\"],\"objCreateDate\":\"2012-07-23T22:38:04Z\",\"objLastModDate\":\"2023-05-05T19:51:22Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A131668/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A131668/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "cul_member_of_ssim": "info:fedora/ldpd:130509",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/t2cq-j262"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:9ghx3ffdv0",
+    "all_text_teim": [
+      "Winter View of Lake Pelican, Orr, Minnesota",
+      "Gustavus Elmer Emanuel Lindquist Papers",
+      "burke_lindq_043_0450",
+      "Landscapes",
+      "Winter",
+      "Orr (Minn.)",
+      "Pelican Lake (Saint Louis County, Minn.)",
+      "Minnesota",
+      "photographs",
+      "NyNyCBL",
+      "Burke Library Burke Library at Union Theological Seminary",
+      "Date based on the earliest and latest dates of the Lindquist collection.",
+      "Recto annotation: Lake Pelican- Orr, Minn",
+      "1912",
+      "1953",
+      "between 1912 and 1953",
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967",
+      "Box no. 43, Folder no. 732, Item no. 450, Folder title: Minnesota Indians; Group title: Orr, Minnesota",
+      "http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a",
+      "http://id.loc.gov/authorities/names/no96003215",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.library.columbia.edu/term/4f175cc6-1394-49b9-a411-2fe143265d43",
+      "http://id.loc.gov/authorities/subjects/sh85074392",
+      "http://id.loc.gov/authorities/subjects/sh85147029",
+      "http://id.loc.gov/authorities/names/no2004087846",
+      "http://id.loc.gov/authorities/subjects/sh85099262",
+      "http://id.loc.gov/authorities/names/n79021675",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:131668",
+      "burke_lindq_043_0450",
+      "2a96e565-43b8-4d32-ae71-e8ee7004bf44"
+    ],
+    "dc_title_ssm": [
+      "Winter View of Lake Pelican, Orr, Minnesota"
+    ],
+    "dc_title_teim": [
+      "Winter View of Lake Pelican, Orr, Minnesota"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Winter View of Lake Pelican, Orr, Minnesota"
+    ],
+    "title_si": "WINTER VIEW OF LAKE PELICAN ORR MINNESOTA",
+    "title_display_ssm": [
+      "Winter View of Lake Pelican, Orr, Minnesota"
+    ],
+    "lib_collection_ssm": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "identifier_ssim": [
+      "burke_lindq_043_0450"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Winter"
+    ],
+    "subject_topic_ssm": [
+      "Winter"
+    ],
+    "subject_geographic_sim": [
+      "Minnesota"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_extent_teim": [
+      "3 7/8\" x 4 7/8\""
+    ],
+    "physical_description_extent_ssm": [
+      "3 7/8\" x 4 7/8\""
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1912"
+    ],
+    "origin_info_date_created_start_ssm": [
+      "1912"
+    ],
+    "origin_info_date_created_end_ssm": [
+      "1953"
+    ],
+    "title_ssm": [
+      "Winter View of Lake Pelican, Orr, Minnesota"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "collection_key_ssim": [
+      "4492645"
+    ],
+    "lib_name_sim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_name_teim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_all_subjects_ssm": [
+      "Landscapes",
+      "Winter",
+      "Orr (Minn.)",
+      "Pelican Lake (Saint Louis County, Minn.)",
+      "Minnesota"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Landscapes",
+      "Winter",
+      "Orr (Minn.)",
+      "Pelican Lake (Saint Louis County, Minn.)",
+      "Minnesota"
+    ],
+    "lib_name_ssm": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 43, Folder no. 732, Item no. 450, Folder title: Minnesota Indians; Group title: Orr, Minnesota"
+    ],
+    "lib_shelf_box_sim": [
+      "43"
+    ],
+    "lib_shelf_folder_sim": [
+      "732"
+    ],
+    "location_shelf_locator_ssm": [
+      "Box no. 43, Folder no. 732, Item no. 450, Folder title: Minnesota Indians; Group title: Orr, Minnesota"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "between 1912 and 1953"
+    ],
+    "lib_item_in_context_url_ssm": [
+      "http://lindquist.cul.columbia.edu/catalog/burke_lindq_043_0450"
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[{\"access\":\"object in context\",\"usage\":\"primary display\",\"url\":\"http://lindquist.cul.columbia.edu/catalog/burke_lindq_043_0450\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a",
+      "http://id.loc.gov/authorities/names/no96003215",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.library.columbia.edu/term/4f175cc6-1394-49b9-a411-2fe143265d43",
+      "http://id.loc.gov/authorities/subjects/sh85074392",
+      "http://id.loc.gov/authorities/subjects/sh85147029",
+      "http://id.loc.gov/authorities/names/no2004087846",
+      "http://id.loc.gov/authorities/subjects/sh85099262",
+      "http://id.loc.gov/authorities/names/n79021675",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NyNyCBL"
+    ],
+    "lib_repo_short_ssim": [
+      "Burke Library"
+    ],
+    "lib_repo_long_sim": [
+      "Burke Library at Union Theological Seminary"
+    ],
+    "lib_repo_full_ssim": [
+      "Burke Library at Union Theological Seminary, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "lib_project_full_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "project_key_ssim": [
+      "burke_lindq"
+    ],
+    "lib_start_date_year_itsi": 1912,
+    "lib_end_date_year_itsi": 1953,
+    "lib_date_year_range_si": "1912-1953",
+    "lib_date_year_range_ss": "1912-1953",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a\",\"dc:title\":\"Gustavus Elmer Emanuel Lindquist Papers\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4492645\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series 8: Special Formats, 1909-1953\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"Subseries 8A: Photographs, 1909–1953\",\"@id\":\"_:n1\"}}]}]",
+    "role_former_owner_ssim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Date based on the earliest and latest dates of the Lindquist collection."
+    ],
+    "lib_untyped_notes_ssm": [
+      "Recto annotation: Lake Pelican- Orr, Minn"
+    ],
+    "copyright_statement_ssi": "https://rightsstatements.org/vocab/UND/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:131669",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:131668",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "rightsMetadata",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:131668/structMetadata/recto",
+    "proxyIn_ssi": "info:fedora/ldpd:131668",
+    "proxyFor_ssi": "ldpd:131669",
+    "index_ssi": "1",
+    "label_ssi": "recto"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:131668/structMetadata/verso",
+    "proxyIn_ssi": "info:fedora/ldpd:131668",
+    "proxyFor_ssi": "ldpd:131670",
+    "index_ssi": "2",
+    "label_ssi": "verso"
+  }
+]

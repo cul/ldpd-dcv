@@ -1,0 +1,247 @@
+[
+  {
+    "system_create_dtsi": "2014-03-19T21:02:29Z",
+    "system_modified_dtsi": "2026-08-18T16:39:54Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "ldpd:143802",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.27\",\"dsCreateDate\":\"2026-08-18T16:39:54Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":712,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+DC+DC.27\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.12\",\"dsCreateDate\":\"2026-08-18T16:39:54Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1115,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+RELS-EXT+RELS-EXT.12\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"volume1page15.tif\",\"dsVersionID\":\"content.5\",\"dsCreateDate\":\"2026-08-15T09:11:04Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_WORKING_BUCKET_NAME/fstore/archive/preservation/urashima/images/tiffs/data/volume1page15.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.13\",\"dsCreateDate\":\"2024-12-31T00:02:11Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2244,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+RELS-INT+RELS-INT.13\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web850\":{\"dsLabel\":\"web850.png\",\"dsVersionID\":\"web850.0\",\"dsCreateDate\":\"2014-03-19T21:42:32Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":577709,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+web850+web850.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web1500\":{\"dsLabel\":\"web1500.png\",\"dsVersionID\":\"web1500.0\",\"dsCreateDate\":\"2014-03-19T21:42:32Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1859980,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+web1500+web1500.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"zoom\":{\"dsLabel\":\"zoom.jp2\",\"dsVersionID\":\"zoom.0\",\"dsCreateDate\":\"2014-03-19T21:43:04Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jp2\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":14616289,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+zoom+zoom.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.png\",\"dsVersionID\":\"thumbnail.3\",\"dsCreateDate\":\"2014-10-12T19:46:39Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":5298,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+thumbnail+thumbnail.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2024-07-03T21:20:40Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":179,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2024-07-03T21:20:40Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2026-01-02T21:54:03Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1484,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-18T16:39:54Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/6f/02/7b/60/6f027b60-8a55-484f-acf4-b32d933728ad/6f027b60-8a55-484f-acf4-b32d933728ad-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-02T21:54:03Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:143802+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"[vol. 1, image 15]\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2014-03-19T21:02:29Z\",\"objLastModDate\":\"2026-08-18T16:39:54Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A143802/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A143802/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Resource",
+    "region_featured_ssim": "3048,975,3902,3902",
+    "cul_member_of_ssim": "info:fedora/ldpd:113208",
+    "cul_obsolete_from_ssim": "info:fedora/ldpd:113208",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/ge9v-vb25"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:j3tx95x8j7",
+    "all_text_teim": [
+      "[vol. 1, image 15]",
+      "Starr Collections - General",
+      "Jewels in her crown",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_format_ssm": [
+      "image/tiff"
+    ],
+    "dc_format_sim": [
+      "image/tiff"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:143802",
+      "apt://columbia.edu/prd.urashima/data/volume1page15.tif",
+      "6f027b60-8a55-484f-acf4-b32d933728ad"
+    ],
+    "dc_source_ssm": [
+      "/fstore/archive/ldpd/preservation/urashima/images/tiffs/data/volume1page15.tif"
+    ],
+    "dc_source_teim": [
+      "/fstore/archive/ldpd/preservation/urashima/images/tiffs/data/volume1page15.tif"
+    ],
+    "dc_title_ssm": [
+      "[vol. 1,\timage 15]"
+    ],
+    "dc_title_teim": [
+      "[vol. 1, image 15]"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "[vol. 1, image 15]"
+    ],
+    "title_si": "VOL 1 IMAGE 15",
+    "title_display_ssm": [
+      "[vol. 1,\timage 15]"
+    ],
+    "identifier_ssim": [
+      "apt://columbia.edu/prd.urashima/data/volume1page15.tif",
+      "6f027b60-8a55-484f-acf4-b32d933728ad"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "[vol. 1, image 15]"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "6f027b60-8a55-484f-acf4-b32d933728ad",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Starr Collections - General",
+      "Jewels in her crown"
+    ],
+    "lib_project_full_ssim": [
+      "Starr Collections - General",
+      "Jewels in her crown"
+    ],
+    "project_key_ssim": [
+      "starr_general",
+      "jewels_crown"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "ldpd:143802",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:143802",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail",
+      "web1500",
+      "web850",
+      "zoom"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/ldpd:143802/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"81421369\"]},\"info:fedora/ldpd:143802/web1500\":{\"extent\":[\"1859980\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:143802/content\"],\"image_length\":[\"1053\"],\"image_width\":[\"1500\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:143802/web850\":{\"extent\":[\"577709\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:143802/content\"],\"image_length\":[\"597\"],\"image_width\":[\"850\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:143802/zoom\":{\"format\":[\"image/jp2\"],\"format_of\":[\"info:fedora/ldpd:143802/content\"],\"image_length\":[\"5854\"],\"image_width\":[\"8341\"]},\"info:fedora/ldpd:143802/thumbnail\":{\"extent\":[\"5298\"],\"format\":[\"jpg\"],\"format_of\":[\"info:fedora/ldpd:143802/thumbnail\"],\"image_length\":[\"179\"],\"image_width\":[\"256\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:143802/content\":{\"extent\":[\"146487708\"],\"format\":[\"image/tiff\"],\"image_length\":[\"5854\"],\"image_width\":[\"8341\"],\"resolution_unit\":[\"2\"],\"foaf_thumbnail\":[\"info:fedora/ldpd:143802/thumbnail\"],\"foaf_zooming\":[\"info:fedora/ldpd:143802/zoom\"]}}",
+    "extent_ssim": "146487708",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+
+    ],
+    "image_width_isi": 8341,
+    "image_height_isi": 5854
+  }
+]
