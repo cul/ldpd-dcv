@@ -30,6 +30,14 @@ Rails.application.routes.draw do
     resources :subsites, param: :subsite_key, constraints: { subsite_key: Subsite::KEY_PATTERN }
   end
 
+  # Publish API
+  namespace :api, defaults: { format: :json } do
+    namespace :v1 do
+      put 'publish/:id', to: 'publish#update'
+      delete 'publish/:id', to: 'publish#destroy'
+    end
+  end
+
   # The home page, rendered in the default locale (default_locale in config/dlc.yml) since the url has none
   root to: 'pages#home'
 
