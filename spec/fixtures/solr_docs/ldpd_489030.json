@@ -1,0 +1,256 @@
+[
+  {
+    "system_create_dtsi": "2014-10-11T06:04:12Z",
+    "system_modified_dtsi": "2026-08-19T05:36:46Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "ldpd:489030",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.18\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":807,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+DC+DC.18\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.19\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1241,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+RELS-EXT+RELS-EXT.19\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"1200920183.tif\",\"dsVersionID\":\"content.4\",\"dsCreateDate\":\"2026-08-16T17:01:03Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_WORKING_BUCKET_NAME/fstore/archive/preservation/customer_orders/data/2012/order_120092/1200920183.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.3\",\"dsCreateDate\":\"2025-01-12T21:18:49Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1516,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+RELS-INT+RELS-INT.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.jpg\",\"dsVersionID\":\"thumbnail.0\",\"dsCreateDate\":\"2014-11-05T19:02:14Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jpeg\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22617,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+thumbnail+thumbnail.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"zoom\":{\"dsLabel\":\"zoom.jp2\",\"dsVersionID\":\"zoom.0\",\"dsCreateDate\":\"2014-11-05T20:22:14Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jp2\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":16973779,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+zoom+zoom.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.2\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":447,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+hyacinth_core+hyacinth_core.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2018-01-10T22:33:45Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.9\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1852,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+descMetadata+descMetadata.9\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-09T16:40:41Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/ad/5c/2d/1f/ad5c2d1f-63e9-4d9e-a3fd-af0b13995973/ad5c2d1f-63e9-4d9e-a3fd-af0b13995973-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.3\",\"dsCreateDate\":\"2026-08-19T05:36:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:489030+accessControlMetadata+accessControlMetadata.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Telegram to Robert A. Franks\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2014-10-11T06:04:12Z\",\"objLastModDate\":\"2026-08-19T05:36:46Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A489030/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A489030/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Resource",
+    "region_featured_ssim": "1176,711,2848,2848",
+    "cul_member_of_ssim": [
+      "info:fedora/ldpd:156405",
+      "info:fedora/cul:w3r2280hq9"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:sxksn02wxp",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-0wmz-7703"
+    ],
+    "ns4_region_featured_ssim": "1176,711,2848,2848",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "ns5_region_featured_ssim": "1176,711,2848,2848",
+    "all_text_teim": [
+      "Telegram to Robert A. Franks",
+      "Carnegie Digital Past and Future",
+      "1200920183.tif",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_format_ssm": [
+      "image/tiff"
+    ],
+    "dc_format_sim": [
+      "image/tiff"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:489030",
+      "apt://columbia.edu/prd.custord/data/2012/order#120092/1200920183.tif",
+      "carnegie_centennial_elw _000",
+      "ad5c2d1f-63e9-4d9e-a3fd-af0b13995973"
+    ],
+    "dc_source_ssm": [
+      "/fstore/archive/ldpd/preservation/customer_orders/data/2012/order#120092/1200920183.tif"
+    ],
+    "dc_source_teim": [
+      "/fstore/archive/ldpd/preservation/customer_orders/data/2012/order#120092/1200920183.tif"
+    ],
+    "dc_title_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "dc_title_teim": [
+      "Telegram to Robert A. Franks"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "Telegram to Robert A. Franks"
+    ],
+    "title_si": "TELEGRAM TO ROBERT A FRANKS",
+    "title_display_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "identifier_ssim": [
+      "apt://columbia.edu/prd.custord/data/2012/order#120092/1200920183.tif",
+      "carnegie_centennial_elw _000",
+      "ad5c2d1f-63e9-4d9e-a3fd-af0b13995973"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "dlc_group_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6"
+    ],
+    "title_ssm": [
+      "Telegram to Robert A. Franks"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "ad5c2d1f-63e9-4d9e-a3fd-af0b13995973",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "lib_original_file_name_notes_ssm": [
+      "1200920183.tif"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "ldpd:489030",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:489030",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail",
+      "zoom"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/ldpd:489030/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"119995878\"]},\"info:fedora/ldpd:489030/content\":{\"extent\":[\"135816288\"],\"format\":[\"image/tiff\"],\"image_length\":[\"4271\"],\"image_width\":[\"5299\"],\"resolution_unit\":[\"2\"],\"foaf_thumbnail\":[\"info:fedora/ldpd:489030/thumbnail\"],\"foaf_zooming\":[\"info:fedora/ldpd:489030/zoom\"]},\"info:fedora/ldpd:489030/thumbnail\":{\"extent\":[\"22617\"],\"format\":[\"jpg\"],\"format_of\":[\"info:fedora/ldpd:489030/thumbnail\"],\"image_length\":[\"206\"],\"image_width\":[\"256\"]},\"info:fedora/ldpd:489030/zoom\":{\"extent\":[\"16973779\"],\"format\":[\"jp2\"],\"format_of\":[\"info:fedora/ldpd:489030/zoom\"],\"image_length\":[\"4271\"],\"image_width\":[\"5299\"]}}",
+    "extent_ssim": "135816288",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+
+    ],
+    "image_width_isi": 5299,
+    "image_height_isi": 4271
+  }
+]

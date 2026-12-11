@@ -1,0 +1,276 @@
+[
+  {
+    "system_create_dtsi": "2019-11-11T20:52:47Z",
+    "system_modified_dtsi": "2019-11-11T21:01:32Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:5mkkwh72pn",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.2\",\"dsCreateDate\":\"2019-11-11T21:01:32Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":572,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+DC+DC.2\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.2\",\"dsCreateDate\":\"2019-11-11T21:01:32Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":896,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+RELS-EXT+RELS-EXT.2\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.1\",\"dsCreateDate\":\"2019-11-11T21:01:32Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1331,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+hyacinth_core+hyacinth_core.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.0\",\"dsCreateDate\":\"2019-11-11T20:52:48Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3432,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+descMetadata+descMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2019-11-11T20:52:48Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2019-11-11T21:01:32Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":18,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:5mkkwh72pn+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Alice Maria (née Hill), Countess of Bective\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2019-11-11T20:52:47Z\",\"objLastModDate\":\"2019-11-11T21:01:32Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A5mkkwh72pn/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A5mkkwh72pn/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-qvfz-b302"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:2jm63xsm0n",
+    "all_text_teim": [
+      "Alice Maria (née Hill), Countess of Bective",
+      "Carlyle Photo Albums",
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 2",
+      "inscribed: \"Alice Hill\"; Thomas Carlyle adds \"Marquess of Downshire's eldest Beauty--\"",
+      "Hill, Alice Maria, Countess of Bective, 1842-1982",
+      "photographs",
+      "albums",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Approximate date of album",
+      "1867",
+      "approximately 1867?",
+      "Portraits",
+      "http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404",
+      "http://id.library.columbia.edu/term/6526665c-b871-4927-a689-6762f9bb6750",
+      "http://id.worldcat.org/fast/1423831",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "temp:9864938b3f6d2a7d729ada5308d6c606f7bafa4e6a4f351a249d919575c451e8",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://vocab.getty.edu/aat/300026690",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "carlyle_002_0065",
+      "cul:5mkkwh72pn",
+      "3f135f90-cfd4-4c2f-a88d-909d59b75734"
+    ],
+    "dc_title_ssm": [
+      "Alice Maria (née Hill), Countess of Bective"
+    ],
+    "dc_title_teim": [
+      "Alice Maria (née Hill), Countess of Bective"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Alice Maria (née Hill), Countess of Bective"
+    ],
+    "title_si": "ALICE MARIA NEE HILL COUNTESS OF BECTIVE",
+    "title_display_ssm": [
+      "Alice Maria (née Hill), Countess of Bective"
+    ],
+    "lib_collection_ssm": [
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 2"
+    ],
+    "identifier_ssim": [
+      "carlyle_002_0065",
+      "3f135f90-cfd4-4c2f-a88d-909d59b75734"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+      "inscribed: \"Alice Hill\"; Thomas Carlyle adds \"Marquess of Downshire's eldest Beauty--\""
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs",
+      "albums"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs",
+      "albums"
+    ],
+    "lib_format_ssm": [
+      "photographs",
+      "albums"
+    ],
+    "lib_format_sim": [
+      "photographs",
+      "albums"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1867"
+    ],
+    "lib_text_genre_ssim": [
+      "Portraits"
+    ],
+    "lib_genre_ssim": [
+      "Portraits"
+    ],
+    "title_ssm": [
+      "Alice Maria (née Hill), Countess of Bective"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 2"
+    ],
+    "collection_key_ssim": [
+      "4078583",
+      "13015104"
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+      "Hill, Alice Maria, Countess of Bective, 1842-1982"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Hill, Alice Maria, Countess of Bective, 1842-1982"
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "approximately 1867?"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404",
+      "http://id.library.columbia.edu/term/6526665c-b871-4927-a689-6762f9bb6750",
+      "http://id.worldcat.org/fast/1423831",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "temp:9864938b3f6d2a7d729ada5308d6c606f7bafa4e6a4f351a249d919575c451e8",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://vocab.getty.edu/aat/300026690",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "lib_project_full_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1867,
+    "lib_end_date_year_itsi": 1867,
+    "lib_date_year_range_si": "1867-1867",
+    "lib_date_year_range_ss": "1867-1867",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404\",\"dc:title\":\"Thomas Carlyle Papers\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4078583\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]},{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/6526665c-b871-4927-a689-6762f9bb6750\",\"dc:title\":\"Carlyle family photograph album. Volume 2\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/13015104\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "lib_date_note:_notes_ssm": [
+      "Approximate date of album"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:12jm63xvd6",
+    "fedora_pid_uri_ssi": "info:fedora/cul:5mkkwh72pn",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct"
+    ]
+  }
+]

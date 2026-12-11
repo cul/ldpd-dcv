@@ -1,0 +1,310 @@
+[
+  {
+    "system_create_dtsi": "2019-11-11T20:58:46Z",
+    "system_modified_dtsi": "2019-12-18T17:54:26Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:j9kd51c76c",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.4\",\"dsCreateDate\":\"2019-12-18T17:54:26Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":551,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+DC+DC.4\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.4\",\"dsCreateDate\":\"2019-12-18T17:54:26Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":896,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+RELS-EXT+RELS-EXT.4\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2019-11-11T20:58:46Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1336,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2019-12-18T17:54:26Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3474,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2019-11-11T20:58:47Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.2\",\"dsCreateDate\":\"2019-11-11T21:15:25Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":35,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+hyacinth_struct+hyacinth_struct.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.0\",\"dsCreateDate\":\"2019-12-18T17:54:26Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":254,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c76c+structMetadata+structMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Alexander Carlyle\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:ContentAggregator\"],\"objCreateDate\":\"2019-11-11T20:58:46Z\",\"objLastModDate\":\"2019-12-18T17:54:26Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aj9kd51c76c/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aj9kd51c76c/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-g269-ep39"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:2jm63xsm0n",
+    "all_text_teim": [
+      "Alexander Carlyle",
+      "Carlyle Photo Albums",
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 7",
+      "Oval portrait of \"A. Carlyle\"",
+      "Carlyle, Alexander, 1797-1876",
+      "photographs",
+      "albums",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Approximate date of album",
+      "Loose image from Carlyle family photograph album. Volume 7.",
+      "1880",
+      "1890",
+      "between 1880 and 1890?",
+      "Portraits",
+      "http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404",
+      "http://id.library.columbia.edu/term/c9371b76-1292-436a-9241-6af7edbcd973",
+      "http://id.worldcat.org/fast/1423831",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.loc.gov/authorities/names/no2015057631",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://vocab.getty.edu/aat/300026690",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "carlyle_loose_007_0064",
+      "cul:j9kd51c76c",
+      "4f1acb7b-5eaf-421a-8079-a01a57f3f4a9"
+    ],
+    "dc_title_ssm": [
+      "Alexander Carlyle"
+    ],
+    "dc_title_teim": [
+      "Alexander Carlyle"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Alexander Carlyle"
+    ],
+    "title_si": "ALEXANDER CARLYLE",
+    "title_display_ssm": [
+      "Alexander Carlyle"
+    ],
+    "lib_collection_ssm": [
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 7"
+    ],
+    "identifier_ssim": [
+      "carlyle_loose_007_0064",
+      "4f1acb7b-5eaf-421a-8079-a01a57f3f4a9"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+      "Oval portrait of \"A. Carlyle\""
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs",
+      "albums"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs",
+      "albums"
+    ],
+    "lib_format_ssm": [
+      "photographs",
+      "albums"
+    ],
+    "lib_format_sim": [
+      "photographs",
+      "albums"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1880"
+    ],
+    "origin_info_date_created_start_ssm": [
+      "1880"
+    ],
+    "origin_info_date_created_end_ssm": [
+      "1890"
+    ],
+    "lib_text_genre_ssim": [
+      "Portraits"
+    ],
+    "lib_genre_ssim": [
+      "Portraits"
+    ],
+    "title_ssm": [
+      "Alexander Carlyle"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Thomas Carlyle Papers",
+      "Carlyle family photograph album. Volume 7"
+    ],
+    "collection_key_ssim": [
+      "4078583",
+      "13015122"
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+      "Carlyle, Alexander, 1797-1876"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Carlyle, Alexander, 1797-1876"
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "between 1880 and 1890?"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404",
+      "http://id.library.columbia.edu/term/c9371b76-1292-436a-9241-6af7edbcd973",
+      "http://id.worldcat.org/fast/1423831",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.loc.gov/authorities/names/no2015057631",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://vocab.getty.edu/aat/300026690",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "lib_project_full_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1880,
+    "lib_end_date_year_itsi": 1890,
+    "lib_date_year_range_si": "1880-1890",
+    "lib_date_year_range_ss": "1880-1890",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/8ff7f5a9-9c27-4f17-b3ed-ced68723a404\",\"dc:title\":\"Thomas Carlyle Papers\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4078583\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]},{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/c9371b76-1292-436a-9241-6af7edbcd973\",\"dc:title\":\"Carlyle family photograph album. Volume 7\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/13015122\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "lib_date_note:_notes_ssm": [
+      "Approximate date of album"
+    ],
+    "lib_untyped_notes_ssm": [
+      "Loose image from Carlyle family photograph album. Volume 7."
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:8931zcrm6f",
+    "fedora_pid_uri_ssi": "info:fedora/cul:j9kd51c76c",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:j9kd51c76c/structMetadata/Album%207.%20Recto",
+    "proxyIn_ssi": "info:fedora/cul:j9kd51c76c",
+    "proxyFor_ssi": "cul:8931zcrm6f",
+    "index_ssi": "1",
+    "label_ssi": "Album 7. Recto"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:j9kd51c76c/structMetadata/Album%207.%20Verso",
+    "proxyIn_ssi": "info:fedora/cul:j9kd51c76c",
+    "proxyFor_ssi": "cul:866t1g1msd",
+    "index_ssi": "2",
+    "label_ssi": "Album 7. Verso"
+  }
+]

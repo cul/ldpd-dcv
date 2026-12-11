@@ -1,0 +1,386 @@
+[
+  {
+    "system_create_dtsi": "2018-02-27T22:20:23Z",
+    "system_modified_dtsi": "2020-01-14T22:13:59Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:sf7m0cg05x",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.13\",\"dsCreateDate\":\"2020-01-14T22:13:58Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":571,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+DC+DC.13\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.13\",\"dsCreateDate\":\"2020-01-14T22:13:58Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1052,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+RELS-EXT+RELS-EXT.13\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.6\",\"dsCreateDate\":\"2020-01-14T22:13:58Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3138,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+hyacinth_core+hyacinth_core.6\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.2\",\"dsCreateDate\":\"2018-02-28T00:26:00Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":35,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+hyacinth_struct+hyacinth_struct.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.7\",\"dsCreateDate\":\"2020-01-14T22:13:59Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":5124,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+descMetadata+descMetadata.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.7\",\"dsCreateDate\":\"2020-01-14T22:13:59Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":290,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+structMetadata+structMetadata.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2020-01-14T22:13:59Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:sf7m0cg05x+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Carnegie Public Library, Lucknow, Canada\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2018-02-27T22:20:23Z\",\"objLastModDate\":\"2020-01-14T22:13:59Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Asf7m0cg05x/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Asf7m0cg05x/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:0zpc866vpg",
+      "info:fedora/cul:3ffbg79d2p",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-p8tn-es64"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Carnegie Public Library, Lucknow, Canada",
+      "Carnegie Digital Past and Future",
+      "Carnegie Corporation of New York Records",
+      "43.958252,-81.508206",
+      "Canada Ontario Bruce County Lucknow N0G 2H0 526 Campbell St",
+      "Canada",
+      "Ontario",
+      "Bruce County",
+      "Lucknow",
+      "N0G 2H0",
+      "526 Campbell St",
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Carnegie libraries",
+      "Lucknow (Ont.)",
+      "correspondence",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Reel 18",
+      "Date based on grant approval.",
+      "English",
+      "1905-04-20",
+      "[April 20, 1905]",
+      "Business correspondence",
+      "Home Trust Company",
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/no2016143707",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.loc.gov/authorities/genreForms/gf2014026054",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/909854",
+      "http://id.worldcat.org/fast/997395",
+      "http://id.worldcat.org/fast/1082640",
+      "http://id.worldcat.org/fast/847640",
+      "http://id.loc.gov/authorities/names/n2008073895",
+      "http://vocab.getty.edu/aat/300026877"
+    ],
+    "dc_identifier_ssim": [
+      "publiclibraries_jyj",
+      "cul:sf7m0cg05x",
+      "2c55af0e-ab40-46d8-9706-47b0d480743a"
+    ],
+    "dc_title_ssm": [
+      "Carnegie Public Library, Lucknow, Canada"
+    ],
+    "dc_title_teim": [
+      "Carnegie Public Library, Lucknow, Canada"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Carnegie Public Library, Lucknow, Canada"
+    ],
+    "title_si": "CARNEGIE PUBLIC LIBRARY LUCKNOW CANADA",
+    "title_display_ssm": [
+      "Carnegie Public Library, Lucknow, Canada"
+    ],
+    "lib_collection_ssm": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "identifier_ssim": [
+      "publiclibraries_jyj",
+      "2c55af0e-ab40-46d8-9706-47b0d480743a"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_country_ssim": [
+      "Canada"
+    ],
+    "subject_hierarchical_geographic_province_ssim": [
+      "Ontario"
+    ],
+    "subject_hierarchical_geographic_county_ssim": [
+      "Bruce County"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "Lucknow"
+    ],
+    "subject_hierarchical_geographic_zip_code_ssim": [
+      "N0G 2H0"
+    ],
+    "subject_hierarchical_geographic_street_ssim": [
+      "526 Campbell St"
+    ],
+    "subject_topic_sim": [
+      "Carnegie libraries"
+    ],
+    "subject_topic_ssm": [
+      "Carnegie libraries"
+    ],
+    "subject_geographic_sim": [
+      "Lucknow (Ont.)"
+    ],
+    "physical_description_form_aat_ssm": [
+      "correspondence"
+    ],
+    "physical_description_form_aat_sim": [
+      "correspondence"
+    ],
+    "lib_format_ssm": [
+      "correspondence"
+    ],
+    "lib_format_sim": [
+      "correspondence"
+    ],
+    "physical_description_extent_teim": [
+      "microfilm, 16 mm, b&w"
+    ],
+    "physical_description_extent_ssm": [
+      "microfilm, 16 mm, b&w"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "digitized microfilm"
+    ],
+    "primary_name_ssm": [
+      "Home Trust Company"
+    ],
+    "primary_name_sim": [
+      "Home Trust Company"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1905-04-20"
+    ],
+    "lib_text_genre_ssim": [
+      "Business correspondence"
+    ],
+    "lib_genre_ssim": [
+      "Business correspondence"
+    ],
+    "title_ssm": [
+      "Carnegie Public Library, Lucknow, Canada"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "collection_key_ssim": [
+      "4079753"
+    ],
+    "lib_name_sim": [
+      "Home Trust Company"
+    ],
+    "lib_name_teim": [
+      "Home Trust Company"
+    ],
+    "lib_all_subjects_ssm": [
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Carnegie libraries",
+      "Lucknow (Ont.)"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Endowments",
+      "Libraries--Endowments",
+      "Public libraries",
+      "Carnegie libraries",
+      "Lucknow (Ont.)"
+    ],
+    "lib_name_ssm": [
+      "Home Trust Company"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "[April 20, 1905]"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/no2016143707",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.loc.gov/authorities/genreForms/gf2014026054",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/909854",
+      "http://id.worldcat.org/fast/997395",
+      "http://id.worldcat.org/fast/1082640",
+      "http://id.worldcat.org/fast/847640",
+      "http://id.loc.gov/authorities/names/n2008073895",
+      "http://vocab.getty.edu/aat/300026877",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1905,
+    "lib_end_date_year_itsi": 1905,
+    "lib_date_year_range_si": "1905-1905",
+    "lib_date_year_range_ss": "1905-1905",
+    "geo": [
+      "43.958252,-81.508206"
+    ],
+    "has_geo_bsi": true,
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c\",\"dc:title\":\"Carnegie Corporation of New York Records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079753\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series II. Files on Microfilm\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A. Gifts and Grants\",\"@id\":\"_:n1\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A.1. Libraries\",\"@id\":\"_:n2\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"II.A.1.a. Free Public Library Buildings\",\"@id\":\"_:n3\"}}}}]}]",
+    "role_author_ssim": [
+      "Home Trust Company"
+    ],
+    "lib_reproduction_note_notes_ssm": [
+      "Reel 18"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Date based on grant approval."
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:cjsxksn1kx",
+    "fedora_pid_uri_ssi": "info:fedora/cul:sf7m0cg05x",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "fulltext_tesim": [
+      "Carnegie Public Library, Lucknow, Canada",
+      "\n£&50$.\nm£m£:xSmm\n\nWvSm&v.\n.\n\na®3\n■ISSSKSS > @11\n\nmMt.\n\ny\n*- 1\n\n............... *\n\n■\n' ” '.................................. \"\n\nmmmmm\niK:S iiiKsgiil;?-v ■ ■ - -i\n\n. >- . >3\n\nmmmM\n\n-\n\n- .. .;.- '* 1 ; . ' • , '\n\n:X:-. v\n. .»\n\n■ 5 ■. .aplgaffispg Ei\n\n■^ . * *as®?•V.'-;^;.!i\n\n:\n^......-.... •\n\nw®\n-■' ■'.\n\n‘-fTriSSfowm&za\n.\n\n: lllllll■ ■\n■K g I ,«- taSSSI?’\n\nMimiiii\n\n, \"SgiS; ■';\n\nsiigillf\nWs\n\n-■■ .V®. ■; gp^lggll\n■\n\n«•\n■\n\na\n• i 'J ’ ’>J<- v \n,.V2:''-,;..:..:.!,'.;;.\n\n■-\n\n- - ■ .\n\n-. .•>' \n;w<i--.r..KW*s.ffi;,f\n\nv % ■ : ■-\n\n-iSlti®\n® \" i&\n\nS-SS® I •\n\n..., _ ^.'■i..'■?(-,\n\n-&mr''.\n■■\n\n/-■' Va-\n\n'1\n-- - smiiSJW'' ‘-': mmwmWwmm^ \" - ■■•v V '■>;\n\n•• -j J-A ■SA^frX ir- r\n\n„ -J-yi\n■ '■ ' ' ••-?*• ■ . '\n\n\n\n1 i®\"3\n\nAndrcrar Cani0g^le Ksa«\nsaaj,; Wl P| + ii ' M* ffcvijy -jt^S if ,* 1 *\n\n■‘ v • ^-7- Ssgfr^SwSK■ivw'M'tW-l\n\nm00\n\nSkibo Castle\n\n^' 'li' ‘^gaa;,^\n.■'i' '•■ ■ ;»il£\n\nAu mm mm smmtM\n\n\\uy'/- ■ ^^fa. i\n\nPear ^ ^ ^\n\n» but the\n\nmotto \"Never venture , never win\",enoouragea ua to make \n\nsome endeaTOr to ehiepe la the most magntfldient phil- \n\nanthropic effort of thie or my other age in the WSrld’a \n\n7 history. Although often disoussed, timidity prevented\n\n4\n^ ^_____ ^\n\n\"v>,,,,, Sp\n\nosity. Lucknow is situated on the boundary line be-\nv,'&-^:iS p^|pW| fP^ ^iOlw '<>^fa«^W||g»0t;|» tfccfae»^a^a\n\nTinoe of Ontario, Canada. Ha population is fifteen\n\nhundred souls, and possesses all the modem. JaproTsme \n\nand oonrenienoes that go to make it a plaoe destined\n\nour town,hitherto, in making any request for recognlt-\nt \\\n\n'\n\n■ ;■ i\n\n< •,\n\niii&\n\n.ff-J.f.'fy.-\n\n|i •• Donald Dlnnie took part in\n\n|^ef|g|e*ps»|o^thi^\n\n\n\nyK^\n\n.v'; •itfttffi\n.;,«-mi ■■:.>'•■m -\n\n-i'-^ _ 3 ___.......■ -'■■. ■ ■' ■ *■'\n. ' 3\n\niSiMifefe\n\nMJ,p^%\n\n:.;-'r-:.;\n\nssittpi ,.;vv. ^ •\"r\n■\n\n' v ' ^ r *»|gP -, t Jif <4 , PI 1\n•■ ■’ '.' i\n\nttMBB mmmm\n\n»-• I WI .- M\n\n:;;: vi;\n\n::-;V':\n\n-' s® -\n\nV '- -1,\n\n/y Js'5;-Sf i-; :\n\n\" ' ■ ' V. V,;r':.'.v .. ■\n\n■■ : :■'.. \" : ■■ •\" ■ ■' ■'■ ,. ■ • ■' •. ■'- .. \n' i|f : ■ :> ■\n\n' * -*• Sill .;■■ •:If\n\nisiii^Bm\n■ ;\n\n: ,,■ . ■ . ,\n\n■ Si . ’i.\n\n- %. &#, ■ii \\-\n\nwmim\nijjm -•' ■^.-> h-.-i\n\nsSasS^’Z' .ut i\n' ' '10$$^\n\npv;p ;r V;: i' mgimimmmsmif\nV liS'?2 'ii'JSsi-A\n\n\n\nmmWmm■\nmmMsmm:\n\nmm$fwi\n\nv\n\n& *1\n\n■v/--' ‘ ■■•; mm -.\nm&',m'■M^\n\nr : ''•.' 1/ ^ (y ^r; Z%-Zr /\nif' m ('•KMim MmiMmmm. 11 'tmm ^\n\nHil# *-'' / imamm■b£ 'lili^KSilMiiia\n\n'4?*»a ««. ' i.*SV ’.' . •* >\n5 IS- ... ift. MSjSK.4^\n\n\" ■\nayfeww^^'%«MB>a^^i^a!ii^^--4^0sB«g^»±iM»idS^iPgB^^ia^3iggPSBiBiigyi^mgw»gagPM^iatl^^ < \\ ^v,' ,3U '■\"\"\"'I1';*\n\nSppSri\n\n•'■V ;.;'\n\n' .; /1?\n\nMMim\n\n■\n■ ...■■-\n\n4 ~\\s)jl~\n■* -;.\n\n■: w9M WWsSMM^mM #P\n\n■ n\n\n?lTl'\n■KS\n\n:i>Sifr' ■'’ 'j~M,;i ^ ■-J'.’j; ;■ ^ 't^ f' , ^*JI ;?.^ 4 T\n\n■ . :: . ■ ':■ ,. h- -W-.V ■ :'-vC-;^r^;;. ’ .\n\n'mm;;\n\n.' ,:i -.\"• .’ .\n\n\n\n:;r“\niwi\"\n\n:\n\npg^pj^S | -i | ~ *' $$!?$> ’- f3w % 'V;-\n#iPi§Mv-£\n\nftbhiZLd*\n\nmmtfSSm-u f;Sk Mgg m\nUhnrfi,\n\n’ . .\n\n,\n\n-■■J@ ■ ■ ■ » ^ |jk.. ',;,5f. '4i ■ * ■' #\n' ‘ l '\"’'~f .■fjf:\\n\n\n' ;1»M\n\nv'kK\n\n' • - ■\n\n. .\n\nvK'rs&s-i\n\nit^'' a - ^ ' J „ /.^ ; \\ .•• ■ . ________ . . ^ #w*,-\n\n4**#i }\nPli\n\n•■f-\n\nagf ?\n\ngp j\n\n:-*“\n\nc . • ■■■*$■;::>^-,W^^v?;;n-- ■■\n^■^y,,  ̂y;.... ;\n\n£5v.i ;- 'M'iti ^ , ■;>,.>,:^g-irt||* ‘v'\\ ‘'»' • J\n■hi- H::; v\n\n: '•w-i%i,-'T’,^‘ !v\n\naBm •* i v\" '-\"\n\n\n\n' ■ 'i \\ SsSlp\" ••\n\n:vV>.\n\n■ .. .. a;. . i,-\n\n»liMf ■ • \"\n\n’^dr t , '5m '5* #/-:< *%V'> JJ■iMwjLti, rfjLMjnjnM jg « ««#»«&;£?\n_ .\n\nr^u^u wtsw Knrv^xj ,S, wws'U f u**y*-*~u 1//U, (MUA\nAj'^'s A>'^.i \"‘v v/.\n\n’’ : tS \n'-\" •!«• ifcv>- v?!!ev .TV'-•.-•■,•• ^ 'i~\" 9^\\ itT.i ' ■ y*»-,'\n\nA jf « /» ^ 8®®\n\n€**~4g-4 xdLe/i^ Y*&4JU, mf OAt\n* /* ■.■' *\\&J F4,\n\n■' Sjfffe fiflllllilj\n* J| ;\n\n■mmmm.\n\ny< s, . r T7 J 7\n\nimmmmmm\n\n<M3r\\\n\n»| : Jr'/«'*':'■■ y'y\nWM jQ Ai>%m * * J „ .\n\nJamjBjjA&i&* •, #¥asttr.%\nl%M‘&£B3:f'* >4\n\n■ ■ Jr*/ ■■’ * ': i : -w\n•ms§^ V ‘,s ■ vW^''****9******^ tS'Xi IT •X-Hr.'ijWlC-i^.-.'fv ^ST\n\ni;:gd\n\nig::/-; ,,/<:** , >\nIfif^ ^ppi^ippprpfp\n\nJ >''>•*1 *S^-' w. ‘^'v' ’j\n\nta1 , ' '\"-.rHi'i' -■ .... .. . ■....■..,\n: .■ : -..-: '■ *’: rf.: ■\n\n;.;. '■ -+-Jfei~^‘-r\n\n...f;:^ r,.V?\n\n\n\niC...■ ...\nNs.\n\nr>\n\n’ *• lil'Slii::\n,\n\n‘ » j\n\n•''. :...'■\n\nLOCKWtt\nmm toirm C«r*«ti*\n\n■\n\nvV •\n\nla May l*a* X *rat« yau aa ta tha a ark ay tha\nPublic Library ia Loaknaw,an4 alaa aar aaa4 a# a yrayar \nLibrary bQil4iaf. I aa yaraialaat aaaa«h in what X \nbaliara a vartky tauaa ta ayaia a44raa« yaa »«* kag ta \n«#laaa k sravith a lattar fraa tka Xaayaatar af \nfabiit Sikaala in Br^»’a'1U'aunty bearing an a«r wark \nIk a axtenaian af tke Cana4ian Paaifba Kailvay th \near tawn will graatiy intraaaa tka maabar ta ba yrariiaX\n\nKiSlia\n\nIf eur wark aanaenka itaalf ta yaarfawar saffiaiantly \nta prawi4a far a aailtabla bsil4ingtaur titisaaa will \ntuur ,r„a. » ,ubu. ,u. .ti,. ..,t ,..t ..„raimt\n“* »««,? n. .bjMt.\n\nl» «r \"«t li.il, r atari\n• Mtabk'4 lattar.\n\nV\n\nsill\n\nM J - S'\n\nTaura raayaatfaUy\n' ‘ ,''V' : '\n\n\n\nP Nx (zVZ'f-1!\n\n/V 5;a»5*#\n■\n\nHHHI '\n\nt\n\n■ ' '\n\n■t- ^ A<t\n\nm HP 1 HII\nililiiEiliiiilii*imm\n\n^ y '\n\n’v-Y'. ■ '' \"n'Jv*' ^ ;./\n\n\n\nj, :\n\n■ bM'\n\n**■■■\"*■■■■■<■-cp \" <■ *-\">\"'tJE> ■\"'\n\n. j$?.. 1 s'- ..\n\n............- SSj®\n\"'{,- j 1 v . •.'' \n\n1‘ -I'V\n\n' , ; ; yj.a~y!ts(>imlmmY’; ’ *:,\n\n\n\n16th tih\nC»pne/cl« Utopftpy \n\n-A »pocial meeting of the village \n*&&»dl w&n held ia the Con a oil Cb&m- \n\nj Monday evening last 13th, at \n%. library .Board to \n\n■eofe&ldgfc a proposal for a firant from\nbuild a ' per- \n\npoblic library in Lucknow, \naddition to tho council and library \n\nmembers - of the school\n\nj took part in tho discussion.. ~ Mr.\na statement of* the\n....... :;v,.. r......^jii'\n\nNtl^ matter. The questions presented\n\ninicipality contribute to \nof a new building and how \n\nwill be undertaken for mate tarn*\nvac3 vfter thoroughly airing\n\nHHHHHipMNIwj\nration of a grant of $10,000 \naeipallty wotill contribute the \n\nseeds of the present muni \nbuilding, aod undertake \n\npTOVtaioas iot tha prop«\n\na.\n\nidef the auspices of\n\n\n\n■\n- • \" •' r':V\n\n7’> ^\n‘ sS pi I ^■r,; ■ . ■ ■- -\n\nSiSSilw-,' ■\n\n|\n•'\n\n' IS ‘'-: : 18;,'i®'r,f-- 1 '\n■■■'fflmm wmMrnimmmw^fMw mmm. ' * i ji-J ■\n\nMM|\njms$m ■■\n\n- -\n\nmmmm\n\n^Vv-\n\n^»ii\n, .-. •'''•'\n\nS1.&MiS*,x.j£s}K*W?* I.j<C. ***.&*. &%H&WQ%!\n>1 ^\n\nv^';. > “’'T' 'S ■v «w(tew»P||p®|! H .\ni ygfc .‘i! 1-, ' - -' g ■Sp'-:;4*! U rx ~y\n\ni«ii\niiiaaisss!\n\nSJlllllIl i|t 'v 1 : ■ :.• :. . V'/t;m lil&ZSM®* *l ' T\n' i 'a^;\n\n\n\nip :\n\nV /\nri' I :\n\nf i t.jgr- ■{; /.- *> * -a ■ 0^.\nm.\n\nm\n?%£s\n\nWii\n\n<r <J'\n\nSill\n\n'-■\"/r:i.- i...^£^iiC/t. g^i/' . f?\n\nIc -i\n^-£.-' ;.:. -' ^ ^ -> - a--- •/-^f:' € f - *■■■**■■'-^■\n\n*\n\n/} ., ■ . -. '\n\n■*£&%£/\n\niiwi\n\nj?\n\nf.~-(-■'l..’̂  ■/'*,:■/,■<:■\n\n'/ ?> ^ f~ *y *s' ■ s< ',.'’ r', S'* ■' ■, ^/^VT /x\n'y‘?\n\nw^imW\nSw\n\nj-S‘:0kM\n\n\n\n__Wlmmmwmtm . Ti-; W’f^wT^'l\n\n\"\" ■ 1 - .•.\n\n. ’ -; ', •■' ■ •■ '\n\nPfeSfj®?}.'’ '\n\n. . '^ • | ■ ^ ' S' y4 S ff ; ^f'\" ■*\n-■■ .x'/ ^^.... ^ v-. -^^--^.'^^ .. -S /sSiy ^/Z f?\n\n* ' . - r^ € -; *:/ ^ <rf.\n\n**/ t S <r.\n\n\\,Af^y\n\nmSmiQ1.; |' \ny'-\n\n‘I- : ‘ '\nm&mmh\n\n■\n\nmm\nmpS!\n\nfill5 Si\n\nys.. S A /«,*, S' ./>/>,,' ,-,/,/\nJJS+4\n\n., / %'Mw-ri^ ■SflSM ^ 1 F ^ '^v/‘1^8pif;|^*l\n\nfyf.'f~<t p^^-4\niSji\n\n;\n\n?%f:\ny. . -sip\n\n:y ✓ , i, -: : ■ _ .: 2 ■^ f € **ZS'-r *£ ■■■£&** %t*& S/.:\n■ /v s/,.hs:,«\n\n'W:y\n\n: 1\n\nx \"'\"'■ ~x • * \"'••\n.\n\ny.;',\nyyvvmF-’yys \nf ■ ■■yii'yiy. «i\n\n[o4| k,1 I»v^yappbaBy»vp^\nffi''\n\naii&SaSfi\n\n\n\nw.«t-»,‘■&.&**■ Knri V- -m-tmiTiTTn,-^.v,,»* >.. ,v^-vn.\"v «•• R\n\n. -j?' '-.\ni£hJ\n\nssais-Rte.-a-i-Pl;4»-, ;rV '<»•i*ue*''v?gSSL<#i\n.\n\n9 V''?‘ • ^ ,\n\n■ ■ ■Wi«sss?>.\n•»%|* t0? -;\n\n' : ■ \" 1 ■ ' ; - ■'■■■■'\nmm\n\n.\nm0mm\n\n«* v -• » ml' v iP.-ii ■Sj^Rja^ ■p ~*4 i\n'\n\niiPi\niT\"s'.'. vf v'^^yv;.’'.\n\nfSrvWwFivWJ>?3^Vr J'v-•» S'/ Mmm\n\nmmm\ns\n\n■ ■\n\n■ J1 ,7§MSkWM\n\n\" 4 ‘ '.*'\nV. ^1^!*,* '■ \n\n■:>X'*f:,‘;:.;;:.;A:;.;>;\n\nIPW\n\n\n\n'V\n\nii?i'' i\n\nmMmk\n\n_\n\ni - 0“J?_ L \\ «J,_': ‘Jt^Stj,\n\ny0^ ^ ^ ^sap®\n/. , 'A'*-*''*'-' '-■ y -'^ ' ■ ^m^0Sh\n\n'^r . . <>--A_ ' ■ ;. .. m ' r 4fT f \"ilf: IT *'. /.:■■■\n1 f~S /O' ^ *\n\n\n\nSf fi/sTrl:^ ’i ' V; ■m5Mmm\n?mmm\n\n-;M fflht\n\n............... ....... ■ \" ..mmm\n1,,-:ivis!S&,.\n\n: , yi;■ '\".... '....■ ws mi^Miwff,7 ‘' ■ :' ■ : \\\n\n. I' \\YmsmMm\n. • , .. mm\n\nWMSSKW&/S» ■ . ' .\n- %W*d *a\n\nRSiil\n■\n\nSi^Ti■ iM 1\n{*i-A\n\n' s-', ”;■ '■?\n\n.\n\nmw0j\n-\n\n■ ■ ■ ■ ■ ...... ?\n.\n\ni W$mm11 «\njjKwrIHh\n\n||« ,5‘ ^IJ1 *? 5:\n•’• • v\n\nSS '\n'.r'\" ■iiiili . -\n\n■* JR\n__ H\n\nmmmi\n\nMm\"?.#!\n\ni ,' &1 i&l ' mmmi . r. ’•\\7';ri t>*'/\n.\n\n\n\nmfrn WJmB.! V v;'w Wi\n\n■ > \"1 ;.\\- ^\n\n'■'f,:''>'';.:;:-.”u.-::;v:.-\n■\n\n■\n\n* <> '•\n\n. 1 \\‘ 'WIP'■’\n\n<r.- «✓\n\n.\n\nsf ...\n.-'\n\nV:Ti’r^flpP|g'\n\n■\n\nj/ ■'■    ^V/ ■'^\n\n\"•■*■'1i a ■ .■l»V-'g>Sf?-?.-)-JBl. -;-»'J-.j:. '!\"''^\n\n'V'^V''^ v' ' ^-'- \">^ ' ^^ r . ■',; : ..:■ ■ ’■ ^ . ■ ;'\n:* • ■..!. • •; ■• ,rt '; •'•,• J V .••■ • V.-:'. '• i-Av-t: ’ ■■, -. i ,V .;.: • ■■ ■'. .i\"'\n\n\n\nv\n\nSMsKysftl'V ■-*•tBm&M\n\n-. \" W,: «Se'«i It |i\np|»S3 -/  ̂^ '' a ̂  .̂\n\nwJziss, m - -................. ■ Sfw®\nmgm^SM..: / '■ \" : •'\n\n'•■.'Sr:' • '■ «\n\nv- w ^ ^v; _,,i(\n-\n\nWM\niwMtiliw!\n\n•-\n\nmsm;- .- --v- .: sra'->-V:\nmedm • - -- \".\n\n*. ,\n'. ? trnpr*® ;«g»53fis »«;'''? ffl5«»sa«¥®aaw “ * : i /P c'- >A\n\n. * _ * \\___ __ •.\n\nn/.^, l,>'%’•'\n\n.\n-.\n\n1 '\"'l ’ is®? (a; vfltyjA'*' V?'’**'\n\n■ sS®'’ . ■\n\nI: '' !mtMm\n\nIra^fci rf.’s El li±C‘‘;||: Ij i\n^IISIwmmm\n\nSgSp^gi\n\nt 1^ I ' v S‘,4'^ '^!;\n^Js* f VkJ. S§ ‘ l'\"' ^\n\n;Ak;^-AA*‘ t','^\n\n\n\n)/•\n•.\n\n: .•■ •\n\niliimSSiS\n\niw\n7\n\n■ e i, £\nIm®!I|l«4\n\nMi• > 1\n\n. h‘ ,. •. ■. .'.. a ■■'.Mg#;'•y,h‘g . v: i llfclllia mm\n\n*1 ■ ; '\n\nf0*$W-\n\nw$wM ¥m¥ 7mWiSM\n'■:WM\n\npill\n\n\n\n'^ : i i\n\n. . -\n\n1 ' if, ■gpyv’t’ ’5*''1 • ' • 'EJPt 'Sfi\n. . . ’\n\n„ \" mMmm\n\n»§, 4%,wwMQ\n\n£/‘i^ ;-4 ■? .... 'I\n'/• ^ 1 V&m3L ’•%. , '/fflfe X flE K.'l -j| , ^^j|pi';.y4j-' 'K ,̂ T-pfej^'r” ' ■ •.... .^BiagiaMagMiilsMaptsI\n\ni?£3' '+■%&.dbJSt K'<;milkm:r-W*% nMidi^ jtik jttr ^\n\n,\n\n. ■*' - ?■\n\n' m wmmmm lilSliiiMills\nv^r*■\n\n~ *L5BSSS'.-^:\n\"lv,..'/ >,,i\n\n$ww^nf\n| 7rrv\n\n\n\nV'v.&M\n\n\n\nM ilf mm. > :mm^--\n\n- ■ .\nt ■. ■\n\n-: •\\~x. - .■\n„ u, i’ j&wifi\n\n■;^ --»»ii I\nilw^P• *•?, : Slil • ':-:■\n\nMM 1 '/H\n■. ■ ■\n\n' - ■ ■ ■ .'■' . --■'. ■.'. ;■:••' ;Kgtes:'\n. ••» • : wm# :'U:-;SES\n\n» ‘ 1........_...... _ .\njfl.'-SS”;\n\nii|lfiii|SSI®^\n• * i\n\n,r'.\n\nj ; . -■. ■ r \"■. ■ ■ mmm\n..v 11\n\n|»m|\nfflmmmm\nmmmmM\n\nmdm&sM'mMlim&m:it}- . - i':-' -V V\n\n■\"WmimSmMmmmm\n.... » :, 1\n\n?mmm Igg; ^,,\nA || p ';'*E i\n\n:ij8SB«>s6*Hfca\n\n^ ;*^/-r' '.^j:''‘f\nVt's r ‘-Mi'■/).!; •{VHviL^ V'-:\n\n... «vw\n\n, ■\n\n\n\n. j-.... E Ife'J\n//’ m\n\n. I\n\nS- /-S'/ - ^ / ■\n\n.•mm mm.\nmm\n\n‘'J\n\n\n\nV V\n\nv-/ I-, ■* ., '1 *_* j. l,:‘, . r •****\n\n' /As-j ^\n\n^.-.i\n___...liP:--■\npF’#;';:^.;:-.v'.:' . ■ A\n\n)\n\nV>\n\n■ ;■\n\nrf~VZ't\n\n£~ - i\n\n/\n\nPi\n\ngBp S\n\nNil\n\njijjp\" ’’\n\nas^ixk-ife;*.^.?;\n\n.\n\nL6i'£* *6A l >\n\n• a6|fe^r^jSi»t;:\n\n\n\n■\n\nVillage of\nLurkrwu'. j«Dr lotfc loofff h\n\n»\n\n*J5cO • ■ ;\n\n. iSK-i\n\n■\n\nfl»tai j-urohisOB, Es;.*\nPr*s. Pafc. Ltbrar;' Boara, ' \n\niuclmoa,\n\nyour o oaaucioatior.aith latttr fro* Vr An<2r#w Carnesi* <3atad\n\nand undartakiBi to xaintair. tht saae at a cost of not less than Sevan hundred \n\nati€ fift; dollare a ;ear,\nV’.rr-.\n\nlemrs trt 1\n\n|?Sr;:: V •,:\n\n\n\n/ /C C -\n\n■Wm. i *'\n\n' ; ■\n\n/ > L'mBm C i»Si-/r '\n\n1 .'v* ■ »f\nmmmf*\n\n'••W ' \"•< •’,’:'v ■ // ’>,\n\n./\n\niiiii\n\n:'i>- .'•:-\n. ^-»\n\nippBpigBg\n\n' ' ■\n.\n\n.\"! i vw\n.*ll ;V“ 'i;5 .y. ■• d\n\nII J\n\n''MU,\n: ^-vi vvivi: ■• 'y-i ■•;•;\n\n\n\nilissy mmmm\n\nwmm.\nSf.Wv^v • *&6i\n\n'' ' '\n\n:\nfjcsr-s®\n\nwap^swssasa\ns,'-*.•• 1.\n\n'-'. I\n- s u■Qm.tix\n\n■\n‘M\\%i\n\n. . .\n\n. ’\n\nt * 'r * ^ V.4 .'.t\":-- v■ .\n\nT'Vr-.'K'\n\n'V/v' .'••■' •': .\n'iv: ifiisiaiiii\n\ni#*.**:, !■ vm.w*mw *&:: ■\n\niSm&smw 1' fc - isaii'3. ', - mi ■>■;’«. igp1\n\n■ *\n\nsafe I\nr '■\"?}?*?v\n\n; \" '■ ■ ;•'w$m:; mmMmm v&f&m'jm:\nM 'riMlM..i1’-. j-_,^v|'(i'I.-?-v>.x i. ^ ■., •>/H. a»s*■?;, i ■ • :■■•■'.♦*»>-- -Jl v^.- ■ l»f\n\n'\n\n>\"■ .\nv-;':.::PMS&A\n\nIP«!-•'■'■ s>liS <i\n.\n\n%vV. f^B,- *v.:- ■ ^■*> '?*i*$&i\n\n«r-;: j^.y^»vj>* v^W, , ’■ • ,___ ;■>.\n' .-'yrvf^'^'Avl'1 $■&:■§.\n\n’ ■■\n\nA'V/'^iJriify\n\n®M4\n\n\n\n' r > S ' ? • imm\ngv-r\n\n'■y'c-ff.w-.-.A i ®ESSR\n\n•'I'‘s:III\n\n’’\"v #\n\nSfi:r- €•\n\nifiil\nafepfelfi\n\nHi®\n\n0m-\n\niiiiiItSIl\n+JVV^'\n\ns [ '■ , i«i\n'\n\n•\"Ws^'ivS .^'‘S r/\n-('UA '(,<\ntl\n\n.yi^'v\n\niSiP\n\n\n\n:'• j\n\n'• - wm\n-.- agnSSiii »\n\n-’L '\n\n\\ - ■A,v -< jW z\ni ■ < ■.\n\n• • _- ■ '»■ i\n\n■\n\n1W'% -1\n■ >«■ ’ < /,.\n\nu ■' -\" ■ ' -\n\n'\"^. J,'-.1 '''^J\n'\n\n, * ; .. . . '. ■ ■; ' -:‘ ■\n\n■\n\nm' S\n\n■f-. '■' }^<'' ■v'A- '̂r,-;>' '* ^\n\n« W ' P ii;T^>' 11 s|ymmsmk^im___ m -...iwlwlll\n:*. •:*T ^ t *. * ^\n\n. ', .^v VVl'.W-'-'-'Ah1.';.-'’i'&t. /itw,s‘\n\n«\n\nA-v.:.-. .' -a-'\n\nni ■\n\nmm WmmMt 1 1iSWaifeK:-. ■ i' I i. v,\n^ K \\J4W'fifft?'i*® r& 1\n\nmW&w-m\nWBSmk h ■\n\n'\niraSK- ®|¥*l\n\n’S-Ms’s\nJWBB1SJ*!\n\n•:,' y9 -’■.\n'vV/^\"';’.'■4' .\n\n\n\n■m\n\nj-fg:\n\nmm\n\nH''■ .. ;''v' ' •\"', \"■'■■' '\n\n« ,\n:-\n\n»* SI\n\nV’ .s',1 L\n\n'. ' ■ . ■ . ■ ■ . ' ■\n\n■m,\n\nj,<yv, l(, -\n\nA*,D.\n\n■•'\"■ v/>'y \"■'■■■\n■i\n\n.: ■\n\n(41^.-\n\n•VaWwKU&ti'-\n\nrV-^4'yl* '1y '\n\n^' ‘ \"SisMMS ‘\n\nI' ^ f> ;.v ■ jpj\n, M |j||g\n\nIHiyiii^iiUi^-''' ^\n\n\n\n.Office of the Clerk of the Lucknow\n\npifipii\n\n^ii\no’ .','C;;i\n\nASmt-\n\n\n\nSfllP MSmm.\nmm!'\n\n•'.''-*^','ir1'lVli\n\n, ■« *■\n\nMmm\n^twM. .\n\n•'-*'•• i |«te:\n\n■Bpf.\n\nd',\n\nWW&\n\n/^c^r\nmm?\n\nIs&'r\n\nipsfffi\n\ni4&ii\nSit!\n\n.. ■ ..■'\n\nwmm\n■\n\n' I■;:ia\n\n-';-.v^V\n\n•-'V i\n\n\n\n' If wi-'\n------- V' < ■ W - ».»S3 ¥*W«i4,\n\npf ,’!; \"' *'?‘ \" ■!■ f‘ ,:'M__im Mmm .\nZv ^ ' :\n\n^ •’W\"*' -■We »•<» -^f.At, f jlV if ' * ASliWa'S\n\\v ' J-}\" iJ■ <:vr.'pSw,\n\nw'wm\nmMWwfeli § S| ^ MiM .*>» 1-__ v ..j■», ,;w...ft, 7^,-f ^.\".ri^.w ^ W/wm\n\nsiK^^3»itr> • f; .\"c V .'■..1-,■»*»<.. -j*- v >«^ .;, - •,),> -«( \nr t , ^ ^ f^W .^i. ->\\ 7\nlISi i\\3§ ■> »f>T. • ay ,,v (I Mm\n\nzzvkmz\n. mm-m»■ ^ 'i WWaiwMM *r}3gu*.- '. ■mmmmm\n\n’rfyfWtM1* w,\n\nry> v t..*:\n\nSw'VUra&SJvg^\n■,‘,; ri4, -;. t\n\nti :?<? • .nV/r,/' W- 'vijN't -■t'r&~^u .Sv3^.\\vX\n\n\n\n\n\n\n\n* s *\nHHiPP111\n\nm■\ni? &Kv’’'■______\n\n|r i- * j.,\n\n1 ’\n\nilk.L,.:.t...*\n\ni $\n\ni%IIP\"%l!il\n\n; '4> ii-ii'iwifeffif\n\nM^NiULliill^tiMiW\n\nwwM&.\n\nSK^^iiW'A’\n\nA j#1\n\nMnii\nl -V- I-;--*/\n\nr\n‘3V^'------ . •n—rr^. -f\n\n. . .\n\n’ 'S *! ‘x?» \\ <• \"1\n; ■;, : ■. w-,-1'' ,:<\n\nmi'i-y ■\n\n\n\nfj) : ^ f............ . .^ . \"7 K<? .iniMM\n|fP ^||^|ii,yiin. n'^Tr'\"--...^\n\nmmkmmm\nfi'j\n\nj 1\" ■\n\n/ i\n\n. ' .'\nKp[\n\n1 ^,,. ■\n\n,'’1.45i»ipi#i\n'■ -i?.-\n\n\n\nmm |\n\nlilts-'SlsSE^f\ni-i\"\n\nl>‘ amgtpmsm■ -.' ' \":\n\nMHnAma^ •-■ itui#v1 • .\n\n■’ -\n\nSS»|\n<^Vr ;̂yV^\n\n*■ r’1?\"'’‘/' ■\"\n\n-w.. ^■*W.f:V§ifi' T$$K$- ;- k pr.vV’V.-^.'Siaiiafia: ■'V.^v\\ y v.' 'Ay */>\"'« :' ?. '' '\n^ A \"Swi ■fS#iiv ;v;t::v\n\n. ■ : i’' ^\n\n. ■ '■\n\n- i ■■ ' '■ '\n\n$|pp!\n\n*\n\n\" -\n\n• ^\n\nWe.S.a1'jmvmmm ^ 1: -IriAp.\n■\" ' ' ‘; '• ':■’r*\n\n: ' • ipw K*'i; t-'-sgs&\nIvAAi\n\nI ;/■\"'\n- r*&\n\n\\:r:'yv\n\nS T W f7T \" ’ ’ % ■ l'v, .\n\n. . ■\n\nJ ’v ^\n\n•'\n\n,-.•■'-:/. ' | g^-i r ■ ■. yi\n\n:\"\"\"'■ illii\n44® « SHMksv\n\" -i'-; ■;■ .\nr^A ( ' ‘ ^ \\r\\ \" ■' vf:\n\n• '\n\n../■..-7'^\nrSmC # \nSira\n\n.y4\nirVi :s\n\n- y SSlfeSte ; mR' ■' ■; -'%i ■'^ ■\nf yi % ' •* *:■-. . ......ppil • |j|& >\n\nfer'' '^t'\n\n1 . ' •\n\n■ *\n■ ■’ '\\ . ■ ■\n\n- . ': ii.\n\n> \\ \n; y'ly /jMM ■, , f /\n\n■<\n\n. ,v 7 ,1\n\n\n\nm 11\n\n' ' '\n\ni- '-^\n,«.,...,....v«u.vf.';'. k-av', 1 fe ’i',' ^\n\np.rc-A /-•.r^, > , ' * « > J ii-r.th ^ -f/> , .'.-'A1 'i. -j.' ' • .'.' - , -\n\nZTm&iamTi f . ■ ' jf\nHo\n\n|^pv; - Hjr liar Sir*\n\n' I\ntSai :\n\nHol>okon.I.J,\n■ AV ^\n\nX^iK'\n\nduring oorraapendenoe with Mr Caraagi. a sketoh \nwas auhaitted showing tha proposad deaign.aooeptahle to oxtr \nauthoritiasAOn reoalpt^Sr Carnagiejoffers*, to provide #7500.\n\na hallding to aost\n#7000.leaving #500.for inapaotioa and extras.Grounds were'\n\nin 1906.Our Board let\nfor the\n\nerection of building hut had no offers,owing to the great\n...  '■ V** J 1 —m, mrn^mmm. ■ jlj*. ~   ftXXCWf^ft \"tjO\n\nxl a 1 ‘ * ' • ''r ^ **’\n\nI\ntender.When tenders were opened it heoaae apparent that \nour grant would not collate the building hut we oonolud-'S/m§\n\ni\n\nof the building.\n\nno other provision for the halaass\n\nr ' A’ ’ VA\n\n\n\nfPSw *t ’ \"\n\n'fclli\n\n^g^«iik^0^ * •- < r\n\nI haw pleaaure la anolOBlng ®r.««ure*B8tat.- \n\nment of aoooxmt to dato.flaaa of building go forward by\n\n■am aall.\nToura Sruly\n\n:?'*,# ’f J\ni ^\n\n■■^7 <fn\n,. j\n\ng_|ero^l*a^'0««««pgl^li*«**P|;\n\n.■ / ''.... MWkno«|ifltieMa*||\n\n5’& $ SiSMt\n\n.jA*8L«S\nI .'\n\nj\n\n:\n\n^^K^ir^iSr\n\nk\n\nrj\n\n\n\n■n ,,!M\n\n■/ L Vv\n\n~\n: -,V\\*\n\nJteapfeflMj^SaitMTint »oelT«t\n“ f'\n\n| i , ' 1\n■ .'■ . 'f. ■ . ■ ' ::\n\nB|y w pslA AroMteot t .■\nWm\n\n- ■\n\n.' ■ :M.•,riij;'? .‘/iJ.,. .C‘ 5i Printing & Phone 8*60■■\"■’iff .in............... .\non hand 1689,40\n\n^mwPWmlr\n\" * V-v <lW\n\nllfe.s\n\ni * i»\n\nX*. if\n\n■■/': '■' ' -.■' \\\n\nk-' i‘'„ \"^r-.1 .w,\n\n■\n\nilpS.\n\n- - U K 4’ii\n\n■\n\n■\n\ns '•'• v •/r^”'■!“•' .,'-l\n\nA's.\n\n■■’I 'V.’ ' , / .. .■ '.' :: ■ :’'::i.h’:>:-'v'l/'':.:-\n\n.\n\n\n\n■\n**■ ^\n\n$xW''r$$:\n\n\"\"■ ■ op ■m.mM\n■ ■■ a; '■ wfe;\n\nagrag&jtf\n'r^%tfal0kv> * ■?>'-'t , i s, \n\n» yfjuj'-f > J\n- ® »\n\nSSfWS^W-^SSTi®*\n[■.'u'Umms'-M\n\n^ '^‘ -5. -i\n\n„ ; -'V : .■\" .\". ■'■■ \" ' ':: : :■■/ ; •. -\n> \\ ^ <4 ^ 4irr kmir& :Sf r> /v^t’i /\n\n1 ^ >i.t ^ ^ V' ' i^v 1(.< \\\\S *?'’ “i ‘ Vv> •» ^:.r\n'■: f!:'||SgSs\n\n■:. •-•;' ■\n\n-mmm\n•V.\n\nf , ' l\nm 1 «i\n\nSIP-P\n\n¥^0i\nN ' ■'. ' -' ■. ■\n\n,/£■ ,.Jv/'' ■>. r.;^»dj,'■ I'<:\"'’.;V1 '* -f ■ ■'S^Hft'1-V :. - .-’T.'’Pr\"J:':V'fpr '.'.- VV .•v/Fv''* \n•v *. V'T,'' ’̂V'- ■' ;‘v• -J*^ H ■■ • >n'.,\n\nv • ; ' '•;.•■■' ■'••.V.-'.: .' , •' • ;\ntA^iry j- j. ■/ ■■'..Sr •• y., i-i '- ?/,v,. ;V\n\nmg)##I .\n\"•:. ■ - wj./vjv wv-ir-'vf\n\n•; ■,';V\n\nufWr^Tl? *r**L,j!e t Aj.. - ^....\n\nS '' ' '\nmm*:\n\nWmm\n;:-'[-:::yj-\n\npv;-.‘i'‘,;.,.v ;\n\nAtt-f' .« ajv ^\n!§ry:;;■' \" ;. '\n\nfefcrfe • :-:'MS:'i''>::.\nt,f.\n\n' fsT!*g$EnP&9t$ ' 4 ’[“rt 'rV)|'-’-5 f.^Si/SiSfeifeS\n•>-.»: ;,f''!3\n\n® *>34. C '\n’ -v' .■ t V -v ■' '-V.\n\n??;\n•v-,;-..'v .•.;. WM4 t '\n\nmmm.AJ*-,-*.\n\ng -* m v>- * wmm t ^!*\",M ^ *■\n\n'PJ\n^assgagfefe p-' p*>\n\n< •;\n: ,*% \"vmm w-m0§iWi\n\n\"p ,f^ ri^sammm \\ * « •Is\n•' :vv. •. - -* ‘-i*C'^jfry ■' j^r-Tyfi^i'V vg\n\n: i y i; ••■\n\nifei/5-’\n\n^jSRW\nISIS\n\na «ft: -v'.V^A •■ • fe ’\n\nSi#?\n\nM* ■.|*r; • '-yX}0fo$-*z\"~?, ti\n\n.yV-. ” i.‘-' 'v/-;.\n;-:.f- • f .• $ ^M^mwSpf'kW\n\n* ■• ■ - - •\n’Vj- -‘ k.%>.\n\n?‘-4I «f, -t ^ a ;, ''‘\nv.- ^ > . • P,\\-\n\nI^'^^'^6%'^i-’irjj py ,tfop.L \n; 'P’V’^/pk «v'i- ’ yc-'\n\nwm\n\n\n\n*■?*&*¥&\n\n■ \"' ■ ' '\n\nE. A. Tranks E“ *\nPreeiilent Homo Srust Company\n\ngfagSw! ; ifraeiaom? uoxae •irrus'c uon^any \nHotjoken H. J.\n\n’ , T\\ -\n\n¥e hare!j;*v\nlUlllfl\n\n,S%#« V ^i, ’ f, ' \" :\n\n11^iv ^ f ^\n\nBuilding,and waited reply. We have no other copy\n\noopy sent. You are particularly referred to our letter \ndated the 13th of Haroh 1905. This letter and the ekethh \nreferred to form the basis,aa our board understand the \n\n§ matter.of the request,the graat.and the erpoaditure.\nShe plan# were drawn by a competent Arch- ! \n\n-iteot.who alao drew the original eketohf submitted for \napproval, Upon these,tenders were askedfor,the oontraot \nwas let and the material placed on the ground,and advane-\n\n.. .... c ... ........ .. .......Tr-rrm--.... J > ^ I .-’-7\n-es made thereon. Your letter .above mantiojaod,wae then\n\nmmm:received, and we had the work stopped. 11\n\ng It is ia^oeeibii at thia stage to ohange\n\nor\nouih;.3ro4li*h41i,*T*\n\ns\n■ - 'mm\n\nife S’ l*;,J>8ki&i AiSllife I\n\n\n\n'k\ntmkx'AAW^''\n\niataraatad .as auoh .for a numljar of yaara and formed I\na 'buildiag ooomittoa.aotibg aa a looal trust board for I\n\n■ ■\n\n-\n. ■'\n\nsg;'{fc;\nH ,\n\nV\n\ntbs expenditure of the money,advanoed by Mr Carnegie , \nfox* the proposed building. All parts of the building \nWill be used for the purpose of the library ,though \n\nnot to the exoluaion of other publio pupposen»|*here|ii|IS \nwill be no ISunioipal or other Offices in the building \nand it will not be used for any private purpose or in \noot$etltion with any private inditidual.or to the per- \n-sonal advantage of any person.\n\nOur hoard fesl that having aoted in good \nfaith ,to a point whors considerable liabilities bavs \nbeen inourred.’thsy are willing to follow out the under- \n-taking .thus begun,but to withdraw tha grant .awaiting \nnew plane,whioh might be subjected th the same misunder-\n\nSenviablW^iaart*: II\n\nluiokly as possible.\n■ .\n\n\n\n!^>v'# m $ |\n\nmmmm\n. \"5 'mmM\n\ni'v»\n\n£ SsS. : M\n\n: ’iSH illsp\n\n\n\n\"I\n\nS§M£\n\nOntario,Canada,\n\n'-Wpwwm pi\nAin ihftMit cX̂ i\n\nHoboken,5.J. j\n\nOn the 19th April laat 1 wrote you enclosing original \nf proposed Carnegie Public library Building for Luck­\n\nnow and making statement of Board as to our undertaking and \noperations to date.\n\nlater in. reply to a letter from !*x Carnegie a oopy of \nthe letter to you was sent him.Be have not had a reply to\n\nas early as possible what\n\nif the gift is still avaiable.fhat are the farther re- \nquirements?Anything that will permit our continuing the oper­\nations oommenoed this year will be preferred of course.\n\nIf the gift is to he withdrawn we would propose to \nclose out our liabilities to contractors and for material \n\nid sake returns to you as early as possible .Awatlng these \nfarther directions I am\n\n^ i*\n\nlours fruly\n\n»*\n\n!? lr •\n\n'\nigjfSs&ti&iS) m\n\nM®\n\n» t\\\n\n\n\ntw**-' mm,mm\n\nion or ft puttiio UbTftrjr Baixaug tot maioaow, aoadltiOBal\n\nmm\n\na Imlldl&s\n\n^4f--\n\n.lift# aroMtaot*# tmn|» ^ TP^Pill lil». ^ W • • - PP ^IP.PP «Jpf\nM wil* jn i ll-t,T~iL‘tll a IW|*A 4 YUV9*AftM#k <11 I\n\nt«riftl8 and lator .Ibo. tha grart •« m4.. <*,\nWSjptl\n\n_ ^\n\nS»ii\n\nAj^'\nPte@§&i\n\n\n\nmm■' ■\nipipii v. 1\n\n* * -• • > •\" ■:1\n\nBalleTe bmi_ t remalii\n\ntjjMia>.ii#»;i#p^ff».,.\n\nH\n\nPS®mmm&$y- Kn it1., iM\n-S'<v.'^-rSl®?iS\n\n*iS^5li?Sil ■ ■ ■ : ■ ^ '' '4 .'»&?’ ■ft\";; '' '■■;'ftft S r :'ft\n■}-':.:h: ':ft';'~ft., ftV '\\«ipS ^ I £ ?sfl^ - y££ v'z&'fr) w*&3&§$ * 'M££? _ • c ,s :mm$mm m£§MMymMiiMt\n\n^,ft'4ft r^wW-t'-f •\n\n■, ■ 11 ,iiiii\nmm ,'AswSffifs;ppi\n\nmmIiiii iSBli\n\n‘mmm\n\nm -ftftft;; 7y-' p;;ftftft::V.;: a \\mr: mm‘ '' L\n\n\n\n\n\n|v\n\nm -\nmmm. I\n\nmmmmlmM\nm W iMiaii§« * i m m 1\nii^« ISSISi\\ 4 a'i\n\nWfm\n\nt^gpw\n\n^pspisi\n\nhc'--^m&WM4m , fe,- >’, k%^mmW-&':^ f1-■ fe.'vtsy*;,;.fh;S^#.v^^.'4s0ft#'.N.Af^S:\nm ;•••\n\n\n\nw^;ji %$% i «f vx ■•: ;'X\n\nHi\n' '“ waBpB^\n\n__________ 0... .■■ v' \" v- :-. ;^ ' '■ T\nr» >.>u'*csr Wc*1 ' a ‘T f$#vmw0f0 $$ ’\n\n■ _i.:;.;-: ■.:» .\n\n■■■;:' .\n,;,;,v;.v. i^ar Sirs\n\ni * V^i? . VM.\nla aHavar to your letter of the 18tli last*as to whether\n\ngp\nkMM\nM\n\nJgi;*ly(p^.|\n\n? .IfKi\ni:i;‘\n\nla ay letter regarftla^ laoreaeeft ooet* For year lafomtloa X\n\non #7000.This\n:, *J:\n\nwould ladloate our lateatloae t Further w© oalled for tenders in \n\nI90e for the ereotloa of hulIdiad? hut- had jio offers oeino> .to., the\n\naiaouaipK'lMLldlag operations liflieiffilrf you require som Vt^PK^\n:\n■.\n\n-\n.\n\n'■•\n\nX will Gladly nroouro it*\n\nPlane of the. nronoeed hulldizm ere *»»< forward hr\n\n■'1 A ..!\n\n^f^'v'''-XSv^X'v'.;^>':vi'X'f^''>X^-'''. ‘•.’X''. ‘:'z ^'..\n\n^...XX1'''\n\n\n\n| * T\n\n®is®i\nmBM1HIHhM5b\n\n■■ ■■■ ■•-.<■■ .■ ■ - •;• 'a-v-\n\nWaa\nmmmm®siS\n\nu eSr-Gi;^,;wS •'* v v-' Sili'.TjP-\n\n*} • ' J■\n\nWmMfWZ\n\nr-1-i\n\n111111w8™” v'.\"'\"aaa-'-’V •-rV;i.Vvn\"i)i:W&m$\n% '\n\nInfill MMH SB ■ > IgR§1®^ /■' ,~'C :.\na: :a;a;.a\n\n^ fVf5H-! l%.f\n\n■','''’' *■*' •\n||g|p\n\n'■■?- • ■'. ■• ■ '■\n\n' j ''■\" ’ 1, ';' '' - A-.\n\n: V ‘ : , ;:AwWmmim' ••• •..v\n\nwmm Si«|\n, I tgifSi wm\n\n>i; 'A'-;';ISii\n\n• ' - :V\n\n■' V-; •: '•■ - . -1 . v.- Illiliiiia.lis\n\nppP\n\n;:P-;>-'V'^;:;a ';,a\n\n’a?:®1 i; ppill!f. •\nV\n\ni:0:;i ■ r-\n\n;VI'S.;\n\nmm\n\nV ■ '. . ■ : A ■ ■ ■ :\n\niiife SlS:ii.l|lillil!il\nP ;.''a. :^gv| '. | '.... .\" - ;,:\n\n| ^ ^ |\n\n..\" ■ JM\n/ PVMpl WimaSfUte#■■.■ ■ 1 • ’.■*•■■ \"vV . ■\n\n■•'a:,\"' ■■A:-\np.-r:\n\nS®1Sillpll\n\n\n\n'■.v* ‘ -'y>. . ,. ..V*\n\nI l Isaslla\n■mmm■AM*\n\n4 •pc ■\nI* ’ \" g.\n\n' -- • ' ■mMc:t vt V. I.'-' C vi'-i-' ' 1 • 1-• - w > v* J-i... ...... \" '<$$$>'#ppf||\n.1-r ... ...\n\n::®. 1\nW'fMi\n\n.11 l^pfck.U .,,1^ , '.f - ^r:.;.....\n<j‘ ‘ 'vt m ■\n\n.v§«>v-\ntfMWB\n\n^islinilss\n\nir-^'\n..■v. &■■\n\n'\n\njP^llPlI^\n\n.:»»!8\n\n'\n\n1\n\n*.\n\n- ‘ .•StfSSKS\n\nCUiarattAt^^ * ,\nMmmMsmmmimyt>»ri», . IlSHwwS. ’. r. • mMhB8^^\n\nS*m m.. .■■■' . ■■■ ‘' : , ^ Jt'f ® *'ii' ' ' ',r * i §at|jsMVt« > , SBi^i ,Hill $i\nmmmM\n\nWmmi\n\niii«\n\n;;-'v\n\n^t^itoJ.-tivysz .-.*' -iii • r i\n\n\n\npaSfM::\nAndraw Oara«gle Bat*\n\nApril 8tB WOT.\n■SSSiillHHHHBii\n\nmmmm\n\nmmmmm\n\nla raply of jroura of April 2nd, X fool obliged to refer you\n.......\n\nf\nX906 «^elai:‘^ra»lr.Botii'i^f thaa^pltjpi-fam pui>^|||^aajwi' and\nin tba lttaAs *f mxr oltiaan .l»::*hla Bay 1M preatawid t« tw .iv,-\n\n. ' . .:r■ I*ta|p|(K Janua*!^6tl|p9Q!||§||!^^ agraein^^^\nto oomply with your tenaa and enolosing the ardhiteot’s sketoh for the \npropoaed building, whioh waa returned through The Home Trust Co , \nsubmitted to the Counoil hereapproved and from this, plans were \n\n^|^^^»hir<a;'draflim .b3|the eamef j \n' of deaign. The site waa\n\n##r the fouAdation 1906, Ho tenders for the building were reoeived.\nIn February 1907, tenders were reoeived. Hie lowest was greater than \nthe grant but the Board considering the situation, found that a delay \n\n8 In letting the contract, would mean inoreased oost and perhaps, \nwithdrawal. They deoided to let the oontraot, consult Hr Carnegie \ndaring the progress and should you not be disposed to oonplete the \nbuilding, the oitisens would have the visible work in progress whioh \nthey would be askedand without doubt, would complete.\n\nI met repeat, that our Board has done, was in good'T\"\ni. All oorrespondenoe,\n\nplaced before a Joint meeting of the Council, School\n\n•» •. . ■ 4\n\n\n\n1\n\n;\n\n^BtjgtPsr.\n\nxxl qx?g^X& w 1.0& ii©y® xox r siivl X insftv# no v IiorjN* o* fluny ono \nsuggesting a single change in the design*\n\n- w» Have had a library\n\ntra««at,\\Ilh«|£^|||« oyamadNi* de^^^pidia w^k'am txam nine in thdFJt^W\nmorBinge to ten o'olook at nighte. She use of the huilding for library \npurposes, ezoeeds twenty tines, all other uses for every publis purpose.\n\nWM:\n\nShis is as nearly the situation as we oan hope to explain by letter \nand if there is anything that oould be cleared pronptly by an interview1\n&*&%& you WOtULw Dv p4»9&89& 1*0 wOJBO 811 8Ppv3J«vMill^ g X WXXX OfOTlOO yOll S>S\n\n'jwjgs^MSM 4k» d iw JflM iW liir. rfi df fiM> 'ki-niwi*A.'* v<.^ ‘ ’ ,^^3)6 \"‘'v''v ^ J'J 'f . ,>fifclSy 0XvXB0B8 WUtO IBSy 00 EppOX&vOa Iv3t uno puafpoSO#\n1 return original sketoh and if you will he good enough to <Sf \n\nit with the nans; I bsllevs you will find than to be identical.\n\n*11111SI ;ls*#l\n\nfflmm. t;\n^V -* *'\n\n' I\nfI\n\n1\n1\n\n>^,„>■ /■/ ■ 1|^^^SS|eislden^:Ca*negi|^Lbrar3|:i«^i||^^\n\ntMiW\\\n\n: • ■ •: ■\n\nSife'vSrJivW\n\n«©\n\n^Ipl M\nj.\n\n.* ;\n\n■ ^. ■\nK\n\nV:VV' ■•? '-p :/-■'■ ■': V\n\n' ^ . r'1 '\n\n:r^.,;:.' • ■ v ■ j:. . ; ■ • ,\n\n\n\nW$w!m\nf*- mswm‘WiSSw\n\n;- : . i.',^ (,,.^Siltilil\n\n•V '■'\n\nV^v-.\n\n»':>V\n\nffm ■\n.\n\n. mmmmi'yi Mm®m® ■§?SiS\nWmgM¥&&IPw9\n\nyywidgftV^CMWfif:'' 1 mmm“'' ;\n\nilfl\n•:vY^;r^:\n\n■•>-\ni l\n\ni»sp\nYours of April 8th Is a goneral sta\n\n■ ■'\" . ■' \" ' \". ' '\"; ' '.'' ■ ' ' ' V ■ ' , ' ' .: ' ■'■\n\n^ 4* e\\ +h* A* ft Ilf* Iftttop of Ataril\n', ■,\n\n' is* ^kk ■' ■ ~<40MJm%.3r«r\n: ': : ^ :\n\n\" ’J- V. ■-'«wmggm\nl n ^ ■ '\n\nWmm, m\n\nHBH\n.b:-i5-*?;5?rv;)\n\nas S^SBnHHs»^« ,-s,\";1 krais', '■*’ *11 W8 , ., , sbsm«Hwm»b 1 aBK ? <%,(, mh 't.? sf'li\n\n■\n\n1. -\n\n* y£: ■■-yJr;\n\n•-v •’-, .:\n\n' jfV.^iW^KT ‘1\n\n■ -’•••■ ’-. ■ •1-\n1 ', >•’-.■ j St?!\n\n'Syyy'1-' !.'^V'';^v'^S‘.>\nWimM*fas®)\n\nfeasrt?LWfl®\n•aJSiMMa. •«: W®SkSI»\\> u\"\n\nmmm\n\n■ .\n\n\n\nvT?' - r, f\n\n.*\n\nff \\\n\nHobokaa.H.j\n1% ' • A ■V • •PwJkiDi 4|\n\nVi*?. *«• *»*a*l^W 9 irfTvp^iim W# ^;-\n\n■■ ■\n’ ‘ / ■':. ’ ' ■ , •\n\nmg.\n■ . ■:.\n\n-* - .v - v’*$$^ t\n\nc^;:. ■\n\nToura of th« 16th instant with eholoBuraa \naddreasod to ?!r Carnagle.ia referred to me for attention \nand reply.\n\nPlease send me oertified eopy of Resolution \nof Counoil, agreeing to comply with the conditions of Hr\n\n'\n\n|\n\nj8f^«y^^ s flpwii\n\njf:^;;: ... '\n\n' '■ ■'m \\ &•\n\nCarnegie's offer to provide #7600.00 for Library Buildings \nalso advices when site for the huilding is owned.\n\nUpon receipt of the shove.1 shall advise you \nas to method of payments on account of Mr Carnegie's gift,\n\nalfli\n\nsigd\n^lSWWlt*ry:::**tajr\n\nS«A.V*«Mk»' -4\nj- r.\n\nMr John Murohsion,\nPresident.Puhlio Library Board,\n\nI'ttoknow.Ontario\n\nbuilding is returned hesewlth.\n\nI.A.*.\n/ I mw, %$}\n\n1'\">\n\n*iSBlP***1* IK a\n$x£>ntMm\n: J ^.\n\n\n\n§| 1 \\ ■ ‘Vk''XWyit*\n\n...\n\nyoiif ooawuiioatlon$ of Ai«Pii..i0tb^i906.e.:;:\n.\n\nglad to be able to enclose a ooamuloatlon from Ibe luoknowMKSSMi\n\n' 1/, (I ” IS'c/' ' :\n\nletterAttached also is a oketoh of the proposed building.1 will\n\nffJ|!MMgjte|jgiill§^\nHSHliillliiand also state on what\n\nmmmmm\n\n.\n\nliltwl Si / > •-\n■pife ■ 'I .\n\n.' >. ,^*'.-'.S'; *' :^s '\n. V*. -.\n\n||\n\ni\n\n\n\n■ #\n\n■\n\nWm'rl\n\n■\n\nsSIRB FTnaxa • '• Katj\n?roB£dant Hobm Vraat\n\nKotftksn\n*# , v-\n\nK MUi\n. V\n\nllfliMlIlift:il*tt«»r of th« etih ittui! tma tutmi Motived\n'W|;;S*ir\n\n# ' I\n\nr#. ;\n\ncopy aont. Toa nrc partloularlr rBf«i>r«a to ou»\n“ v~ tudated the ifth c? March 1905. Thia latter and the akathh\n\n, % PHn; ^ iai* haaif^as our hoard nnderataisd the\nthe •xpeatltaM*\n\napreval.\n\nShe plana were drawn hy a aosspetent reh-\n\nimm\n\n\" v\n\n4-. 4\n-e« natdo thereon. IToar letter ,ahore •ontianoa,web then\n.reoeived aafl we had theworv etopped.\n\nj* jg ii^o^oihM at this sta^'te ohsnge \n\nthe deel^t or plan of the huUdlng without oonaldershle\n\n■ v :'-'V V ; . / !\n\nL-: .. I ; '\n\nill;\n\n\n\n>\n\ni iiippp m\n^ . . . .\n\n?SUftb»r,the maabora of our Library Boarfl have b®>,‘ \nintereetart ,a;» nuoh .for a nuabor of yaara nn/i fonaafl \na building ooraraittaa.aotihg an a loon! trust board for\n\nimmm mm 1j;-,:.:\n__M_i ', k\n- V--' -.-“V...\n\ntha ;#»iSiSs\nfor tha propoaed building. All parto of tha building\n\n■\n will ba UBort for tha purpouo of tha Library .though\n\nnot to tha axoluaion o? othar publio pupposan. Shore v , \narm ba no Ihmioipnl or other office* in tha building \n\nBBp and it will not b# used for any private purpose or in\nootoatiblon Mtl^n^l^Htyal^il^Wdual^llSo^theyp^;\n\n-sonal advantage of any person.\n■ Our board feel that having noted in good\n\nfaith ,to a point 'there oonalderable liabilitleB have\n:.v ^ 1\n\n'\n\n-taking .thus bogun.but to withdraw the grant .awaiting\naaaa mlaunder-\n\ntUR# .___ ||iv; .\n\nlimrl<^ii:s|ig|^ . 'i': yy|-1 ''.,l .'.V—\n\n'’W?‘\n' ti'-.A' \"\n\nOur bound fool that there* ia uh laplied \nwant of oonfldenoa.whioh it in hoped will be oleared \nquiokly as poeaible. j.\n\nShat the entire building ia intended to be \nuned for the purposeo of the Library ,our board be^ to\naffili^M\n\n■ ..\n\n\n\nMmm\nmmsmm\n\nr-S.^:\n\n....,JvH| p#\n\npp;:p \" ■; ■\".'; . p^:;v /\"\"-c-:-:,^ ■■■.■v. ■■■\n\nm-Mm i v IlgLjli'tnutiag that yen mv yat ■•• fowl iv\n\np»\n\njiii |. £. ii ill biw 44U*-tx» j(l' ^ IHU «(b»^aL iM *% J8 «d[ gy*supply tn© nmaa aaa allow tuo Duiiamg \nbuilt aooording to the plana which are i \npossession. Wa arc\n\n' jnSp1’:-',\nlifyour\n\n■\n\nITOUfp cTTUlUr E\n\nS?M4!il-vX iV'if't. -\n131S ‘i i ^ i H1\n\n';.. . ' ^ ij\n\nlUili\n; . P ' •-:,\n\n»ii\n\n\n\n'tM'i\n\n■ *'*' -i'\n\nMWiliiib\n\nm$m\n\nreo^lTeA T teg to enoloso a oopy o: '%ij$hM']inm\n\nmi\n\nSl^WlliiP|V'^v ,;«-T _ > r , - v’i?;\n\nBketob are\n\nI am p|fp\n\nv^ilp%a waHiflft''' * MkaiMa «am» ’\nalmn!nSSEawi8t\n\n•in' -\"lyiiij  ̂ ' ^1^1\n\nProaideat Carnagie library B»44*r\n\ni 'V\n)JV- . ■\n\n&'°J’ -&''££'t\" \" '\n\n\n\n■ ' ■ •; x‘:'4} Wtfx&i'.-riIMIS\n\n-Sj *. 'iv' ^ j wm. i i\n-t.;; •’..‘■ri. Sv'.'v'; ■'-v.'- .i-V\\-‘t-_ Ur '45*/r -«?lipwi\n\n1 • V, *.\n\nW;-'. - ■ .fm:\n.\n\nJlC2i3>i-OX^Ci.X■ X^-w X^X-t*y■ •. jtf ifcjgifi . ■«*«.»'. ■Liiwf v* .•. v*i-wV .i .Xf 'A\n\n. Casaetgi.e was asked to' .pay, .nor. ia it that for which in\n\n'-ar, yau;r a^aa er ci Jaiij. oifa,,\na - : i ■ a ■ a -jtef a 3 Q (%£& , MEB^HhiIS^ *\n\non\n\nmtor\n■\n\nESi^ria''V.,l*. ,| 4»v .;'•; :ww M Av* j^?*- v w aaw •jf : v**\n\n:';;;' :;5;a5a.V:-; '.\n\n»i»la ^\n\nKSj;^' ;„ '\\ ^^;- -1 - ;vtp:.■ %felfc:\\,^ §?;\na a a a' • / ■'a ' i !> ■\n\n■\\!&» ,• a JSjl '.•’'\n\nHiSii^k'i mSmmSm\nmmmm\n\nmM\n\nw '3 ut\n„ * '\n\n\n\njg:\n\nc'l T. \"v''.\"' IBIkV8$>\n\nyMSiaMwIW. ■ ■ mmm•tvv.’. '-Jfcil/ f&l'*.#.1.!£'i\n» ■: KfKBaaSl■ ^ :''\n\ns m mmSMKmm |\n■kmmm\n\n>; - -f. r\n\n•Ml f\n\nsii-” ^\n: ;■ /■■ '•; .; ^.7 -v:L i;. :.A;^ ; ' v. / ' • .- /: . ,;\n\n- V ■ : '■****\nt\n\n.\n\n■'' - ■ .-;^V ^J'\\^ AVfrbfliJr vx vwav^ - 0A9«> * ,v-'- i\n\n.w ffl'\nV-Vjh.vv:Hfc ./v'<» f\n\n■ ■ ■ .\n\n£f!f , ;\nf-slwm\n\nmwxM\n\n'IT-;-. ^ V; -_- - ‘; ,;-,ifes'..'^......ijH..................... ^ .vS^ . MB..i\n. •;' -- -\n\n■: .WMm\n\nmmm\n\n:■ mm igm mm?*\n\nw^mS4MsSi\n\ntmM\n\n\n\n■ ■ ■\n\nTS ijk n ' ' m 4 -y» > ' ^ -\n\nDew York, Maroh lOtl,\n\n'' ■;: ,v '\n\n■\n\nistisifl' -. 4'J.L.. J jy\n\n' %V\n\n11\n\n•1fcn»8 «|^^|Sarob % \n\ncannot bolaivc that the price of Xihor anfl materials has increased \n40$ since the huilding was projected. Apart from this,the amount\n\na modest library Building\nfor Lucknow,and if you,are projecting a huilding to cost so much \nmpre it will he necessary for you to hare the'balance in hand so \nthat when Mr. Carnegie remits the amount promised there w*ll he \nno debt left on the huilding nor lien upon it nor upon the amount j\n\n■tMM\nHespeotfulljr Yours\n\n(Sigd) James Bertram.\n\nB.Seoetary.\n\nI\"-\n\niohnj>iurehison|>g«^y , '^p\n\n\n\nS0fvW!\n, i ^\n\naaip^ Mm\nmmm\n\n•y.-'i\". -‘M,\n\n'MwMm\n\n■W^.'•■■■•■$Bm§tmiiio hW$§i0^'^ZS&ri’A Wmw^WWM W&*m$■\n9wur-81jr$ -\n\nHeferring to Mr Carnegie's letter of the 18th o \nMaroh 1907#a dopy of whioh I enoloso herewlth,Mn«ly say\n\nstkljfe'wnklahit. wroti^aC’.aM\n\nlllpSf:\n\nproTislon for the halaaoe retulred to oonpletoill@gl® the ‘build*! H\n1 .i\\\\\n\nre^ ra ■-'.,' ^sMte\n\nc. * **\nJPresident Oarnegie\n\n■ ■\n\n.\n\nf»I\n- ■ v'V-r;J\n\n' ISSla ‘\n............................. • :..\n\ngepM |\n■\n\n■. •\n\n1 r\n\nS'\n\n\n\n■\n\nuT'H!P\\\n\nswiSiBi\nWmMMmSfiBB\n\n' « ‘ V-‘ I iWl' :! '■ ■’''' -'.■''’Atiii'it'r'ii -r**\n\nm r m>m 'wsiSiw .■.fi.»Si: • i A ■ H\n■* /- tr vj.- ■ \" At'i\n\nMai8Bs|j§raB& S\n'. .‘<-\n\n\"i iv1 1- * '\n'ft* :i . ■\n\n»Si ..... 'i . .\nJ, t .\". OX.\"-' ■\n\n... . \" .■ ■ \". .\n; • V • llSllSliil ■SHti. im -h #\n\n■ •.\n\n'\n\nKSMi\n;:r.'.'>x;^\n\n............\nIMPHI\n\nX :'-' 'X^g- , . .. ... . .~k ‘iwk&£^\nmmmwm\n\nWmSmj^M jf: ^ s r ’\n\nnr rr\n\nmMm&iii’t,\n1 ^ ’'“'X^XX\n\n.. ■ ■.‘V'l./. .>:.:\nat. .\n\n.* ■!\nwmm. \\\n\n‘ii y«ft'%iv?Jk4\n....'^.Wv.^L » ... \\l.iK 'iiiiSS■ * **, ' t 'xxX'X X* X r,!‘’-i!^J,' r\n\n‘VXi'X-xjWt'X'\n\n\n\n'\n\n. ■ ■ •** ?\n\n'V'&.>rZ\\\\l\n\nI :■, :\n\nI a ' ' ;\n\n1 ! •„ t etftOlaS®. for your aHTo^al . i-Ians aesirod.\n\nIf satisfactory to you* wa would tw> <!»!i<ja<l to have advice of your \n\n.tmval as .soon as possible, that wo rrl3ht take ftssediat* aoticn towards the\n\n■j\n■ ,‘ J ,\n\n_ WfrW*.\niff «\n\n.\n\n*\n\n■\n\nt>\n\n*^rmryfto»rneslie Idtirary Board.\n\nr.\n\nP.S..- I, »ra forward in® Plan# uMor wpa^t* «ww«r.\n\n- ‘0,1/ i I v;\n\nrnSmlSm\nif'?.''.\n\n11 m\n\n-. .JB|\n! ‘ V ‘: -v. <?f; v^. ' ;>v l\\v\n\n\n\n• % . feroi, istn ms. |\n\n1^ * . ■ '' ■ -L*}- ' ‘i '\n\n'? '- vrt-,V )i;!jl 7 >: • y-f J 5\n\n#mst aistij : ;. '.\n\n' iw»; fprk. H.T.\n' ' .■ I\n\n■ , ■ -\nl§mt;Slr^ ■ ,\\ ' ' _r I\n\ny-^l'ms . &SI604 b| jou for a. 'Carnegie bu ll-lire to .be ereotorl at’a cost not’ in oxocss '■-'•■ \n\nI'. rittfln ■t^daj ave.t;,* ^ms an l«tt«r'?onr«pil^'. t9 ’\n\n,M Sffl obli*|<* ii' yoi 14 aekaowl(5.133 reco\n\n'V .... ..'. i ;:}i-':'\n\n> •\n\n’•'Tj'v^ ir * \" v *' <^ v - * ' vllPiPPi'i\n\nfeSi;\n\n\n\nmMmz\n' . • ■■ -- , ■ r -;v.;\n\n. ■ J V'; V: |\n: :: ‘ ' 'a.\n\n€- ^ ife J' S j ■\n\nt\n- . r •'\n\n\"• •/ ■' a__ 1\n,V' ^ 'iSK5;»S5\n\nr’ '\" ’''>\n\n.\n;\n\n| ‘ ‘ ' w 'Aw' Jt •.£ \"?wJ ^ -■ **&*#!\n■ .\n\n,\n\nIaj®. 2 !f:\n\nMpPMs\n\n•’:, I _i-... .\nmmsmmm¥ 1 VS-'\n\n$ '\n\na. .\n\nMi\nV. liis« r v- . '\n\n> m | i\n\nmm ■\n\n•-x‘ hs-'', ?';' iSWmktk s \\;\n\n\n\nV'mmi'-\n\nBStP'ife' Y^\" %w\n,'•. ^ ^ '■ -\n\n■ f1\n\n■ Vj •'. ■\n\nMdfw ikmtb» m\n. \"■ ■ ■. . ■ ■ ■ ■ - •■ ■\". ■■■.' ■-\n\nt m&+ mm. mmm* ■ _\nw«T.\n\n1iggllllpi\nij®®\n\n®tgi;§4\n\nY.'^‘^ ,\n\nmmlmM¥M& Wt;\n\nY\nPPlip^Jpl^r'-v^'^'?.J^ ^\n\n'.,-• i'Y\n\n■; ;;>\nY>f'3? Y s'\n\n'\" f i.,\n\n:■, ;. ■ „:\n\n.\n\n\n\naHBMWHRWS.i1'W - ' - ivVv^v:til ?&&■ iSt&fitoMzsjM ■#&\nI * kvV m ,*^$'■1\n\n::\" - w\n\niili\n\nj i'\n«* •_sv .v •;;mwm-.mmm\n\nmm i\nSl^M* ;^. ■ # \"life£..mm\n\n?f;(.-‘ -Xr V\n//§:,•/ :f ^\n\niI»Pi\n^p|i\n\n\n\nM.....! • S’\n\ni:: ■'•.>WM f I\n\n'. '\nwmmm\n\n§\n\n'^’ ... . ,.f IP’p j M\n. ■••.\n\n«©:-®5S\n? •(; r.^7\n\nj ,~*r-£tfV'-,\n\n*■;*:■ i-:v;\n\nmm\n- V\n\npilpiBi&pS^^Migoggilga^^^^pl^pl^l\ny£t iafevJ&MI■ Dll? 1 n 1 tmt ■ i.\n\n■- 7 . .\n\nKMSBas\n\n■’O'.\ns':/:-'.;'\n\n,\n\nmgim lu 1MI ^ r»SS^\n\n3\n\nl&ASi\n\n■j\".' .-\n\nr1. i\n\n••-'••^■’'•-^£.?i>',, 1 v • *awPPp^&ifcwai\n.-■■■■‘ ^ ii',,* 'i.'j % %-fegBSrojSi NV /■<%>%/4^<!V\" ^ ^ & ^ K \": s'\n\niflt-1 J* tii#,;\n\n••• --4,\n\ng 1 , ^ 1>\\ 4, !< i\nSa xMmss\n\nSliBiSSssI MftSf <\n\n\n\nS. 1 -oUrfli >\n\nAndrew Carnogie. Esq\n\nBHra^.-'/*-11 ■-\n\nife:/. \nm§'\n\n:-.^v ?-■ - ■•■\n\nI b®g to acknowledge receipt of your favor of the 23rd inst. \n\nIn it you state,,, I send you herewith one or two plans of buildings etc*\n\n■\n\n, '• 1 ■'' -. •• •\n\n.'•IS\n* :\n\ngp*fAl '\n\n'/;r\n.r->-, ■\n\nfel&>■ t\\ 1MMM\n\nLucknow Gamer\n\n'V. I\n\n■\nv,- -Vt-\n\n' ’ •'.’D’rV '.'■■'■r . •'.ffisr-.I\n\nlil&giS\n\n\n\n.gij m\n■\n\nmmm\n\n;/ k!\n-\n\npji ££k^:osJ8?i!ffi\n\n®f!iil|«Sip\ni'mm ISmM--^c\n\n^ 'l\n\ni&s &SM wMmB&i&liillil immm\nImlmmtSiilMF&wfi#' 4^\n\n■\n\n■; ■■ -' v ■-' -. ■. '■./■■' .■' . ■\" .'■•. .■ - '; ’. ■ ■ ' '. . -\n\n'Vi ; '\n\n*&#%£%&* 1 fc/ v W &£%&}? . v ’-\n\n; 9%:.'.©# f; U / . .':-;tl:n:=' I\"e'iQiav:':;;-.::.S \".\n\nY\n\n30i$yy^ 'if,*'''' ■ ■\n\n¥? ■ '■'' ■-■■■'jS ■ ^ '“\nIfillii 1 > •Mi _ _ __\n\n:14^M * sSyiHl *̂\n 1r^'< +lSy / \"y./ V S -\n\n,,: ■ '•!.’\n\n• itT1^ -''r'- V'r -c•v* -• ||:;\n/, i ,' J,\n\n■WviviSi\n\nmSmmm*\n\n\n",
+      "Carnegie Public Library, Lucknow, Canada",
+      "\n;\n\n■\n\niv'\n\n■\n■I\n\n■\n\n- gi'fL;\n\n: .;\n\n*'<3*- Jfwt*. r- . . . . . . . . . . . .\n\ny o\n\n....\n\nM\n\nn-*/iL*?*'i*l»;\"»' 'tl’v.t' - -.v.’’^ hiin^\n\n;';'s-:.:-W;^iSili®l\n\n/?/ &P'Miscellaneous, V / '//f\n\nTotal Expenditures^ $\n\ng:tei6v;Vvv::5?3\n\nfor pmrptsepitf-holding obtained?\n\nmflm^\n\n</\n\n#0, nlf/j\n\nwi\n\ngg|||jg||ppfM\n\nl^sNii\n\n- \"i\n\n*m\n\n| ; statement oj^^iither\n\n// w JMf««»ry /« five explicit answer to each question, as in the absence of\n\n'Ml.-\n\nRespectfully,\n\nSecretary\n\n\n\nK'\n\niiiiiHn'att\n\nm®5:\n\n\"'' ’iiV' 4\"’\ngiiiitj *»!M0 *v\n\np@-$p!\n\n:wm%- kin^t \n\nift;' tto Hg»«\n\nj>®*i'tiflB' is'*’»Jwar4 ft^on th^ fact that tlio itewri ijurehasetf tfi#\n\nWmM wmm\n\nf 1\n\nlowl\n\n«ipA#i|ifc»i688\n4\n\n.\nWe will ’iw»i* f«*ur dir- ■ -t ■, :\n\nresjwoffttltr\n\ni#Stf \ntllll , *\n\n.tffi/V:::-:.;\n\nv-\n\n.\n\n■-\n\n\n\n‘\"•‘..'‘'-‘'/''•rr-V'y./V\n\nJ.v---.j':;;-'::-V' ;■■; ■: -;- .\n\n^■s '*'•■\n^ ' I #v 'f ^ ^ :\n\n^‘\"Jr&T < <$■ ■f#\n‘h . *. . . . . . 1•*vtf • :V:•\n\n0t$': S|v\n\n' W\n. ■ '\n\nimm\nrssssgsgi■\n\nim pmi\n■ y - ' - T\n\n-” '• ’yi.‘, •41?'*'?*\nf W ’\n\n■■c * '■lt ■\n\n• -, •„\n\n’\n\nX^WSi^WK'¥‘ . . . . . . . . . . . . . . . . mm MHriMraHIHraism®a ’.V' . t \\ : I Mi\n8S5$f$;\n\nf • v- <\\Wrf\np>>n?5p\n\n|v| >; ■'S;-^'.\n•ft < • ' . «v' y~. ‘ ‘r“ •#liB *t wtt * ;J\n\n'' ' '''':' ,; ' * ■'\n\n. ; ^ •■ -'-\n\n■ \"XjsffesjS:\nr<WJpM!\n\nPiSgws; >\n\n>^ .''i\", ,'. rv' J&© ■Vv “ ;> i;‘’, I-\n\n■•-. •\n\n... ;w>jfs\n!#?§ wwwWrhh•fjiiMasassKjSatj#\n\n ̂pgi®\n\nAvjg^’Vge^ j\n:■ .t:-- r. :\n\n' \" *■ i ‘».T,4> j\n\nR.«®3\n■ vr- ‘J.!- :\n\n$ife®\n\n\n\nft'#:\n\n‘̂.1 vir.I *r,-: ;Si;v\n■■■ %\n\nSsa^HP®®*?\n■,C^'jy:-'S'-;If\n,‘ W *' T\n,v;_,,'i': r ‘A1’■■•'\n\n.; ; :\nftiMi\n\n■': ■ A\n!,; .•-•. ■■'•:;r .; -: . > , t\n\nIWi\n\nL'l.< i:4 •4'’-'>.:'.-\n. .................S'*’ s* ^5\n\nIttk. l§#i..\n\nAndre# 0arn#jie Es-i ■\n\n2. Bast nst Str»»t.\ni ' : : : :• . :\n\n\" Irr I*rJt. B.T.\n■\n\nBP-'>'\n\n8»f«rri*j t« y*ur I*tt«r_ »f lujust 4tk, I sael»i«4‘I»»s »f Library \n\nialldia; asW^.«st«_a. I trust tk*a» will B««t witk j.ur ft;a'r.val.tke first fl.,r \n\nIf siVM f.r Library i>ur>«*ses.,Wturs Ibss will rs-^uir* t* b#\n\n!s”3*4i«u* ss tk* Library 8®ar<i i*t«*e t* k*lii tsetur.s t£Ym b, »m eu;-;»U«1 \n\nby tli* De^iartnMt »f Bducati*», 8r«riKb« ^ %tarl«; t* |tr*Tif»:':Mf*l«;. aoe«ass*<iati* \n\n* 4sbati»e s«ci*ty wUok. tbsy U mosunuxs «i4'*tb<»r •»t»ri»i»a**U,\n\n.....1\n\n|pB*i\n\niBM,,.\n\nWM\n\n- . .  .̂ . *ri\n\nI\n\nWB-^s&i'iiffeS\n\nWmm\n\n% yp\n\n\n\n■ / ' f 75 1r.r- ,4\njVi. <\n\n■j*-'! *•1 1 Vv. II\n, :\n\nMfiJ £ *?? :f' ,'~i\n\n' . ’ ■ • iff 44 SISfKsfl^.1 r£ iL&r l /■■ ;■.' ’■\n; -\n\n''• ,\n\nwil 1^'-' ' .,- •■\"I:\n\n■ SJtfc i'.: f.fj „ 'I}® 4. ^ 'v1 *-\n, ■. -jir\n\nt < ’ _ 'T^^l * 1\n'•■.V %\n\n'' v,;^ ^ a\n\n.\nK' ‘,l 1 i? r?\n\n. ffiTHy\n'-'V;:'. t ^\n\nns#\n\n■\n. . . . ‘ 1. srt 'f „ . ,\n\n' aP \"\ni’\n\n-\n\n.\n\n'\n• ..\n\nsBPm!\n■\n\nv;,- ^ . ;v ^ l:; : ...: ; .\n\n;\n\n.-tif ■ '■ J\n\n. ■■ ■ ;\n\n.’j/; . ( */iJ\n■ : .\n\n\\ . “1, ,J-. , if ;,>H ,\n\n\n\nsiss\n\n* •••'\n\n«l ft':.‘A\n\n'...i\n- '•'' •; 'j--\n\n■■\n\n; s:,;Ijks\n\n•,.wmm'w&iil\n\n‘ Ws iJS?'ItiiS\nM\n\n. : '.\n\nv:.\n\n/ ( : ■fpi#*\n\n. m ■ . ti\n\n»- -\n. * A^.- A:\n\na < /=.'5f j ^ rj Ip\n\n»«> ^>4 ' ^ i ,. 4, !\n\n:: ; • :\n\nMIS';\n\n~ —.A\n\nv> 1\n8 AV■:e ■;\n\nMf\n\n;.a-:a::;\n\nV..\n\nSO:”\"\n\nmm 2\n\nani\nli®#\n\nV;\n\ni■;&*§ & : \ni ^^ , JH *,^\n\n^s«av&a.->aSIP ■';■ y3\" ^.,^yy:\nmm\n\nI giSSi?\ni;'\n\n'\n\n: ■ • -\n\n■V '‘h’-yy\n\ngyii < *;l\"m fl■ '.': .\ns*i\n\n'■.■\n\n\n\nr A -\n\n■\n\n^ i^pi^ii, sp**;\n\n;iMG OP GOUMOIL-----\n\nand Sgi\n\ngrant for Public Library\n\nJ. G. Murdoch seconded by\n\nthat this council having heard from\n\ngfT'the'restat'lil^^^BilWSt \n\nfor Mr Andrew Oarnej \n\nwith pleasure, His Offer of\n\n1 i\n■ *0$\n\nof a building to be used as a Public Library and Village \n\n. Building. And this Council.hereby agrees to advance to this .....^\n\n“f®** aim-\nWMmm\n\n;<5\n\nsuch building to cost not less than $10,000 (Sen Sttousand Dollar^) \nAnd we the Village Council also agree that we shall\n\nmmm . .m&PftofWm r—f*\" for apIpartherT a^raMfe- ^\nof said building. .\n\n-\n\nthe Clerk is hereby instructed to send a copy of the\n\n.v°‘£\\\nto\n\n1 “1! L^J”0?rTB\n\n■ .•I.......■ (If\n\n'• •'■ ■ •~r*i r,.‘■r^. rypr.■*+?-■* : c~u- ■\n\n.\n\n■\n\n• • -*k^. -' ‘•inH'\n\nf|;;i If\n\nI??*.''- ','.':>&si-\"\nI \"w fl\n\n-. .... . .. y\n\n• •\n\n\n\ni\ni $,' mi1s f '01?>^^v>;rCvrv'‘'^fM--^ vt- * v''-I'aK ,\" s ^ ^ V ‘r^ J\n\n■ ■ .#,r # . ■■■\n\nrr i tl\n\n;.S''’'r\n'^V^I'^''V-;,i:i\n\nmmmmmm iPg|S|8Si!®| •■■' ■■■'■: - ■:: .- ■ - SSr ^ j -“ -> V m\n' :wMmV l , 1f.‘ »4)\n\n, , -^ ■1 * Sr; » 1\nmmm&* mJ < i 4\n\n: ■\ne wmimwwmrwmrmm -\n\nV :-,y\n\nk k'i-fws- ‘jMMm&m.J4f^_ :;> <.wiiSi§. 1*1 ^•8:v\\l-fggmf.} uk<i.i: oi,i--„~^ . '^$iX\n\nfsA Tit?'' I\nmmsf-i0-\n\n;: ' ,\n\n^ • X V itK ]̂\n\nWr’M^^W ' '■■\n\n^ _̂_______\n\nSiliHi\n■' f■ if\n\n.• ■'- ■ .. ■\n\nu;.\n\n, •£:;$; , ^\n\n•Vi\nHiiiiai\n\n\n\nE' *■■'- , -.\n\nS*i!\n■ . j iy-.iW-i,.'.'t’-tt\"\n\n<' , •.\n. .>''•- f'v?~ '■'i\n\n• ^. i\n\nliwiii®!\n\nh 11 ^ ’i|^4 j* *•» *'i?w»rtA-*® -Vv\n.»s\n\n1 J. ^ ^ i, ^ S ■\n\ntwmm\n\n: ■ ■'5;ipi\niftims\n\n■ ' ' ' -'• :* liPimelltf\n\ni-S f. \",\n\n;'l .J-\" r' ’̂\n\nv. •-A*-.' . ; *T* i' ••''•' ( >'• '-v i k ' j • (;V-\n\nIlllSIl\n,\n'..Hv* •■'> > :\n\n•.“-ko;:-:Ss!^\n................. r.\n\n^^Wi^rC ,-/• •\nJ.. ; , v/v®:A*‘X -i;'^\n\n\n\n■\n\n■ ■\n\nWmm\n\n'\n\n_____*. •\n\niff ^X;\n\n'■\n\n_ . . « ' -J.\n____i\n\n■\n\nV,\n\n- ——‘:., ••\n.jMp^ggg^\n\n7\n;\n\ni;>'5 ,'■\n\nV?\n' •\n\n■ - -! 1 $0$\n0fMfy . . ■ ■ pp^lp\n\nfc:\n\n:\n\n' / ■ . ■ * '* ■ >\n\nj,.,. !S \n• 1 >PP|1\n\nM* ' !■\n. . v . ''.rd•\n\n«spSiS';\n. • • imi\n\n/^•.>k.r7 \\ I \n>;• •;■ ■.mm\n\n‘ 1 ■:' $Mqr ' fl : ' ' • ■•r.'.^; v’\n\n. MMM\nMimm\n\n< :\nf.» ?\n\nr IP ;i \n\n>.... .' ■-> \nT , ^\n\ns It;\n\n, •11181® llfll\n\nmmmj&m|i»p ' ;i;:wmm4’- J-'.»\n: \" ': '\n\n- ■ 5 ’’ . ■■\n\nt ¥ v .',' ' V . . ?i .,. ': m■■\ngglgj\n\n^'s3C\"'j'S->\n\nmss&iSB® aM ** .-' :\n\n■\n\ni ^ ■’ ’ j ;\niiB':IIIiK\nSfrfe.iwl 1 ■*.'• < .A 1... „\n\nii^i# :*vvV55!\n\nSSBl 0 '\n’\n\n•: • v? v /'\n\nr i’ JV' ^ I\n\nmu$:%? '' f ^ ' 2;\n. • ..\n\n1«S\n» \ny^. *$*■' Stefa -\n®t!immf.\n\n>; ■'ifmm\n- ■;«?*..;mm Wm\n\nstssspll1-\n\n1'■Mmg --•■-• y--'\niRfl\n\n\n\nir * **'\n' -x ■' z* L'.•? ' '■ \"--H\" 'V - ■?’ ’■i1,./-\\i-,'r.\n\n■ •,-\nft.* Wmmmm mm&\n\n.\n\n■ '\n■'¥\n\neisaasaM\n,l' • if* S'1. . '■\n\nmtWmlmS\nJ„.V *'! 1\n\n■aiaWi'Jiii •■ j? x -> <i.v‘ Smvv.-'-vwiaf\n\nIk “'t.', 11 ■ ?'■■»'-- • <,:r.t---7T-*..VH«rs\nf!,‘; ■'•,\n\nS@i,\" .■'\n\nas\n\n.\n\n^wipsw\n■ ■\n\n.mm mm ■a-Wm^mSk\n\n^^S^rSw .\n\n-’!...,„'• 1 . ; '•• •\n^/y igm, ''$<&'*> f#rV,■* >^f. c> gV. ^Y\n\n.\n\n?m.w--. . liiifiiii'■':''';,:'Wwm<\nimtmmmmMHiSSimpi^p ■\n\n( 3 JV i-rSli'' ' '■* i ?f' V ', 1,^? r^Sj '\nk >,$S%mm ■ ■mam.*. ..■;\n\n\\ Sv.C,;\n\niSmwlMa\n\n::. .•^•.'-4-7* y; 5^  ̂'vv\n\n■ - \"z&twy\n\n;' ■■\n\n'■» a:V:;y:\n\n, v-r ' :.j^v.-^v-*' -4 £•’.'>•••• ■ ,‘:v.- '• •' iytfi :■• \\ 'i •_4‘ •.• /;••..*' > •. 1 *> > •.*y ^\nr',1 ^ -.'-r^vW' ’! ‘f S ^,\n\nmmm ■:.'.,i-V''' i- ljW'/V'\nv , sSagw*,-, !''• ’ 'a*\n\nl ti ,\n\ni iy;,':;\n\nfm&mt\n> ^ • !\n\n/ ■ - : j\nsf.avrmvA's\n\nmmm\n\n\n\n\n\nmm ■■\n^W, •; ‘y1 \nS ' 4 ^ ', '\n\n■\n\nw wSi\n\nWMMli\n\nmm\n\nif !\n\n.\n\nsni\nmmmmm\n\n*\n\nt * SSfcf’|%w, ;;!HIe-. :>> JIHs\n\n^ **#0: -1\n\n.\n\n\n\n• . • ; ■. r ■ • ■ ■ \" i: ;' . /•- \",\n- * &***#& - m -iW-i %\n\n■\n\n’■'■■■■■■ i ' ' I ■\nd\n\n^ J <■’ I ;> .9m?/'.!i&i m\n^lVWw4«p|\n\nW-4 ■*' S-- I |||.Jf- if' AOk ■• ^ - .y ’ .irrfrv ' : i r ^ ..—\"s.\n\n^v:S| V. ’ w ■ ■'V. ' .r'\n1 ii11 i' 'i '• <]-' ’ / /\n\nj ! B\n\nv ‘ * ;\n|i#^|ii||g\n\n1 r I ■..\n\n•i*,#1 *'* •*1?4 ' • - . v ^\nr ar >„?,, -,\",, r^Jm*** ^r —.^ , %. j\n\n- v‘ • •i S k'Vir* * ^!>. ' f _ »• - -v\n, a i | ■\n\n■ ■ 1 ‘-,, ’ f\n\nmMMm■' .V-'\"* ‘ - --IV. j,y-« .7,,. , . . . lii\n&Lt-istiF ' ■v-^‘ itf&Mmm\n\nMam.\n\"J # ' ■■ Jf\":':M'^\n\n■ fi\n\n# ' '» .-'«'. fc\n• •■ ,\n\n-\n^y\"!\n\n' ■/ ’ ' /,\n\na. > tow,.iN<*\n\n'\n• \\:J3t .^Cfee.fe*la*fe . «*- ‘?! ‘•'T\n\n.«•. t/ \\.\"illtlii I *\nr-V\n\n\n\n3 - j\n- s\n\n%A \"‘J - .Vv./ ' :.'''\n\n: ^\" : :: f -\" '■ ^slp. •• \" “^ — ■',* . . .-• ■ ■ “ ” ■ f -Tt- . T*' “ ^“ •:yf^*- ” ^Pr-{W- • • ;. ■\n\nEeB •]\n1\n\np m\n\n\n\nr vrnm & to\nositioa of building & ifei \nid labmry oombmedi tr \njAad bdd beforo yosu\n\n\n\nPilfer\nwhich h\n\nd ioMm\n\nmpply\n\nmmm\n\nyOg/g. im\n\n»i\n\n;M?w\n\n\n\nSW taken as an a«eptc-<) sift\n\n,\n\nr^:;- ;> ?:o-v: AJr ,:. :-\n4oW^ -llllpfisaftl *1t<lpi«t\n\nKf^ feuildijig on that sifc* Th-?j\n\n“^l^pgmls eouIJ be :ifm4'\n\nbi&4hk kr«|!4\n\n:m\n\nm*\n\n--i\ni :’i\n\n\n\n$}r;H,'■ \"•'•'■ifrilMii' Wfcifc■\n\ntow\nTjhraiif A»wt' Iff sol \n\nit, m\\& m%l|k^foQ; ooiuniifQ\n\n:MSM\n\n'~-T:\n\n\n\nMr. j!®!* explained\n- ■ - «\n\nMi • m&\n\nshould not h*\n&m tlmi the\n\n00 (-rant.\n''nnell.T.P. C«i», JU\n\n: ■ \"'■■ n:, .. - .\nj\n\nf fftfsafc\n\nthm\n\nip ill;\n\n“ '%Tf!\n\n\n\n■\n\n.\n\nm\n\nFitttMir\n\nwfeea-F# <«U proee^l to jgo ahead sm.\n\nwftibe\n\nboiiuUful, and tbe \nug shall ix* nova\n\n#y«^r promise to ll$jp %\n^3^0^,-a^ai. WVrytftfti \" '■■'■ •Mt' tl. 'n if. _.,if 'xlktlmllig you\n\ntoll! ,lj tinnfinr *T^i'nwluirn r>fi^ eight. '\n\nBudding at Luyknow up to \n!|r*>H«n4ra& BoHar^ aati\n\ni^liftfi’*:i,ir'' .'i?^'5-'- v \"'.'d^i'\nI I g\n\n■\n\n.\n\nfflsm\n\nurn\n\nmZ\nlHIE\n\n\n\nmmm\nJ .3/^' f° ■‘uW&yi\n\n■ ^ tv £m-:.\n-\n:-'7:;-.V .‘ SP-''\n\n\"' ' '■•■■'. ■ ; \n:v;.: .. -:■ . ■ 7- ^rXK\n\n1 • ‘‘ * ■ \\Jyg\n\nfi'-f i?,r.\n\ncr- :i\n\n■ u »■*\n\nKk. j,, .\nk^-v , M i 1• ,..,• ’--.V\n\n■ .' ■ . ■ ■ .\n\nT : :: 7\n\n*S\n« ill ; ?'\n\nP \\H Wmm i\n1 \"• i i.- , ( Mmim\n\n■\n\nS888\n■ SBb%&i-&\n\nWmmilliM.■V ''\"\n: i \" v' •\n\n'v.; li,--',h<- ;'•'>%-‘•<\":.‘,.A';,/-X’7 ''\n\nss«sS®;,y< ‘ ; ia\n■'Ja'': Jivva! a' ,:j=\". vy,»:.r\n\n:»,s®S5\n\n»res\n\n'U'' ‘\n\nmrnmi ■i\n' '.-•' : '■' '(\n\n\n\n■\n^S-,'. ( ?V,-v /tr V 4/J '.,: * 'k-KWEm tA r* ‘AiJ&fr** Jffi ^-v -f v ^v->». « t( --s ‘-li-\n\n~ jlx'iiiilriuir >V-\\A'dDA Vi^11 ilt«j' '''vl\n\n.>,. :•*• - ■;\n\n_,,,'...\n\nlaRw^>!':'r it\" 1 i > I\n’\n\n>J1| ■■’/ ^ ^ li1 i *‘>S i i j-ti '% ^ f f •‘S^ '^‘•-\n\n4 ...,ir.1tii,£A^..-:.iat^>t^-&<**&&. MSXti\n\n]\nm ^r:........,,.\n\n.\n.-•V. 'mm\n\nj® < ;■>\n\n\n\nf '/ v I ' -\nt/\"?l ’‘r i. y ^4'it- / i c1 ’^. i: ■' ■ \" ■ „ ■'V v < ■ ><<•■,*' 1 V ’ > ■ im. -\n\nsfiWX&iW-'\n\" Mr _____ _rwV* '•\n\nBe?«swI .; •\nfjitjig®\n\ns *r* ■* i .V j\n■■■ r .̂ -\n\n■\n. ' . UMUi ■ ’■•...' .-ft • .\n\n^ -iV-v /U\n,agmmmssmm,. ■\n' » r-^«'‘ LA ?1N»ifetSS\n\n,. ■■■■i\n\nTw.'.\n.:. '. ■■\n\n^ A :-|vi .vwife#/ ^\nM Sfeife ^\n\nhy^)T(S\n\nwllwwBw\nf; '■.■•KMi*\n\n>, i _ j aJl_____y v■\n\n# ^ jiik^' „ ~ki jtSfe fl ^ iti\n. BH\n\n/' > ,F->V, ;•'\"!:\nIJL.. HIU.'JPJ.U1 X-11 ' 1 ' \" J‘i 1,1 ' '■ll' W '\"*,,,tW- '—r,~TL\"—r—-—-1------l.i.-WJI.j-rf~-' J-I.. .̂- U,,-|^fl .,WI .jyw.i I J .1 \", HI \"11^1\n\n.\n\nW-\n\n■\" ■: ■ ■ / : ■ ' ■\nIMPW« sassii\n\n. . ' ■' /' ' -^' ' '\n\n■\n\nmyYw.'v\n\ni'V. ,\n\n• ■• .«r*i- •\n\nw¥gmmmM®i\n\n\n\n-X'V^jg , .vfc ^fi-,’ mM\nil| ■ jt'* ^ -\n\nyip) f;;*\n\n'M= ♦■’■A# ',\n\n;S;viS\n\ni',V av**\"\n\nftV»\\|!;>, ‘r,\n>.-!\n\n\n\nvaSm\n*' ' ‘\n\nA >■ .■■>-- -. ,-f i • i -- 2 ^.■■v -.\n\nf?... Jl «p 1 !‘ : .V-- .\n•<’ - ‘i\n\n- ' •• >■*■\n•****$&&■' ■ \" • ■\n%\\W& '-I't-V. '■'-*•■ ''r‘,'i > -A'!-,1' .';'.';..^i', •■■ •.> :. ;■; : i'-i\n\nr ^ - \"ftSSC-v \nA r _ V 0M» iHmosm^- t*f\n\ni\n' -/. i1 2#~tP*r _ ,;, :.\n\ngnpifc•'. '- 'i 1\n\n/A \" /}\n’'&w-f%M\n\nJr: t _ 1' A p&v* - 'Mi\\\n\n■ , :3 ..... ..\n\n■; V’S\n\nS\nrf®.w-\"' '\n\n\n\nmM\n\nIX ^ . ■\n\n^|t\nPpfl'\" > • <K*^i •\n7 w««iii mi ............\n\n■ * ‘'\n\nIIS'#\n\n4Sa%^,<Z jt^ ^ &*»*^J*J~*\nMijMe, Mt+$L&mt4 AJlAutj\" J\n\nU^LL\n**■\n\nit$tP\n\n\n\n... .\n■i\n\nT T&‘’r .. .....\n&?#&&\n\n.., 3?.\n\n.. -......... ■;V-;v#\n\n?'©:3SS;iS4S\n’ Tr-JmSSJ1\n\n\\ ;•■Vi-vSi'A\nS-Sg'wJ »*>c\n\nmM$M\nmm0?? l:\\ ' esw\n\nfMSMmM\nc, ^ ::'. '<ff:HUBS I i\n\n- ®S3\n\nIf\n^vll\n\nid||\nj'ysV ■,-\\’, '.,\\T*' ^ '■■?flffS\n\n11Q s.*f - - % • |, ■- ’ ..... t\nSB '\n\n*f>,\n\n■ •\n\n@@iS\n.\n\nii.* ~W ~ 4.'fe ^/jUli ^ » MMSiSMUS I Wi?5imiM.\n\n■h..* 1....m nuHH * s «a «K:.::Sk\n\n,'^y.\n\n; ..vi \\mmm\n\nPPBP,,, ?\n\n.\n&& tfM ,i l-ijC, \\!\n\nBigl\nmsm . \"\n\n\">Wi '.rv-:^V, ■.:: »? S\ni®^rS'S^ t' tf \\\\- ^ -J .j.3 ■ X .• .v3^In|s®^' ^ -3 - ...4vrv^.'.' C?\n\n:/33 ;'; ...: ;,■ •.; .\n. «J.'’ '-v\n\n;..'• ' .j' -\n\n\n\n:HSSii\n\nJ-ti: '' jgMp!\n\ne - « >■\n\nA die it of mine lias co nsulted ne in r<i;Vre vte to\nImnfi* ‘ exneivdel; om' :Car ne/;t#. X£J>Mk ^ ^ \"\n\n.iMm/i^Iacfeow* He\n:0f ■\n\nthe JiUCAnow a il^iiuit he: leiie vo ifyou' are:: in I\nmm\n\n;\n\n|\ni ■\n\n(T if ^ou are acmmiite^ with Slie f^ in iii» letter^\n\n» . :#\n:b Hen., \nraaenrer He\n\n' - ^T\n\ntruly.\nV.. |\n\n^ iva\n\n\n\n..\n\n\n\n.1 , - ^_5^i, , ..\n\na\n\nIS\n''v^Hl;-, IPlmM®\n\nifii f/'yif '*&('?&*)•***■ ‘\n\nmm\n\n— • t V-W,^V-». .K,.- '■•'‘^rf • *\n\n■wS1.'\n\n' '-■’L\n\n.--WI,..\n\n3S&\n\n. ■ . • ■ • ••■•\n\nj ••».<.y.^».-;x»ftTrMMw---*/«,•.■.-■•• .• K. . --- f r. \\ • .'/-• • .- :I’X'» f.'\n\n■\n\n[$P ; A . J' i • *' / V-\"! i * * ji V'y {\" A'\" , ̂ -\n^ ^U'-royfy^A ft;\n\n\n\nmm\n■;-'»/i ^j/fSk.‘ iHfeij•'•&-\n\n.\n\n■ ■\n\n‘CiAAM&Cf\n\nI4#i:\n\nUAfstf 14J\n\n•• . !,'•\n\niiSS\n\ny,0M:iMMMM\ni : -/M#■ .\n\n-- •\n\n8»\n\nm\n\nm \\ W\n-■ ;\n\niPtl *i ■■ ■ 0:0;ytr:\\::': fi;Pfiii\n\n\n\nWmmimWmssm 1 i mm i\n\nmmm\n.\n\n,/;' : .\n\nS : I\ni;\" ' '■\n\n.. .-.\n\nS '\n\nSaS&BftBiei^Jk&3ibf&St\nl-’R;- ' ■ :'::\n\n7'-BfWW\n\nipKsipVi® ■ iv\nSiSSf\n\nv ;®-; . v/v\n\nMmm\niiaasi\n\n;R s' ■■■ :' '\n\n;\n\nmmm mmsc.,-;\nmlsSmm\n\n.::' ':v V.-\n}^0sdw>.\n\nWg^SMBm\n: : \\ ■■”\n\nmmm\n\nwmm\n\nmsm.\nv' -Y® i •\" -r ; V - ■■■:;/ -\n\nbc,rfy;\n\n■;y. /v-\n\nWMzMz'0[:\n'.. ®..vmSmM\n\n®'Y' ■ \" -\n\n. r. - ®\n\n. V\n\n-,r :v®:\ni«i\n\n' ' - -V\n\n\n\nI , LUCKNOW UNITED CHURCH\n\n'sseeS\n\n1* ■»*«* 1\nfipj 1 01935\n\nSEOOStttO\n\nMg\n\nM r*;.\n\nt.^ • ;\n\n\n\nrch\n\nm... .\n\nV . '^11\n\nLUCKNOW. OKT,\n\n|t:.;\nIL - |l§^f§i\n\nI; ;\n'?■ -,\n\nW* yfe\n\n/Z ' ■ .\n\naH\n\n*\n\n(.y, '$&§ ' {.>5-:l''. .,. ■ ■ -:V' ■'■. ■ ’ 4 a'd'^adSddd'd'Jdv:.;dddi>.;\n’* *''. . . . . . .\n\n\n\nr::\" : :=\n\nB|ftit:9iMS;i?Sfi.»lfc\n. v;\n\n■ -\n\n'■/;’■ ' ;\n\nmmm\n\nsi^ippi; ■\n'.. ' ''\n\n■ :\\'.. ;'■; - \\r.\n\nImSmlmM\n; ■ ■ --, .\n\n' ■ '\nmmm\n\n■ ■ ■ ■'. ■.\n\n|BIS9h\n\n&«wi«Bnp<MSig5aMi\n■ :-P '\".;' ■ ■ ■ ■\n\n. .\n\n. : «i mmm\n: \\ ■\n\n■. . ; ' - ' 'MimmM\n\\ ' ■ . ; ■ : .' . ■' P ‘■:; P’V •■'•■ :■ . ■\n\n-' ' 1 ir ■ ] ■mm ■• ' ft ■ ft ' ^ft... ft........*’.\nmmmmmmamm\n\nlift ’:r;::: ■ WMsSmWSm\n:'ft mmm 'MMakSimS ftyft'ftftft\n\n- Y^1 'ft/.Y'\n\niBtftftftS;®3pSSftY!iYftl®:ftYY’iSftftft;'ftftYY5::^^^^B - ■ ■\nS*?Ml*\" ,...®»8ftS^W#’.«sfe*-.-/..«•!.»»'!»-Ili* fcii4*«S, V. S'*.\n\n* S •■ ft -a >vi\n\n:fS?3i\n■ ft ■ ■ '',; msmmsmmm\n\n■ '■ ■ ' - '--y ft :§M$M\niMMpi|PPpMp8BI W&‘&4&\n\nmmm\n\n' y ' . '\n\n■ . ■ ’ ft\nrft,ft| J rJ>?$ ftft'ft^Y'-'ftY'i\n\n- -; ■•ft-1 •'\n\n6%8#IS\n\n\n\nmm®.\n\n. : '• - :.■ . :■:. v\n\n. .v\n\nV;/ •■':: •.^,^4 ’^i^VrT ” ^ * *>'1™WMMaw >.r\n\nmmmmWSmm9SS?i$Mmi§lj\n.\n\n*mmmss¥/s\n\nmmsmmm\nA 8\n\n&fmmMHgSBSBg&m\nWMMSSIM\n’Vi-b'i •£.&:•■\n\n■ \\'\" -\n■ ■ ■ ■. ■ . ■ ■Mm IBB\n\n■imMMmMm-k m ■^' pi i\n\\'&&'-S?''k>?y , _ ^‘i -'• PPIlPP&i filling\n\n'-santi\n\n^/r^: ;; '\" J *' * ' i P\n'-. ’ ' ' ' /'\n\nMMiSS8S\nW&mWMmk::Vi;-IB»i\n\n■■ --■. . :■'. Swis\n\nmnnH\nEM*\n\n\n"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:sf7m0cg05x/structMetadata/Carnegie_IIA1a_Lucknow_ON_01.pdf",
+    "proxyIn_ssi": "info:fedora/cul:sf7m0cg05x",
+    "proxyFor_ssi": "cul:cjsxksn1kx",
+    "index_ssi": "1",
+    "label_ssi": "Carnegie_IIA1a_Lucknow_ON_01.pdf"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:sf7m0cg05x/structMetadata/Carnegie_IIA1a_Lucknow_ON_02.pdf",
+    "proxyIn_ssi": "info:fedora/cul:sf7m0cg05x",
+    "proxyFor_ssi": "cul:d2547d7z6t",
+    "index_ssi": "2",
+    "label_ssi": "Carnegie_IIA1a_Lucknow_ON_02.pdf"
+  }
+]

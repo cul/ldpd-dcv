@@ -1,0 +1,356 @@
+[
+  {
+    "system_create_dtsi": "2013-05-25T02:23:07Z",
+    "system_modified_dtsi": "2023-03-29T21:36:13Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "ldpd:138235",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.4\",\"dsCreateDate\":\"2023-03-29T21:36:12Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":589,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+DC+DC.4\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.6\",\"dsCreateDate\":\"2023-03-29T21:36:12Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":856,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+RELS-EXT+RELS-EXT.6\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"descMetadata.3\",\"dsCreateDate\":\"2023-03-29T21:36:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":4611,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+descMetadata+descMetadata.3\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.1\",\"dsCreateDate\":\"2023-03-29T21:36:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":230,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+structMetadata+structMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.1\",\"dsCreateDate\":\"2023-03-29T21:36:12Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2367,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+hyacinth_core+hyacinth_core.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2023-03-28T23:07:27Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":29,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2023-03-29T21:36:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:138235+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"41st Street Bath\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2013-05-25T02:23:07Z\",\"objLastModDate\":\"2023-03-29T21:36:13Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A138235/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A138235/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "cul_member_of_ssim": "info:fedora/ldpd:135833",
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/c39q-z108"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:kh189321tg",
+    "all_text_teim": [
+      "41st Street Bath",
+      "Community Service Society Records",
+      "Community Service Society records",
+      "rbml.css.0809",
+      "United States New York (State) New York (N.Y.) Manhattan West 41st Street, 327",
+      "United States",
+      "New York (State)",
+      "Manhattan",
+      "New York (N.Y.)",
+      "West 41st Street, 327",
+      "Public health",
+      "Public baths",
+      "photographs",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Date based on the date range (1879-1950) of the photographic portion of the Community Service Society Collection.",
+      "Photographer unknown.",
+      "Annotation on back: Side 41st Street Bath",
+      "Hand written on back of photo: Side 41st Street Bath",
+      "1879",
+      "1950",
+      "between 1879 and 1950",
+      "Community Service Society of New York",
+      "Box no. 301, Folder no. 110, Item no. 809, Photograph no. MP-241",
+      "http://id.library.columbia.edu/term/7d300069-2535-43d0-931d-113dcbb95766",
+      "http://id.loc.gov/authorities/names/n79099143",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.loc.gov/vocabulary/relators/isb",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1082238",
+      "http://id.worldcat.org/fast/1082075",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:138235",
+      "rbml_css_0809",
+      "rbml.css.0809_001",
+      "16e0b772-3c92-41cb-b64b-160ddbf16dde"
+    ],
+    "dc_title_ssm": [
+      "41st Street Bath"
+    ],
+    "dc_title_teim": [
+      "41st Street Bath"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "41st Street Bath"
+    ],
+    "title_si": "41ST STREET BATH",
+    "title_display_ssm": [
+      "41st Street Bath"
+    ],
+    "lib_collection_ssm": [
+      "Community Service Society records"
+    ],
+    "identifier_ssim": [
+      "rbml.css.0809"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_country_ssim": [
+      "United States"
+    ],
+    "subject_hierarchical_geographic_state_ssim": [
+      "New York (State)"
+    ],
+    "subject_hierarchical_geographic_borough_ssim": [
+      "Manhattan"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "New York (N.Y.)"
+    ],
+    "subject_hierarchical_geographic_street_ssim": [
+      "West 41st Street, 327"
+    ],
+    "subject_topic_sim": [
+      "Public baths"
+    ],
+    "subject_topic_ssm": [
+      "Public baths"
+    ],
+    "subject_geographic_sim": [
+      "New York (N.Y.)"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "primary_name_ssm": [
+      "Community Service Society of New York"
+    ],
+    "primary_name_sim": [
+      "Community Service Society of New York"
+    ],
+    "origin_info_date_created_ssm": [
+      "1879"
+    ],
+    "origin_info_date_created_start_ssm": [
+      "1879"
+    ],
+    "origin_info_date_created_end_ssm": [
+      "1950"
+    ],
+    "title_ssm": [
+      "41st Street Bath"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Community Service Society records"
+    ],
+    "collection_key_ssim": [
+      "4079675"
+    ],
+    "lib_name_sim": [
+      "Community Service Society of New York"
+    ],
+    "lib_name_teim": [
+      "Community Service Society of New York"
+    ],
+    "lib_all_subjects_ssm": [
+      "Public health",
+      "Public baths",
+      "New York (N.Y.)"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Public health",
+      "Public baths",
+      "New York (N.Y.)"
+    ],
+    "lib_name_ssm": [
+      "Community Service Society of New York"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 301, Folder no. 110, Item no. 809, Photograph no. MP-241"
+    ],
+    "lib_shelf_box_sim": [
+      "301"
+    ],
+    "lib_shelf_folder_sim": [
+      "110"
+    ],
+    "location_shelf_locator_ssm": [
+      "Box no. 301, Folder no. 110, Item no. 809, Photograph no. MP-241"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "between 1879 and 1950"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/7d300069-2535-43d0-931d-113dcbb95766",
+      "http://id.loc.gov/authorities/names/n79099143",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.loc.gov/vocabulary/relators/isb",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1082238",
+      "http://id.worldcat.org/fast/1082075",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Community Service Society Records"
+    ],
+    "lib_project_full_ssim": [
+      "Community Service Society Records"
+    ],
+    "project_key_ssim": [
+      "community_service_society"
+    ],
+    "lib_start_date_year_itsi": 1879,
+    "lib_end_date_year_itsi": 1950,
+    "lib_date_year_range_si": "1879-1950",
+    "lib_date_year_range_ss": "1879-1950",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/7d300069-2535-43d0-931d-113dcbb95766\",\"dc:title\":\"Community Service Society records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079675\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "role_former_owner_ssim": [
+      "Community Service Society of New York"
+    ],
+    "role_issuing_body_ssim": [
+      "Community Service Society of New York"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Date based on the date range (1879-1950) of the photographic portion of the Community Service Society Collection."
+    ],
+    "lib_untyped_notes_ssm": [
+      "Photographer unknown.",
+      "Annotation on back: Side 41st Street Bath",
+      "Hand written on back of photo: Side 41st Street Bath"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/CNE/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:138236",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:138235",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:138235/structMetadata/recto",
+    "proxyIn_ssi": "info:fedora/ldpd:138235",
+    "proxyFor_ssi": "ldpd:138236",
+    "index_ssi": "1",
+    "label_ssi": "recto"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:138235/structMetadata/verso",
+    "proxyIn_ssi": "info:fedora/ldpd:138235",
+    "proxyFor_ssi": "ldpd:138237",
+    "index_ssi": "2",
+    "label_ssi": "verso"
+  }
+]

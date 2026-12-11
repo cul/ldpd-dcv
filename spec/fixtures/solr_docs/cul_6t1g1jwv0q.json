@@ -1,0 +1,313 @@
+[
+  {
+    "system_create_dtsi": "2017-08-31T13:29:14Z",
+    "system_modified_dtsi": "2019-08-02T22:11:57Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:6t1g1jwv0q",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.15\",\"dsCreateDate\":\"2019-08-02T22:11:57Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":586,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+DC+DC.15\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.15\",\"dsCreateDate\":\"2019-08-02T22:11:57Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":970,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+RELS-EXT+RELS-EXT.15\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.8\",\"dsCreateDate\":\"2019-01-04T22:50:07Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1991,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+hyacinth_core+hyacinth_core.8\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2017-08-31T13:42:07Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":18,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.7\",\"dsCreateDate\":\"2019-08-02T22:11:57Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3719,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+descMetadata+descMetadata.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.7\",\"dsCreateDate\":\"2019-08-02T22:11:57Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":232,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+structMetadata+structMetadata.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2019-08-02T22:11:57Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:6t1g1jwv0q+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Eastern questionnaire, answer sheet for Interviewee 43259, page 001\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2017-08-31T13:29:14Z\",\"objLastModDate\":\"2019-08-02T22:11:57Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A6t1g1jwv0q/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A6t1g1jwv0q/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:m0cfxpnx5d",
+      "info:fedora/cul:stqjq2bx04"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/D83208V5"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:5mkkwh713z",
+    "all_text_teim": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001",
+      "Language and Culture Archive of Ashkenazic Jewry",
+      "43.835587,25.965611 Bulgaria Ruse",
+      "Bulgaria",
+      "Ruse",
+      "manuscripts",
+      "answer sheets",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Dates inferred from collection date range.",
+      "Eastern",
+      "1959",
+      "1972",
+      "Between 1959 and 1972",
+      "Interviewee 43259",
+      "Box no. 173",
+      "http://id.library.columbia.edu/term/2f99b16c-e6bf-445a-8b5f-7e9016f93905",
+      "temp:64a0a944678ca93d1ba319762603e9881b56d4ea9ff719e914754562ce18388d",
+      "http://id.loc.gov/vocabulary/relators/ive",
+      "temp:5a19a943ca070ce89d38171fb14cb9004982f4018298dd0a770517b7ff44c536",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.loc.gov/authorities/subjects/sh85080672",
+      "http://id.library.columbia.edu/term/75ee44dc-4093-45b8-99a6-402a89436617",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "0091741",
+      "cul:6t1g1jwv0q",
+      "73aeddf3-def2-4ed5-89dc-a98994393f9c"
+    ],
+    "dc_title_ssm": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+    ],
+    "dc_title_teim": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+    ],
+    "title_si": "EASTERN QUESTIONNAIRE ANSWER SHEET FOR INTERVIEWEE 43259 PAGE 001",
+    "title_display_ssm": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+    ],
+    "lib_collection_ssm": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "identifier_ssim": [
+      "0091741",
+      "73aeddf3-def2-4ed5-89dc-a98994393f9c"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_region_ssim": [
+      "Bulgaria"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "Ruse"
+    ],
+    "type_of_resource_ssm": [
+      "text"
+    ],
+    "physical_description_form_local_ssm": [
+      "answer sheets"
+    ],
+    "physical_description_form_local_sim": [
+      "answer sheets"
+    ],
+    "lib_format_ssm": [
+      "manuscripts",
+      "answer sheets"
+    ],
+    "lib_format_sim": [
+      "manuscripts",
+      "answer sheets"
+    ],
+    "physical_description_extent_teim": [
+      "page 001"
+    ],
+    "physical_description_extent_ssm": [
+      "page 001"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1959"
+    ],
+    "origin_info_date_created_start_ssm": [
+      "1959"
+    ],
+    "origin_info_date_created_end_ssm": [
+      "1972"
+    ],
+    "title_ssm": [
+      "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "collection_key_ssim": [
+      "4079907"
+    ],
+    "lib_name_sim": [
+      "Interviewee 43259"
+    ],
+    "lib_name_teim": [
+      "Interviewee 43259"
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+      "Interviewee 43259"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "manuscripts",
+      "answer sheets"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 173"
+    ],
+    "lib_shelf_box_sim": [
+      "173"
+    ],
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+      "Box no. 173"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "Between 1959 and 1972"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+      "http://eydes.de/index/li/li-002.html"
+    ],
+    "location_url_json_ss": "[{\"displayLabel\":\"EYDES Audio File\",\"url\":\"http://eydes.de/index/li/li-002.html\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/2f99b16c-e6bf-445a-8b5f-7e9016f93905",
+      "temp:64a0a944678ca93d1ba319762603e9881b56d4ea9ff719e914754562ce18388d",
+      "http://id.loc.gov/vocabulary/relators/ive",
+      "temp:5a19a943ca070ce89d38171fb14cb9004982f4018298dd0a770517b7ff44c536",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.loc.gov/authorities/subjects/sh85080672",
+      "http://id.library.columbia.edu/term/75ee44dc-4093-45b8-99a6-402a89436617",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "lib_project_full_ssim": [
+      "Language and Culture Archive of Ashkenazic Jewry"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1959,
+    "lib_end_date_year_itsi": 1972,
+    "lib_date_year_range_si": "1959-1972",
+    "lib_date_year_range_ss": "1959-1972",
+    "geo": [
+      "43.835587,25.965611"
+    ],
+    "has_geo_bsi": true,
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/2f99b16c-e6bf-445a-8b5f-7e9016f93905\",\"dc:title\":\"Language and Culture Archive of Ashkenazic Jewry\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079907\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "role_interviewee_ssim": [
+      "Interviewee 43259"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Dates inferred from collection date range."
+    ],
+    "lib_lcaaj_questionnaire_type_notes_ssm": [
+      "Eastern"
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:5hqbzkh2ds",
+    "fedora_pid_uri_ssi": "info:fedora/cul:6t1g1jwv0q",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:6t1g1jwv0q/structMetadata/Eastern%20questionnaire,%20answer%20sheet%20for%20Interviewee%2043259,%20page%20001",
+    "proxyIn_ssi": "info:fedora/cul:6t1g1jwv0q",
+    "proxyFor_ssi": "cul:5hqbzkh2ds",
+    "index_ssi": "1",
+    "label_ssi": "Eastern questionnaire, answer sheet for Interviewee 43259, page 001"
+  }
+]

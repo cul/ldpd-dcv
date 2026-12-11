@@ -1,0 +1,227 @@
+[
+  {
+    "system_create_dtsi": "2016-11-28T01:44:51Z",
+    "system_modified_dtsi": "2026-11-19T16:30:36Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "Concept",
+    "id": "cul:2jm63xsjgv",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.2908\",\"dsCreateDate\":\"2026-11-19T16:30:33Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":517,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+DC+DC.2908\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.5798\",\"dsCreateDate\":\"2026-11-19T16:30:31Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":2228,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+RELS-EXT+RELS-EXT.5798\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.12\",\"dsCreateDate\":\"2018-09-28T04:19:08Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1669,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+hyacinth_core+hyacinth_core.12\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2016-11-28T21:36:18Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.2889\",\"dsCreateDate\":\"2026-11-19T16:30:35Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1402,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+descMetadata+descMetadata.2889\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2023-04-20T04:24:35Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descriptionText\":{\"dsLabel\":\"Textual Description of Concept\",\"dsVersionID\":\"descriptionText.2889\",\"dsCreateDate\":\"2026-11-19T16:30:36Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":553,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:2jm63xsjgv+descriptionText+descriptionText.2889\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"G.E.E. Lindquist Native American photographs\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:Concept\"],\"objCreateDate\":\"2016-11-28T01:44:51Z\",\"objLastModDate\":\"2026-11-19T16:30:36Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A2jm63xsjgv/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A2jm63xsjgv/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "title_ssim": "G.E.E. Lindquist Native American Photographs",
+    "abstract_ssim": "An online presentation of the 1322 photographs, 124 postcards, 388 negatives, and 34 glass plate negatives/lantern slides, which derive from the G.E.E. Lindquist Papers archival collection at The Burke Library. They depict the people, places, and practices of Native Americans and their communities from at least 34 States, plus Canada and Mexico in the period from 1909-1953. The majority of the images were taken by G. E. E. Lindquist (1886-1967), an itinerant representative of the ecumenical Home Missions Council of the Federal Council of Churches.",
+    "description_ssim": "info:fedora/cul:2jm63xsjgv/descriptionText",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42",
+      "info:fedora/cul:j9kd51c5qb",
+      "info:fedora/cul:905qfttfbb"
+    ],
+    "source_ssim": "http://www.columbia.edu/cgi-bin/cul/resolve?clio9616891",
+    "ezid_doi_ssim": [
+      "doi:10.7916/D85B0DX3"
+    ],
+    "short_title_ssim": "Lindquist Photographs",
+    "slug_ssim": "lindquist",
+    "schema_image_ssim": "info:fedora/cul:fbg79cnpkf",
+    "has_model_ssim": "info:fedora/ldpd:Concept",
+    "is_constituent_of_ssim": "info:fedora/cul:np5hqbzkwx",
+    "all_text_teim": [
+      "G.E.E. Lindquist Native American photographs",
+      "Lindquist Native American photographs",
+      "Publish Targets",
+      "9616891",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "cul:2jm63xsjgv",
+      "edf9c2ab-3bd9-43a6-85d6-f02b1a22cb67"
+    ],
+    "dc_title_ssm": [
+      "G.E.E. Lindquist Native American photographs"
+    ],
+    "dc_title_teim": [
+      "G.E.E. Lindquist Native American photographs"
+    ],
+    "dc_type_ssm": [
+      "Publish Target"
+    ],
+    "dc_type_sim": [
+      "Publish Target"
+    ],
+    "title_teim": [
+      "G.E.E. Lindquist Native American photographs"
+    ],
+    "title_si": "GEE LINDQUIST NATIVE AMERICAN PHOTOGRAPHS",
+    "title_display_ssm": [
+      "G.E.E. Lindquist Native American photographs"
+    ],
+    "identifier_ssim": [
+      "edf9c2ab-3bd9-43a6-85d6-f02b1a22cb67"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+      "9616891"
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "G.E.E. Lindquist Native American photographs",
+      "Lindquist Native American photographs"
+    ],
+    "alternative_title_ssm": [
+      "Lindquist Native American photographs"
+    ],
+    "hyacinth_uuid_ssi": "edf9c2ab-3bd9-43a6-85d6-f02b1a22cb67",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Publish Targets"
+    ],
+    "lib_project_full_ssim": [
+      "Publish Targets"
+    ],
+    "project_key_ssim": [
+      "publish_targets"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "concept"
+    ],
+    "index_type_label_ssi": [
+      "EMPTY"
+    ],
+    "cul_number_of_members_isi": 0,
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:fbg79cnpkf",
+    "fedora_pid_uri_ssi": "info:fedora/cul:2jm63xsjgv",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "descriptionText",
+      "hyacinth_core",
+      "hyacinth_struct"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "description_text_ssm": "An online presentation of the 1322 photographs, 124 postcards, 388 negatives, and 34 glass plate negatives/lantern slides, which derive from the G.E.E. Lindquist Papers archival collection at The Burke Library. They depict the people, places, and practices of Native Americans and their communities from at least 34 States, plus Canada and Mexico in the period from 1909-1953. The majority of the images were taken by G. E. E. Lindquist (1886-1967), an itinerant representative of the ecumenical Home Missions Council of the Federal Council of Churches."
+  }
+]

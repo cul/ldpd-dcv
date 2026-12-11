@@ -36,6 +36,7 @@
 # Ignore certain config files
 /config/database.yml
 /config/dlc.yml
+/config/solr.yml
 
 # OS files
 .DS_Store

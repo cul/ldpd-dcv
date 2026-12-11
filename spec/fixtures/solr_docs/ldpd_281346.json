@@ -1,0 +1,343 @@
+[
+  {
+    "system_create_dtsi": "2014-09-03T22:15:31Z",
+    "system_modified_dtsi": "2024-07-03T15:01:23Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "ldpd:281346",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.3\",\"dsCreateDate\":\"2024-07-03T15:01:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":615,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+DC+DC.3\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.5\",\"dsCreateDate\":\"2024-07-03T15:01:23Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":934,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+RELS-EXT+RELS-EXT.5\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2024-07-03T15:01:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4907,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2024-06-30T04:16:01Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2491,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2024-06-30T04:16:01Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":15,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.0\",\"dsCreateDate\":\"2024-07-03T15:01:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":167,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+structMetadata+structMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2024-07-03T15:01:23Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:281346+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Antonia, October 20, 1925. Act ii\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2014-09-03T22:15:31Z\",\"objLastModDate\":\"2024-07-03T15:01:23Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A281346/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A281346/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "cul_member_of_ssim": "info:fedora/ldpd:278406",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:pvmcvdnczn"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/qa4b-za43"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:rbnzs7h7xc",
+    "all_text_teim": [
+      "Antonia, October 20, 1925. Act ii",
+      "Joseph Urban Stage Design Models & Documents",
+      "Joseph Urban Papers",
+      "Theater",
+      "History",
+      "Twentieth century",
+      "Theaters--Stage-setting and scenery",
+      "United States",
+      "photographs",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "Date approximated from item contents.",
+      "English",
+      "1925",
+      "undated (circa 1925)",
+      "Documentary photographs",
+      "Urban, Joseph, 1872-1933",
+      "Box no. 14, Folder no. 15",
+      "http://id.library.columbia.edu/term/b88ea4f2-f2a5-47cb-9680-8e128105eec1",
+      "http://id.loc.gov/authorities/names/n85180973",
+      "http://id.loc.gov/vocabulary/relators/dsr",
+      "http://id.worldcat.org/fast/1986270",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1149217",
+      "http://id.worldcat.org/fast/1411628",
+      "http://id.worldcat.org/fast/1159810",
+      "http://id.worldcat.org/fast/1149404",
+      "http://id.loc.gov/authorities/names/n78095330",
+      "http://vocab.getty.edu/aat/300046300",
+      "Antonia, October 20, 1925"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:281346",
+      "ldpd.urban.33420301",
+      "rbml_urbanstage_1464",
+      "602b258e-74f6-428a-a0e2-f9571a85f7f8"
+    ],
+    "dc_title_ssm": [
+      "Antonia, October 20, 1925. Act ii"
+    ],
+    "dc_title_teim": [
+      "Antonia, October 20, 1925. Act ii"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Antonia, October 20, 1925. Act ii"
+    ],
+    "title_si": "ANTONIA OCTOBER 20 1925 ACT II",
+    "title_display_ssm": [
+      "Antonia, October 20, 1925. Act ii"
+    ],
+    "lib_collection_ssm": [
+      "Joseph Urban Papers"
+    ],
+    "identifier_ssim": [
+      "ldpd.urban.33420301",
+      "rbml_urbanstage_1464",
+      "602b258e-74f6-428a-a0e2-f9571a85f7f8"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Theaters--Stage-setting and scenery"
+    ],
+    "subject_topic_ssm": [
+      "Theaters--Stage-setting and scenery"
+    ],
+    "subject_geographic_sim": [
+      "United States"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "primary_name_ssm": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "primary_name_sim": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1925"
+    ],
+    "lib_text_genre_ssim": [
+      "Documentary photographs"
+    ],
+    "lib_genre_ssim": [
+      "Documentary photographs"
+    ],
+    "title_ssm": [
+      "Antonia, October 20, 1925. Act ii"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Joseph Urban Papers"
+    ],
+    "collection_key_ssim": [
+      "4079423"
+    ],
+    "lib_name_sim": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "lib_name_teim": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "lib_all_subjects_ssm": [
+      "Theater",
+      "History",
+      "Twentieth century",
+      "Theaters--Stage-setting and scenery",
+      "United States"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Theater",
+      "History",
+      "Twentieth century",
+      "Theaters--Stage-setting and scenery",
+      "United States"
+    ],
+    "lib_name_ssm": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+      "Box no. 14, Folder no. 15"
+    ],
+    "lib_shelf_box_sim": [
+      "14"
+    ],
+    "lib_shelf_folder_sim": [
+      "15"
+    ],
+    "location_shelf_locator_ssm": [
+      "Box no. 14, Folder no. 15"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "undated (circa 1925)"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "New York (N.Y.)"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "New York (N.Y.)"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/b88ea4f2-f2a5-47cb-9680-8e128105eec1",
+      "http://id.loc.gov/authorities/names/n85180973",
+      "http://id.loc.gov/vocabulary/relators/dsr",
+      "http://id.worldcat.org/fast/1986270",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1149217",
+      "http://id.worldcat.org/fast/1411628",
+      "http://id.worldcat.org/fast/1159810",
+      "http://id.worldcat.org/fast/1149404",
+      "http://id.loc.gov/authorities/names/n78095330",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Joseph Urban Stage Design Models & Documents"
+    ],
+    "lib_project_full_ssim": [
+      "Joseph Urban Stage Design Models & Documents"
+    ],
+    "project_key_ssim": [
+      "urban_stage"
+    ],
+    "lib_start_date_year_itsi": 1925,
+    "lib_end_date_year_itsi": 1925,
+    "lib_date_year_range_si": "1925-1925",
+    "lib_date_year_range_ss": "1925-1925",
+    "geo": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/b88ea4f2-f2a5-47cb-9680-8e128105eec1\",\"dc:title\":\"Joseph Urban Papers\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079423\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series III: New York, 1912-1933, undated\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"Subseries III.3: Theater, 1914-1933\",\"@id\":\"_:n1\",\"dc:hasPart\":{\"dc:type\":\"otherlevel:project\",\"dc:title\":\"Antonia, October 20, 1925\",\"@id\":\"_:n2\"}}}]}]",
+    "role_designer_ssim": [
+      "Urban, Joseph, 1872-1933"
+    ],
+    "lib_date_note_notes_ssm": [
+      "Date approximated from item contents."
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "rel_other_project_ssim": [
+      "Antonia, October 20, 1925"
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:154419",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:281346",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:281346/structMetadata/recto",
+    "proxyIn_ssi": "info:fedora/ldpd:281346",
+    "proxyFor_ssi": "ldpd:154419",
+    "index_ssi": "1",
+    "label_ssi": "recto"
+  }
+]

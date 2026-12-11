@@ -1,0 +1,243 @@
+[
+  {
+    "system_create_dtsi": "2020-03-16T22:07:56Z",
+    "system_modified_dtsi": "2026-08-22T16:40:50Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "cul:xd2547d9wf",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.9\",\"dsCreateDate\":\"2026-08-22T16:40:50Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":692,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+DC+DC.9\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.8\",\"dsCreateDate\":\"2026-08-22T16:40:50Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1422,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+RELS-EXT+RELS-EXT.8\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.3\",\"dsCreateDate\":\"2024-12-28T22:17:53Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1329,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+RELS-INT+RELS-INT.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"RBML_ci_00000002v.tif\",\"dsVersionID\":\"content.1\",\"dsCreateDate\":\"2026-08-16T13:48:04Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_PRESERVATION_BUCKET_NAME/RBML/RBML_Coney_Island/RBML_Coney_Island_001-3318320e-94f1-48b9-85b9-e542c80d27dc/data/objects/RBML_ci_00000002v.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2020-03-16T22:07:56Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":322,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2020-03-16T22:07:56Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.2\",\"dsCreateDate\":\"2026-01-07T23:23:43Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1662,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+descMetadata+descMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.jpg\",\"dsVersionID\":\"thumbnail.0\",\"dsCreateDate\":\"2020-03-16T23:57:42Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jpeg\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22763,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+thumbnail+thumbnail.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-22T16:40:50Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/07/11/92/8c/0711928c-0f6e-4a12-a007-7890fe4da6b4/0711928c-0f6e-4a12-a007-7890fe4da6b4-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-07T23:23:43Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:xd2547d9wf+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Verso\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2020-03-16T22:07:56Z\",\"objLastModDate\":\"2026-08-22T16:40:50Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Axd2547d9wf/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Axd2547d9wf/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Resource",
+      "http://pcdm.org/models#Object"
+    ],
+    "region_featured_ssim": "1289,428,1716,1716",
+    "cul_member_of_ssim": "info:fedora/cul:gf1vhhmjng",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42",
+      "info:fedora/cul:j9kd51c5qb",
+      "info:fedora/cul:905qfttfbb"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-2g1c-ra60"
+    ],
+    "original_name_ssim": "/RBML_ci_00000002v.tif",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:w0vt4b8jvb",
+    "all_text_teim": [
+      "Verso",
+      "Photographs from the Frederick Fried Coney Island collection",
+      "RBML_ci_00000002v.tif",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "RBML_ci_00000002_002",
+      "cul:xd2547d9wf",
+      "0711928c-0f6e-4a12-a007-7890fe4da6b4"
+    ],
+    "dc_source_ssm": [
+      "/digital/preservation/RBML/RBML_Coney_Island/RBML_Coney_Island_001-3318320e-94f1-48b9-85b9-e542c80d27dc/data/objects/RBML_ci_00000002v.tif"
+    ],
+    "dc_source_teim": [
+      "/digital/preservation/RBML/RBML_Coney_Island/RBML_Coney_Island_001-3318320e-94f1-48b9-85b9-e542c80d27dc/data/objects/RBML_ci_00000002v.tif"
+    ],
+    "dc_title_ssm": [
+      "Verso"
+    ],
+    "dc_title_teim": [
+      "Verso"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "Verso"
+    ],
+    "title_si": "VERSO",
+    "title_display_ssm": [
+      "Verso"
+    ],
+    "identifier_ssim": [
+      "RBML_ci_00000002_002",
+      "0711928c-0f6e-4a12-a007-7890fe4da6b4"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "Verso"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "0711928c-0f6e-4a12-a007-7890fe4da6b4",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Photographs from the Frederick Fried Coney Island collection"
+    ],
+    "lib_project_full_ssim": [
+      "Photographs from the Frederick Fried Coney Island collection"
+    ],
+    "project_key_ssim": [
+      "coney_island"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "lib_original_filename_notes_ssm": [
+      "RBML_ci_00000002v.tif"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:xd2547d9wf",
+    "fedora_pid_uri_ssi": "info:fedora/cul:xd2547d9wf",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/cul:xd2547d9wf/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"54234745\"]},\"info:fedora/cul:xd2547d9wf/content\":{\"extent\":[\"58658188\"],\"\":[\"urn:sha256:4fccca08f63a26ca3ed7496188db2e70ca0580139084982a232f57afd1e881cd\",\"RBML_ci_00000002v.tif\"],\"image_length\":[\"2573\"],\"image_width\":[\"3798\"],\"orientation\":[\"top-left\"],\"foaf_zooming\":[\"info:fedora/cul:xd2547d9wf/thumbnail\"]},\"info:fedora/cul:xd2547d9wf/thumbnail\":{\"extent\":[\"22763\"],\"format\":[\"jpg\"],\"image_length\":[\"2573\"],\"image_width\":[\"3798\"]}}",
+    "extent_ssim": "58658188",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+      "RBML_ci_00000002v.tif"
+    ],
+    "image_width_isi": 3798,
+    "image_height_isi": 2573
+  }
+]

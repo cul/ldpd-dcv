@@ -1,0 +1,327 @@
+[
+  {
+    "system_create_dtsi": "2018-01-11T19:40:52Z",
+    "system_modified_dtsi": "2026-08-19T05:30:22Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:d2547d7z29",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.23\",\"dsCreateDate\":\"2026-08-19T05:30:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":595,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+DC+DC.23\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.22\",\"dsCreateDate\":\"2026-08-19T05:30:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":974,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+RELS-EXT+RELS-EXT.22\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.8\",\"dsCreateDate\":\"2026-08-19T05:30:22Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2264,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+hyacinth_core+hyacinth_core.8\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2018-01-11T19:41:06Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":18,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.11\",\"dsCreateDate\":\"2026-08-19T05:30:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":5226,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+descMetadata+descMetadata.11\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.11\",\"dsCreateDate\":\"2026-08-19T05:30:22Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":225,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+structMetadata+structMetadata.11\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2020-01-14T23:27:18Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:d2547d7z29+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Board of Trustees, at the First Carnegie Corporation Meeting\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2018-01-11T19:40:52Z\",\"objLastModDate\":\"2026-08-19T05:30:22Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Ad2547d7z29/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Ad2547d7z29/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:sxksn02wxp",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-y8hq-7631"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting",
+      "Carnegie Digital Past and Future",
+      "Carnegie Corporation of New York Records",
+      "Top row: Left to right: Henry S. Pritchett, James Bertram, Charles L. Taylor, (president of the Carnegie Hero Commission), Robert Franks. Bottom Row: William N. Frew (the Carnegie Institute of Pittsburg Chairman of the board); Robert S. Woodward (President of the Carnegie Institution of Washington); Elihu Root, Andrew Carnegie, his daughter Margaret, his wife Louise. The meeting took place in Andrew Carnegie's House on East 91st Street.",
+      "Charitable uses, trusts, and foundations",
+      "Philanthropists",
+      "Pritchett, Henry S. (Henry Smith), 1857-1939",
+      "Root, Elihu, 1845-1937",
+      "Carnegie, Andrew, 1835-1919",
+      "Carnegie Corporation of New York",
+      "photographs",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "English",
+      "1911-11-10",
+      "November 10, 1911",
+      "Flat Box 525",
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n80044775",
+      "http://id.loc.gov/vocabulary/relators/cph",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/852380",
+      "http://id.worldcat.org/fast/1060593",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/nr89001420",
+      "http://id.loc.gov/authorities/names/n50048409",
+      "http://id.loc.gov/authorities/names/n50032468",
+      "https://id.loc.gov/authorities/names/n80044775",
+      "http://vocab.getty.edu/aat/300046300"
+    ],
+    "dc_identifier_ssim": [
+      "carnegie_centennial_apj",
+      "cul:d2547d7z29",
+      "f62b0344-c406-468f-b76f-eca6032b2426"
+    ],
+    "dc_title_ssm": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting"
+    ],
+    "dc_title_teim": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting"
+    ],
+    "title_si": "BOARD OF TRUSTEES AT THE FIRST CARNEGIE CORPORATION MEETING",
+    "title_display_ssm": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting"
+    ],
+    "lib_collection_ssm": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "identifier_ssim": [
+      "carnegie_centennial_apj",
+      "f62b0344-c406-468f-b76f-eca6032b2426"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+      "Top row: Left to right: Henry S. Pritchett, James Bertram, Charles L. Taylor, (president of the Carnegie Hero Commission), Robert Franks. Bottom Row: William N. Frew (the Carnegie Institute of Pittsburg Chairman of the board); Robert S. Woodward (President of the Carnegie Institution of Washington); Elihu Root, Andrew Carnegie, his daughter Margaret, his wife Louise. The meeting took place in Andrew Carnegie's House on East 91st Street."
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Philanthropists"
+    ],
+    "subject_topic_ssm": [
+      "Philanthropists"
+    ],
+    "dlc_group_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1911-11-10"
+    ],
+    "title_ssm": [
+      "Board of Trustees, at the First Carnegie Corporation Meeting"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "f62b0344-c406-468f-b76f-eca6032b2426",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "collection_key_ssim": [
+      "4079753"
+    ],
+    "lib_name_sim": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_name_teim": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_all_subjects_ssm": [
+      "Charitable uses, trusts, and foundations",
+      "Philanthropists",
+      "Pritchett, Henry S. (Henry Smith), 1857-1939",
+      "Root, Elihu, 1845-1937",
+      "Carnegie, Andrew, 1835-1919",
+      "Carnegie Corporation of New York"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Charitable uses, trusts, and foundations",
+      "Philanthropists",
+      "Pritchett, Henry S. (Henry Smith), 1857-1939",
+      "Root, Elihu, 1845-1937",
+      "Carnegie, Andrew, 1835-1919",
+      "Carnegie Corporation of New York"
+    ],
+    "lib_name_ssm": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Flat Box 525"
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+      "Flat Box 525"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "November 10, 1911"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n80044775",
+      "http://id.loc.gov/vocabulary/relators/cph",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/852380",
+      "http://id.worldcat.org/fast/1060593",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/nr89001420",
+      "http://id.loc.gov/authorities/names/n50048409",
+      "http://id.loc.gov/authorities/names/n50032468",
+      "https://id.loc.gov/authorities/names/n80044775",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "lib_start_date_year_itsi": 1911,
+    "lib_end_date_year_itsi": 1911,
+    "lib_date_year_range_si": "1911-1911",
+    "lib_date_year_range_ss": "1911-1911",
+    "geo": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c\",\"dc:title\":\"Carnegie Corporation of New York Records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079753\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "role_copyright_holder_ssim": [
+      "Carnegie Corporation of New York"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:qrfj6q58jk",
+    "fedora_pid_uri_ssi": "info:fedora/cul:d2547d7z29",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:d2547d7z29/structMetadata/Board%20of%20Trustees,%20at%20the%20First%20Carnegie%20Corporation%20Meeting",
+    "proxyIn_ssi": "info:fedora/cul:d2547d7z29",
+    "proxyFor_ssi": "cul:qrfj6q58jk",
+    "index_ssi": "1",
+    "label_ssi": "Board of Trustees, at the First Carnegie Corporation Meeting"
+  }
+]

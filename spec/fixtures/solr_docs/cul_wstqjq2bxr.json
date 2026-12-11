@@ -1,0 +1,582 @@
+[
+  {
+    "system_create_dtsi": "2015-02-02T15:58:03Z",
+    "system_modified_dtsi": "2018-02-02T00:33:25Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:wstqjq2bxr",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.73\",\"dsCreateDate\":\"2018-02-02T00:33:25Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":703,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+DC+DC.73\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.74\",\"dsCreateDate\":\"2018-02-02T00:33:25Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":941,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+RELS-EXT+RELS-EXT.74\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth\":{\"dsLabel\":\"hyacinth\",\"dsVersionID\":\"hyacinth.39\",\"dsCreateDate\":\"2015-06-14T17:38:34Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3760,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+hyacinth+hyacinth.39\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.34\",\"dsCreateDate\":\"2017-04-07T03:11:34Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":5024,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+descMetadata+descMetadata.34\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.20\",\"dsCreateDate\":\"2017-04-07T03:11:34Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2279,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+structMetadata+structMetadata.20\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.5\",\"dsCreateDate\":\"2018-01-02T18:40:48Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3204,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+hyacinth_core+hyacinth_core.5\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2016-01-09T01:33:31Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":443,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:wstqjq2bxr+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'cl\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2015-02-02T15:58:03Z\",\"objLastModDate\":\"2018-02-02T00:33:25Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Awstqjq2bxr/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Awstqjq2bxr/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42",
+      "info:fedora/cul:sqv9s4mwg3"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/D8H996HD"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:7h44j0zpcs",
+    "all_text_teim": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange",
+      "Seymour B. Durst Old York Library",
+      "Seymour B. Durst Old York Library Collection",
+      "10424617",
+      "NY New York Manhattan Midtown-Midtown South",
+      "NY",
+      "Manhattan",
+      "New York",
+      "Midtown-Midtown South",
+      "NY New York Manhattan",
+      "Scale not given",
+      "Midtown Manhattan (New York, N.Y.)--Maps.",
+      "Manhattan (New York, N.Y.)--Maps.",
+      "New York (N.Y.)--Maps.",
+      "maps",
+      "Cover title",
+      "At head of title: James M. Miller, auc'eer",
+      "Cadastral maps. Maps show lot numbers and dimensions",
+      "Orientations differ",
+      "Avery Classics copy: Seymour B. Durst Old York Library Collection, Avery Architectural & Fine Arts Library, Columbia University",
+      "Avery Classics copy: Has Seymour B. Durst's bookplate",
+      "1856",
+      "[1856]",
+      "Francis & Loutrel",
+      "http://id.library.columbia.edu/term/79de0ce6-55d5-4665-925a-11adfa425bf7",
+      "temp:c1d05930af4b744bf80ed2c7404be23044e5211007d43a84b73a9687b146e865",
+      "temp:7a3cadc72875c7ae97034c3b20aef2ac15ea19c7bf397d262a7a6eb11b4d371a",
+      "temp:2161c9e22d3d407d599153a782b64ec8693741588bb6670c9445147f37906ec3",
+      "temp:88fdcbb6358f8d541095f20949da8b63044f9a84adf0af3d2089571eb8b7a349",
+      "temp:7fa2c1ef476bfb54ee417f454dea560a92214c1c2d6b129d50f94f9e79892782",
+      "temp:a9eb29f02bf1ecff4b717d6c3733fcdaf3586afad373ce6cbe789a0d48c491df",
+      "http://id.loc.gov/vocabulary/graphicMaterials/tgm006261",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "cul:wstqjq2bxr"
+    ],
+    "dc_title_ssm": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange"
+    ],
+    "dc_title_teim": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange"
+    ],
+    "title_si": "EXTENSIVE SALE OF LOTS OF LAND LOCATED ON BROADWAY 7TH 8TH 9TH 10TH AND 11TH AVENUES AND ON 50TH 51ST 52D 53D AND 54TH STREETS BY ORDER OF THE SUPREME COURT  UNDER THE DIRECTION OF PHILO T RUGGLES REFEREE  WEDNESDAY JUNE 18TH 1856 AT 12 OCLOCK AT THE MERCHANTS EXCHANGE",
+    "title_display_ssm": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange"
+    ],
+    "lib_collection_ssm": [
+      "Seymour B. Durst Old York Library Collection"
+    ],
+    "identifier_ssim": [
+
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+      "10424617"
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_state_ssim": [
+      "NY",
+      "NY",
+      "NY"
+    ],
+    "subject_hierarchical_geographic_borough_ssim": [
+      "Manhattan",
+      "Manhattan"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "New York",
+      "New York"
+    ],
+    "subject_hierarchical_geographic_neighborhood_ssim": [
+      "Midtown-Midtown South"
+    ],
+    "subject_geographic_sim": [
+      "New York (N.Y.)--Maps."
+    ],
+    "type_of_resource_ssm": [
+      "cartographic"
+    ],
+    "lib_format_ssm": [
+      "maps"
+    ],
+    "lib_format_sim": [
+      "maps"
+    ],
+    "physical_description_extent_teim": [
+      "1 atlas (23 leaves) : 23 maps ; 25 cm."
+    ],
+    "physical_description_extent_ssm": [
+      "1 atlas (23 leaves) : 23 maps ; 25 cm."
+    ],
+    "origin_info_date_issued_ssm": [
+      "1856"
+    ],
+    "origin_info_publisher_ssm": [
+      "Francis & Loutrel"
+    ],
+    "lib_publisher_ssm": [
+      "Francis & Loutrel"
+    ],
+    "title_ssm": [
+      "Extensive sale of lots of land located on Broadway, 7th 8th 9th, 10th and 11th Avenues and on 50th, 51st, 52d, 53d, and 54th Streets by order of the Supreme Court : under the direction of Philo. T. Ruggles, referee : Wednesday, June 18th, 1856, at 12 o'clock at the Merchants' Exchange"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Seymour B. Durst Old York Library Collection"
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+      "Francis & Loutrel"
+    ],
+    "lib_name_teim": [
+      "Francis & Loutrel"
+    ],
+    "lib_all_subjects_ssm": [
+      "Midtown Manhattan (New York, N.Y.)--Maps.",
+      "Manhattan (New York, N.Y.)--Maps.",
+      "New York (N.Y.)--Maps."
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Midtown Manhattan (New York, N.Y.)--Maps.",
+      "Manhattan (New York, N.Y.)--Maps.",
+      "New York (N.Y.)--Maps."
+    ],
+    "lib_name_ssm": [
+      "Francis & Loutrel"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "maps"
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "[1856]"
+    ],
+    "lib_item_in_context_url_ssm": [
+      "https://dlc.library.columbia.edu/durst/cul:wstqjq2bxr"
+    ],
+    "lib_non_item_in_context_url_ssm": [
+      "http://www.columbia.edu/cgi-bin/cul/resolve?clio11582612"
+    ],
+    "location_url_json_ss": "[{\"access\":\"object in context\",\"usage\":\"primary display\",\"url\":\"https://dlc.library.columbia.edu/durst/cul:wstqjq2bxr\"},{\"url\":\"http://www.columbia.edu/cgi-bin/cul/resolve?clio11582612\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "New York?"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "New York?"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/79de0ce6-55d5-4665-925a-11adfa425bf7",
+      "temp:c1d05930af4b744bf80ed2c7404be23044e5211007d43a84b73a9687b146e865",
+      "temp:7a3cadc72875c7ae97034c3b20aef2ac15ea19c7bf397d262a7a6eb11b4d371a",
+      "temp:2161c9e22d3d407d599153a782b64ec8693741588bb6670c9445147f37906ec3",
+      "temp:88fdcbb6358f8d541095f20949da8b63044f9a84adf0af3d2089571eb8b7a349",
+      "temp:7fa2c1ef476bfb54ee417f454dea560a92214c1c2d6b129d50f94f9e79892782",
+      "temp:a9eb29f02bf1ecff4b717d6c3733fcdaf3586afad373ce6cbe789a0d48c491df",
+      "http://id.loc.gov/vocabulary/graphicMaterials/tgm006261",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Seymour B. Durst Old York Library"
+    ],
+    "lib_project_full_ssim": [
+      "Seymour B. Durst Old York Library"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1856,
+    "lib_end_date_year_itsi": 1856,
+    "lib_date_year_range_si": "1856-1856",
+    "lib_date_year_range_ss": "1856-1856",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/79de0ce6-55d5-4665-925a-11adfa425bf7\",\"dc:title\":\"Seymour B. Durst Old York Library Collection\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "lib_untyped_notes_ssm": [
+      "Cover title",
+      "At head of title: James M. Miller, auc'eer",
+      "Cadastral maps. Maps show lot numbers and dimensions",
+      "Orientations differ",
+      "Avery Classics copy: Seymour B. Durst Old York Library Collection, Avery Architectural & Fine Arts Library, Columbia University",
+      "Avery Classics copy: Has Seymour B. Durst's bookplate"
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 26,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:zkh189326p",
+    "fedora_pid_uri_ssi": "info:fedora/cul:wstqjq2bxr",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "descMetadata",
+      "hyacinth",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_023.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:zkh189326p",
+    "index_ssi": "1",
+    "label_ssi": "durst_10424617_023.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_008.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:7sqv9s4n3m",
+    "index_ssi": "2",
+    "label_ssi": "durst_10424617_008.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_021.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:qbzkh189c0",
+    "index_ssi": "3",
+    "label_ssi": "durst_10424617_021.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_017.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:7pvmcvdnkq",
+    "index_ssi": "4",
+    "label_ssi": "durst_10424617_017.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_007.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:q83bk3j9tz",
+    "index_ssi": "5",
+    "label_ssi": "durst_10424617_007.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_012.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:1zcrjdfn8j",
+    "index_ssi": "6",
+    "label_ssi": "durst_10424617_012.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_015.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:q2bvq83btb",
+    "index_ssi": "7",
+    "label_ssi": "durst_10424617_015.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_022.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:zs7h44j17f",
+    "index_ssi": "8",
+    "label_ssi": "durst_10424617_022.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_014.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:tx95x69phn",
+    "index_ssi": "9",
+    "label_ssi": "durst_10424617_014.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_001.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:18931zcrs0",
+    "index_ssi": "10",
+    "label_ssi": "durst_10424617_001.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_026.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:bnzs7h44q1",
+    "index_ssi": "11",
+    "label_ssi": "durst_10424617_026.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_006.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:jh9w0vt4jf",
+    "index_ssi": "12",
+    "label_ssi": "durst_10424617_006.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_009.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:rn8pk0p2w1",
+    "index_ssi": "13",
+    "label_ssi": "durst_10424617_009.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_024.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:05qfttdz6d",
+    "index_ssi": "14",
+    "label_ssi": "durst_10424617_024.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_010.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:m63xsj3v56",
+    "index_ssi": "15",
+    "label_ssi": "durst_10424617_010.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_005.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:fqz612jmfd",
+    "index_ssi": "16",
+    "label_ssi": "durst_10424617_005.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_020.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:m0cfxpnw4f",
+    "index_ssi": "17",
+    "label_ssi": "durst_10424617_020.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_003.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:qnk98sf7ts",
+    "index_ssi": "18",
+    "label_ssi": "durst_10424617_003.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_004.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:8kprr4xh58",
+    "index_ssi": "19",
+    "label_ssi": "durst_10424617_004.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_025.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:kd51c5b044",
+    "index_ssi": "20",
+    "label_ssi": "durst_10424617_025.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_013.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:wdbrv15f3w",
+    "index_ssi": "21",
+    "label_ssi": "durst_10424617_013.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_016.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:r4xgxd25cg",
+    "index_ssi": "22",
+    "label_ssi": "durst_10424617_016.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_019.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:p8cz8w9gr0",
+    "index_ssi": "23",
+    "label_ssi": "durst_10424617_019.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_011.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:4tmpg4f4x1",
+    "index_ssi": "24",
+    "label_ssi": "durst_10424617_011.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_002.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:cfxpnvx0sk",
+    "index_ssi": "25",
+    "label_ssi": "durst_10424617_002.tif"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:wstqjq2bxr/structMetadata/durst_10424617_018.tif",
+    "proxyIn_ssi": "info:fedora/cul:wstqjq2bxr",
+    "proxyFor_ssi": "cul:6wwpzgmshr",
+    "index_ssi": "26",
+    "label_ssi": "durst_10424617_018.tif"
+  }
+]

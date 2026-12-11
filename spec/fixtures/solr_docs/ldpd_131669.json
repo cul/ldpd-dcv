@@ -1,0 +1,260 @@
+[
+  {
+    "system_create_dtsi": "2012-07-23T22:38:05Z",
+    "system_modified_dtsi": "2026-08-15T08:15:47Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "ldpd:131669",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.60\",\"dsCreateDate\":\"2026-08-15T08:15:47Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":1071,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+DC+DC.60\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.22\",\"dsCreateDate\":\"2026-08-15T08:15:47Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1145,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+RELS-EXT+RELS-EXT.22\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"rightsMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"rightsMetadata.0\",\"dsCreateDate\":\"2012-07-23T22:38:05Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":594,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+rightsMetadata+rightsMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"burke_lindq_043_0450r.tif\",\"dsVersionID\":\"content.2\",\"dsCreateDate\":\"2026-08-15T08:15:47Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_WORKING_BUCKET_NAME/fstore/archive/preservation/lindquist/data/Lindquist_box_043/burke_lindq_043_0450r.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.png\",\"dsVersionID\":\"thumbnail.3\",\"dsCreateDate\":\"2015-06-17T19:25:33Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":55031,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+thumbnail+thumbnail.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web850\":{\"dsLabel\":\"web850.png\",\"dsVersionID\":\"web850.1\",\"dsCreateDate\":\"2012-08-11T17:04:03Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2708542,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+web850+web850.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"web1500\":{\"dsLabel\":\"web1500.png\",\"dsVersionID\":\"web1500.1\",\"dsCreateDate\":\"2012-08-11T17:04:04Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":8480174,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+web1500+web1500.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.11\",\"dsCreateDate\":\"2025-01-06T11:50:30Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2340,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+RELS-INT+RELS-INT.11\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"zoom\":{\"dsLabel\":\"zoom.jp2\",\"dsVersionID\":\"zoom.0\",\"dsCreateDate\":\"2014-06-17T10:20:04Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jp2\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":75916402,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+zoom+zoom.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2023-04-24T19:38:25Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":240,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2023-04-24T19:38:26Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2026-01-01T12:04:20Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1557,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-10T20:16:13Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/b7/ef/9b/b9/b7ef9bb9-aadb-4163-a1bb-7590e44f8bf3/b7ef9bb9-aadb-4163-a1bb-7590e44f8bf3-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-01T12:04:20Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:131669+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"recto\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2012-07-23T22:38:05Z\",\"objLastModDate\":\"2026-08-15T08:15:47Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A131669/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A131669/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "region_featured_ssim": "1462,635,2542,2542",
+    "cul_member_of_ssim": [
+      "info:fedora/ldpd:131668",
+      "info:fedora/ldpd:135686"
+    ],
+    "extent_ssim": "109979792",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:2jm63xsjgv",
+      "info:fedora/cul:ttdz08kq42"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/v17r-mx60"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:9ghx3ffdv0",
+    "all_text_teim": [
+      "recto",
+      "Gustavus Elmer Emanuel Lindquist Papers",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_coverage_ssm": [
+      "Recto"
+    ],
+    "dc_coverage_teim": [
+      "Recto"
+    ],
+    "dc_format_ssm": [
+      "image/tiff"
+    ],
+    "dc_format_sim": [
+      "image/tiff"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:131669",
+      "/fstore/archive/ldpd/preservation/lindquist/data/Lindquist_box_043/burke_lindq_043_0450r.tif",
+      "burke_lindq_043_0450recto",
+      "burke_lindq_043_0450r",
+      "apt://columbia.edu/burke_lindq/data/Lindquist_box_043/burke_lindq_043_0450r.tif",
+      "burke_lindq_043_0450_001",
+      "b7ef9bb9-aadb-4163-a1bb-7590e44f8bf3"
+    ],
+    "dc_source_ssm": [
+      "/fstore/archive/ldpd/preservation/lindquist/data/Lindquist_box_043/burke_lindq_043_0450r.tif"
+    ],
+    "dc_source_teim": [
+      "/fstore/archive/ldpd/preservation/lindquist/data/Lindquist_box_043/burke_lindq_043_0450r.tif"
+    ],
+    "dc_title_ssm": [
+      "recto"
+    ],
+    "dc_title_teim": [
+      "recto"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "recto"
+    ],
+    "title_si": "RECTO",
+    "title_display_ssm": [
+      "recto"
+    ],
+    "identifier_ssim": [
+      "/fstore/archive/ldpd/preservation/lindquist/data/Lindquist_box_043/burke_lindq_043_0450r.tif",
+      "burke_lindq_043_0450recto",
+      "burke_lindq_043_0450r",
+      "apt://columbia.edu/burke_lindq/data/Lindquist_box_043/burke_lindq_043_0450r.tif",
+      "burke_lindq_043_0450_001",
+      "b7ef9bb9-aadb-4163-a1bb-7590e44f8bf3"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "recto"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "b7ef9bb9-aadb-4163-a1bb-7590e44f8bf3",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "lib_project_full_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "project_key_ssim": [
+      "burke_lindq"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": "https://rightsstatements.org/vocab/UND/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "ldpd:131669",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:131669",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "rightsMetadata",
+      "thumbnail",
+      "web1500",
+      "web850",
+      "zoom"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/ldpd:131669/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"94477514\"]},\"info:fedora/ldpd:131669/web1500\":{\"extent\":[\"8480174\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:131669/content\"],\"image_length\":[\"1191\"],\"image_width\":[\"1500\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:131669/web850\":{\"extent\":[\"2708542\"],\"format\":[\"image/png\"],\"format_of\":[\"info:fedora/ldpd:131669/content\"],\"image_length\":[\"675\"],\"image_width\":[\"850\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:131669/zoom\":{\"format\":[\"image/jp2\"],\"format_of\":[\"info:fedora/ldpd:131669/content\"],\"image_length\":[\"3814\"],\"image_width\":[\"4805\"]},\"info:fedora/ldpd:131669/thumbnail\":{\"extent\":[\"55031\"],\"format\":[\"png\"],\"format_of\":[\"info:fedora/ldpd:131669/thumbnail\"],\"image_length\":[\"203\"],\"image_width\":[\"256\"],\"resolution_unit\":[\"3\"]},\"info:fedora/ldpd:131669/content\":{\"image_length\":[\"3814\"],\"image_width\":[\"4805\"],\"resolution_unit\":[\"http://purl.oclc.org/NET/CUL/RESOURCE/STILLIMAGE/ASSESSMENT/InchSampling\"],\"x_resolution\":[\"900\"],\"y_resolution\":[\"900\"],\"foaf_thumbnail\":[\"info:fedora/ldpd:131669/thumbnail\"],\"foaf_zooming\":[\"info:fedora/ldpd:131669/zoom\"]}}",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+
+    ],
+    "image_width_isi": 4805,
+    "image_height_isi": 3814
+  }
+]

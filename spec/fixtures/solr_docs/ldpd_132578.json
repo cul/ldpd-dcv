@@ -1,0 +1,337 @@
+[
+  {
+    "system_create_dtsi": "2012-07-23T23:13:33Z",
+    "system_modified_dtsi": "2023-05-05T19:55:13Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "ldpd:132578",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.6\",\"dsCreateDate\":\"2023-05-05T19:55:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":581,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+DC+DC.6\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.14\",\"dsCreateDate\":\"2023-05-05T19:55:13Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":934,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+RELS-EXT+RELS-EXT.14\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"descMetadata.8\",\"dsCreateDate\":\"2023-05-05T19:55:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":4573,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+descMetadata+descMetadata.8\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"rightsMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"rightsMetadata.0\",\"dsCreateDate\":\"2012-07-23T23:13:33Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":594,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+rightsMetadata+rightsMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.2\",\"dsCreateDate\":\"2023-05-05T19:55:13Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":230,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+structMetadata+structMetadata.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.3\",\"dsCreateDate\":\"2023-05-05T19:55:13Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2274,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+hyacinth_core+hyacinth_core.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2023-04-24T21:42:12Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":29,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2023-04-25T20:31:41Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:132578+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Fallon Indian Agency, Agency Grounds, Fallon, Nevada\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2012-07-23T23:13:33Z\",\"objLastModDate\":\"2023-05-05T19:55:13Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A132578/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A132578/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "cul_member_of_ssim": "info:fedora/ldpd:130509",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/9sc5-zm93"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:9ghx3ffdv0",
+    "all_text_teim": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada",
+      "Gustavus Elmer Emanuel Lindquist Papers",
+      "burke_lindq_049_0778",
+      "Buildings",
+      "United States. Office of Indian Affairs. Fallon Agency",
+      "Fallon (Nev.)",
+      "Nevada",
+      "photographs",
+      "NyNyCBL",
+      "Burke Library Burke Library at Union Theological Seminary",
+      "Recto annotation: Agency Grounds, Fallon, Nevada",
+      "Verso annotation: Agency gounds Fallon, Nevada. 6/16/20",
+      "1920-06-16",
+      "1920 June 16",
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967",
+      "Box no. 49, Folder no. 740, Item no. 778",
+      "http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a",
+      "http://id.loc.gov/authorities/names/no96003215",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.library.columbia.edu/term/4f175cc6-1394-49b9-a411-2fe143265d43",
+      "http://id.loc.gov/authorities/subjects/sh85017769",
+      "temp:45b1865e24702123f95292af0077cc0768b8db2e8c71ce68021a93316eb377c9",
+      "http://id.loc.gov/authorities/names/n83226158",
+      "http://id.loc.gov/authorities/names/n79072716",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:132578",
+      "burke_lindq_049_0778",
+      "a1d2989d-04ba-4873-8680-9291fae3f655"
+    ],
+    "dc_title_ssm": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada"
+    ],
+    "dc_title_teim": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada"
+    ],
+    "title_si": "FALLON INDIAN AGENCY AGENCY GROUNDS FALLON NEVADA",
+    "title_display_ssm": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada"
+    ],
+    "lib_collection_ssm": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "identifier_ssim": [
+      "burke_lindq_049_0778"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Buildings"
+    ],
+    "subject_topic_ssm": [
+      "Buildings"
+    ],
+    "subject_geographic_sim": [
+      "Nevada"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_extent_teim": [
+      "3 5/8\" x 5 3/4\""
+    ],
+    "physical_description_extent_ssm": [
+      "3 5/8\" x 5 3/4\""
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "origin_info_date_created_ssm": [
+      "1920-06-16"
+    ],
+    "title_ssm": [
+      "Fallon Indian Agency, Agency Grounds, Fallon, Nevada"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "collection_key_ssim": [
+      "4492645"
+    ],
+    "lib_name_sim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_name_teim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_all_subjects_ssm": [
+      "Buildings",
+      "Fallon (Nev.)",
+      "Nevada",
+      "United States. Office of Indian Affairs. Fallon Agency"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Buildings",
+      "Fallon (Nev.)",
+      "Nevada",
+      "United States. Office of Indian Affairs. Fallon Agency"
+    ],
+    "lib_name_ssm": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Box no. 49, Folder no. 740, Item no. 778"
+    ],
+    "lib_shelf_box_sim": [
+      "49"
+    ],
+    "lib_shelf_folder_sim": [
+      "740"
+    ],
+    "location_shelf_locator_ssm": [
+      "Box no. 49, Folder no. 740, Item no. 778"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "1920 June 16"
+    ],
+    "lib_item_in_context_url_ssm": [
+      "http://lindquist.cul.columbia.edu/catalog/burke_lindq_049_0778"
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[{\"access\":\"object in context\",\"usage\":\"primary display\",\"url\":\"http://lindquist.cul.columbia.edu/catalog/burke_lindq_049_0778\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a",
+      "http://id.loc.gov/authorities/names/no96003215",
+      "http://id.loc.gov/vocabulary/relators/fmo",
+      "http://id.library.columbia.edu/term/4f175cc6-1394-49b9-a411-2fe143265d43",
+      "http://id.loc.gov/authorities/subjects/sh85017769",
+      "temp:45b1865e24702123f95292af0077cc0768b8db2e8c71ce68021a93316eb377c9",
+      "http://id.loc.gov/authorities/names/n83226158",
+      "http://id.loc.gov/authorities/names/n79072716",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NyNyCBL"
+    ],
+    "lib_repo_short_ssim": [
+      "Burke Library"
+    ],
+    "lib_repo_long_sim": [
+      "Burke Library at Union Theological Seminary"
+    ],
+    "lib_repo_full_ssim": [
+      "Burke Library at Union Theological Seminary, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "lib_project_full_ssim": [
+      "Gustavus Elmer Emanuel Lindquist Papers"
+    ],
+    "project_key_ssim": [
+      "burke_lindq"
+    ],
+    "lib_start_date_year_itsi": 1920,
+    "lib_end_date_year_itsi": 1920,
+    "lib_date_year_range_si": "1920-1920",
+    "lib_date_year_range_ss": "1920-1920",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/9ef60f2b-1b2e-4e53-b403-bed1e4f4651a\",\"dc:title\":\"Gustavus Elmer Emanuel Lindquist Papers\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4492645\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series 8: Special Formats, 1909-1953\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"Subseries 8A: Photographs, 1909–1953\",\"@id\":\"_:n1\"}}]}]",
+    "role_former_owner_ssim": [
+      "Lindquist, G. E. E. (Gustavus Elmer Emanuel), 1886-1967"
+    ],
+    "lib_untyped_notes_ssm": [
+      "Recto annotation: Agency Grounds, Fallon, Nevada",
+      "Verso annotation: Agency gounds Fallon, Nevada. 6/16/20"
+    ],
+    "copyright_statement_ssi": "https://rightsstatements.org/vocab/UND/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 2,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:132579",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:132578",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "rightsMetadata",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:132578/structMetadata/recto",
+    "proxyIn_ssi": "info:fedora/ldpd:132578",
+    "proxyFor_ssi": "ldpd:132579",
+    "index_ssi": "1",
+    "label_ssi": "recto"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:132578/structMetadata/verso",
+    "proxyIn_ssi": "info:fedora/ldpd:132578",
+    "proxyFor_ssi": "ldpd:132580",
+    "index_ssi": "2",
+    "label_ssi": "verso"
+  }
+]

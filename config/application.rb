@@ -27,6 +27,7 @@ module Dlc
 
     # Load custom configs
     config.dlc = config_for(:dlc)
+    config.solr = config_for(:solr)
 
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.

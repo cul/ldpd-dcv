@@ -1,0 +1,321 @@
+[
+  {
+    "system_create_dtsi": "2018-01-10T21:11:44Z",
+    "system_modified_dtsi": "2026-08-19T05:30:06Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:w9ghx3fgr0",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.27\",\"dsCreateDate\":\"2026-08-19T05:30:06Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":616,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+DC+DC.27\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.26\",\"dsCreateDate\":\"2026-08-19T05:30:06Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":974,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+RELS-EXT+RELS-EXT.26\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.13\",\"dsCreateDate\":\"2026-08-19T05:30:06Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2381,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+hyacinth_core+hyacinth_core.13\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2018-01-10T21:15:00Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":15,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.15\",\"dsCreateDate\":\"2026-08-19T05:30:06Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4830,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+descMetadata+descMetadata.15\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.15\",\"dsCreateDate\":\"2026-08-19T05:30:06Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":243,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+structMetadata+structMetadata.15\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2020-01-14T22:30:20Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fgr0+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2018-01-10T21:11:44Z\",\"objLastModDate\":\"2026-08-19T05:30:06Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw9ghx3fgr0/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw9ghx3fgr0/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": [
+      "info:fedora/cul:sxksn02wxp",
+      "info:fedora/cul:vmcvdnck2d"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-5s95-5x48"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:gf1vhhmhbv",
+    "all_text_teim": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen",
+      "Carnegie Digital Past and Future",
+      "Carnegie Corporation of New York Records",
+      "Andrew Carnegie with Archbishop of Canberbury (Randall Thomas Davidson, 1st Baron Davidson of Lambeth), Aberdeen University Principal (John Marshall Lang) and [...]",
+      "Philanthropists",
+      "Universities and colleges",
+      "Carnegie, Andrew, 1835-1919",
+      "Aberdeen (Scotland)",
+      "photographs",
+      "NNC-RB",
+      "Rare Book & Manuscript Library",
+      "English",
+      "1906-09",
+      "[September 1906]",
+      "Carnegie Corporation of New York",
+      "Flat Box 526",
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n80044775",
+      "http://id.loc.gov/vocabulary/relators/cph",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1060593",
+      "http://id.worldcat.org/fast/1161597",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/n50032468",
+      "http://id.loc.gov/authorities/names/n80079501",
+      "http://vocab.getty.edu/aat/300046300"
+    ],
+    "dc_identifier_ssim": [
+      "carnegie_centennial_ggp",
+      "cul:w9ghx3fgr0",
+      "52d13a0a-cb92-44e9-9cf3-789cb79c23da"
+    ],
+    "dc_title_ssm": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+    ],
+    "dc_title_teim": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+    ],
+    "title_si": "ANDREW CARNEGIE DURING QUATERCENTENARY CELEBRATIONS AT THE UNIVERSITY OF ABERDEEN",
+    "title_display_ssm": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+    ],
+    "lib_collection_ssm": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "identifier_ssim": [
+      "carnegie_centennial_ggp",
+      "52d13a0a-cb92-44e9-9cf3-789cb79c23da"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+      "Andrew Carnegie with Archbishop of Canberbury (Randall Thomas Davidson, 1st Baron Davidson of Lambeth), Aberdeen University Principal (John Marshall Lang) and [...]"
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "Universities and colleges"
+    ],
+    "subject_topic_ssm": [
+      "Universities and colleges"
+    ],
+    "dlc_group_uri_ssim": [
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6"
+    ],
+    "subject_geographic_sim": [
+      "Aberdeen (Scotland)"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "photographs"
+    ],
+    "physical_description_form_aat_sim": [
+      "photographs"
+    ],
+    "lib_format_ssm": [
+      "photographs"
+    ],
+    "lib_format_sim": [
+      "photographs"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1906-09"
+    ],
+    "title_ssm": [
+      "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "52d13a0a-cb92-44e9-9cf3-789cb79c23da",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "Carnegie Corporation of New York Records"
+    ],
+    "collection_key_ssim": [
+      "4079753"
+    ],
+    "lib_name_sim": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_name_teim": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_all_subjects_ssm": [
+      "Philanthropists",
+      "Universities and colleges",
+      "Aberdeen (Scotland)",
+      "Carnegie, Andrew, 1835-1919"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Philanthropists",
+      "Universities and colleges",
+      "Aberdeen (Scotland)",
+      "Carnegie, Andrew, 1835-1919"
+    ],
+    "lib_name_ssm": [
+      "Carnegie Corporation of New York"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "photographs"
+    ],
+    "lib_shelf_sim": [
+      "Flat Box 526"
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+      "Flat Box 526"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "[September 1906]"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "Aberdeen (Scotland)"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "Aberdeen (Scotland)"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c",
+      "http://id.loc.gov/authorities/names/n80044775",
+      "http://id.loc.gov/vocabulary/relators/cph",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/d2142d01-deaa-4a39-8dbd-72c4f148353f",
+      "http://id.worldcat.org/fast/1060593",
+      "http://id.worldcat.org/fast/1161597",
+      "http://id.library.columbia.edu/term/357e8bd4-65f7-4efb-b124-fc69d83b95c6",
+      "http://id.loc.gov/authorities/names/n50032468",
+      "http://id.loc.gov/authorities/names/n80079501",
+      "http://vocab.getty.edu/aat/300046300",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-RB"
+    ],
+    "lib_repo_short_ssim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_long_sim": [
+      "Rare Book & Manuscript Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Rare Book & Manuscript Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "lib_project_full_ssim": [
+      "Carnegie Digital Past and Future"
+    ],
+    "project_key_ssim": [
+      "carnegie_dpf"
+    ],
+    "lib_start_date_year_itsi": 1906,
+    "lib_end_date_year_itsi": 1906,
+    "lib_date_year_range_si": "1906-1906",
+    "lib_date_year_range_ss": "1906-1906",
+    "geo": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/72fcfd07-f7db-4a18-bdb2-beb0abce071c\",\"dc:title\":\"Carnegie Corporation of New York Records\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/4079753\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[{\"dc:type\":\"series\",\"dc:title\":\"Series X. Graphic Materials\",\"@id\":\"_:n0\",\"dc:hasPart\":{\"dc:type\":\"subseries\",\"dc:title\":\"X.A. Andrew Carnegie\",\"@id\":\"_:n1\"}}]}]",
+    "role_copyright_holder_ssim": [
+      "Carnegie Corporation of New York"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:489124",
+    "fedora_pid_uri_ssi": "info:fedora/cul:w9ghx3fgr0",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:w9ghx3fgr0/structMetadata/Andrew%20Carnegie%20during%20Quatercentenary%20Celebrations%20at%20the%20University%20of%20Aberdeen",
+    "proxyIn_ssi": "info:fedora/cul:w9ghx3fgr0",
+    "proxyFor_ssi": "ldpd:489124",
+    "index_ssi": "1",
+    "label_ssi": "Andrew Carnegie during Quatercentenary Celebrations at the University of Aberdeen"
+  }
+]

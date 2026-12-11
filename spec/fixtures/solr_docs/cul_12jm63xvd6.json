@@ -1,0 +1,238 @@
+[
+  {
+    "system_create_dtsi": "2019-11-11T21:01:11Z",
+    "system_modified_dtsi": "2026-08-16T16:10:58Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "GenericResource",
+    "id": "cul:12jm63xvd6",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.8\",\"dsCreateDate\":\"2026-08-16T16:10:58Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":741,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+DC+DC.8\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.7\",\"dsCreateDate\":\"2026-08-16T16:10:58Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":1202,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+RELS-EXT+RELS-EXT.7\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-INT\":{\"dsLabel\":null,\"dsVersionID\":\"RELS-INT.3\",\"dsCreateDate\":\"2024-12-29T00:03:16Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1330,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+RELS-INT+RELS-INT.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"content\":{\"dsLabel\":\"carlyle_002_0065.tif\",\"dsVersionID\":\"content.1\",\"dsCreateDate\":\"2026-08-16T16:10:58Z\",\"dsState\":\"A\",\"dsMIME\":\"image/tiff\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_PRESERVATION_BUCKET_NAME/RBML/RBML_Carlyle_Photo_Albums/RBML_Carlyle_Photo_Albums_001-a55186d5-6bf3-4afd-8fc7-09ad21d1019b/data/objects/carlyle_album02/carlyle_002_0065.tif\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2019-11-11T21:01:12Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":330,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2019-11-11T21:01:12Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.1\",\"dsCreateDate\":\"2026-01-07T21:42:25Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1631,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+descMetadata+descMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"thumbnail\":{\"dsLabel\":\"thumbnail.jpg\",\"dsVersionID\":\"thumbnail.0\",\"dsCreateDate\":\"2019-11-11T21:37:11Z\",\"dsState\":\"A\",\"dsMIME\":\"image/jpeg\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22453,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+thumbnail+thumbnail.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"access\":{\"dsLabel\":\"access.png\",\"dsVersionID\":\"access.1\",\"dsCreateDate\":\"2026-08-07T02:45:02Z\",\"dsState\":\"A\",\"dsMIME\":\"image/png\",\"dsFormatURI\":null,\"dsControlGroup\":\"E\",\"dsSize\":0,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"s3://PLACEHOLDER_ACCESS_BUCKET_NAME/managed-derivatives/67/87/ad/1b/6787ad1b-0480-4391-be9a-5a2b7a56157e/6787ad1b-0480-4391-be9a-5a2b7a56157e-access.png\",\"dsLocationType\":\"URL\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2026-01-07T21:42:25Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":999,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:12jm63xvd6+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Album 2. Page 31, recto\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:GenericResource\"],\"objCreateDate\":\"2019-11-11T21:01:11Z\",\"objLastModDate\":\"2026-08-16T16:10:58Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A12jm63xvd6/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3A12jm63xvd6/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Resource",
+      "http://pcdm.org/models#Object"
+    ],
+    "region_featured_ssim": "700,618,6188,6188",
+    "cul_member_of_ssim": "info:fedora/cul:5mkkwh72pn",
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-wnhm-gb71"
+    ],
+    "original_name_ssim": "/carlyle_album02/carlyle_002_0065.tif",
+    "has_model_ssim": "info:fedora/ldpd:GenericResource",
+    "is_constituent_of_ssim": "info:fedora/cul:2jm63xsm0n",
+    "all_text_teim": [
+      "Album 2. Page 31, recto",
+      "Carlyle Photo Albums",
+      "carlyle_002_0065.tif",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "carlyle_002_0065_001",
+      "cul:12jm63xvd6",
+      "6787ad1b-0480-4391-be9a-5a2b7a56157e"
+    ],
+    "dc_source_ssm": [
+      "/digital/preservation/RBML/RBML_Carlyle_Photo_Albums/RBML_Carlyle_Photo_Albums_001-a55186d5-6bf3-4afd-8fc7-09ad21d1019b/data/objects/carlyle_album02/carlyle_002_0065.tif"
+    ],
+    "dc_source_teim": [
+      "/digital/preservation/RBML/RBML_Carlyle_Photo_Albums/RBML_Carlyle_Photo_Albums_001-a55186d5-6bf3-4afd-8fc7-09ad21d1019b/data/objects/carlyle_album02/carlyle_002_0065.tif"
+    ],
+    "dc_title_ssm": [
+      "Album 2. Page 31, recto"
+    ],
+    "dc_title_teim": [
+      "Album 2. Page 31, recto"
+    ],
+    "dc_type_ssm": [
+      "StillImage"
+    ],
+    "dc_type_sim": [
+      "StillImage"
+    ],
+    "title_teim": [
+      "Album 2. Page 31, recto"
+    ],
+    "title_si": "ALBUM 2 PAGE 31 RECTO",
+    "title_display_ssm": [
+      "Album 2. Page 31, recto"
+    ],
+    "identifier_ssim": [
+      "carlyle_002_0065_001",
+      "6787ad1b-0480-4391-be9a-5a2b7a56157e"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "Album 2. Page 31, recto"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "6787ad1b-0480-4391-be9a-5a2b7a56157e",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "lib_project_full_ssim": [
+      "Carlyle Photo Albums"
+    ],
+    "project_key_ssim": [
+      "carlyle_photo"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "lib_filename_notes_ssm": [
+      "carlyle_002_0065.tif"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "resource"
+    ],
+    "index_type_label_ssi": [
+      "FILE ASSET"
+    ],
+    "structured_bsi": false,
+    "representative_generic_resource_pid_ssi": "cul:12jm63xvd6",
+    "fedora_pid_uri_ssi": "info:fedora/cul:12jm63xvd6",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "RELS-INT",
+      "access",
+      "accessControlMetadata",
+      "content",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "thumbnail"
+    ],
+    "access_control_levels_ssim": [
+      "Public Access"
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "rels_int_profile_tesim": "{\"info:fedora/cul:12jm63xvd6/access\":{\"rdf_type\":[\"http://pcdm.org/use#ServiceFile\"],\"extent\":[\"312629363\"]},\"info:fedora/cul:12jm63xvd6/content\":{\"extent\":[\"338203376\"],\"\":[\"urn:sha256:b20f10e79857f8bc672189e8a46984a43bb9f4fc1548a5e6a6340be0dfd2e254\",\"carlyle_002_0065.tif\"],\"image_length\":[\"7426\"],\"image_width\":[\"7590\"],\"orientation\":[\"top-left\"],\"foaf_zooming\":[\"info:fedora/cul:12jm63xvd6/thumbnail\"]},\"info:fedora/cul:12jm63xvd6/thumbnail\":{\"extent\":[\"22453\"],\"format\":[\"jpg\"],\"image_length\":[\"7426\"],\"image_width\":[\"7590\"]}}",
+    "extent_ssim": "338203376",
+    "fulltext_tesim": [
+
+    ],
+    "original_name_tesim": [
+      "carlyle_album02 carlyle_002_0065.tif"
+    ],
+    "image_width_isi": 7590,
+    "image_height_isi": 7426
+  }
+]

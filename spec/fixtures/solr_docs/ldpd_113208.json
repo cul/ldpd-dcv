@@ -1,0 +1,726 @@
+[
+  {
+    "system_create_dtsi": "2011-02-09T11:32:18Z",
+    "system_modified_dtsi": "2024-07-03T21:54:45Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "ldpd:113208",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.53\",\"dsCreateDate\":\"2024-07-03T21:45:14Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":634,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+DC+DC.53\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"RDF Statements about this object\",\"dsVersionID\":\"RELS-EXT.56\",\"dsCreateDate\":\"2024-07-03T21:54:45Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":\"info:fedora/fedora-system:FedoraRELSExt-1.0\",\"dsControlGroup\":\"X\",\"dsSize\":1032,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+RELS-EXT+RELS-EXT.56\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"descMetadata.4\",\"dsCreateDate\":\"2024-07-03T21:45:17Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3766,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+descMetadata+descMetadata.4\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.50\",\"dsCreateDate\":\"2024-07-03T21:45:14Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1608,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+hyacinth_core+hyacinth_core.50\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.3\",\"dsCreateDate\":\"2024-07-03T21:45:17Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":3102,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+structMetadata+structMetadata.3\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.39\",\"dsCreateDate\":\"2024-07-03T21:27:42Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":533,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+hyacinth_struct+hyacinth_struct.39\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2024-07-03T21:45:17Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"ldpd:113208+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"浦島 太郎\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2011-02-09T11:32:18Z\",\"objLastModDate\":\"2024-07-03T21:54:45Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A113208/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/ldpd%3A113208/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": "http://purl.oclc.org/NET/CUL/Aggregator",
+    "cul_member_of_ssim": "info:fedora/ldpd:112112",
+    "publisher_ssim": [
+      "info:fedora/cul:vmcvdnck2d",
+      "info:fedora/cul:ttdz08kq42"
+    ],
+    "ezid_doi_ssim": [
+      "doi:10.7916/D80307X2"
+    ],
+    "schema_image_ssim": "info:fedora/ldpd:143832",
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:j3tx95x8j7",
+    "all_text_teim": [
+      "浦島 太郎",
+      "Urashima Tarō",
+      "Starr Collections - General",
+      "Jewels in her crown",
+      "3882641",
+      "Urashima, Tarō (Legendary character)",
+      "books",
+      "NNC-EA",
+      "East Asian Library C.V. Starr East Asian Library",
+      "On double leaves, oriental style in a wooden case.",
+      "1550",
+      "Illustrated books",
+      "Kuzuoka, Nobuyoshi, 1629-1717",
+      "Call no. Special Collections PL770.A2 U73 1550",
+      "temp:f6139f8bd2af79729aaca9760e99c5e21b413341281368691b037173649c2371",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.worldcat.org/fast/967377",
+      "http://id.loc.gov/vocabulary/iso639-2/jpn",
+      "http://id.library.columbia.edu/term/d0642664-03aa-4dc4-8579-a9b04b23960f",
+      "http://id.loc.gov/authorities/names/no2015061435",
+      "http://id.worldcat.org/fast/1383379",
+      "http://vocab.getty.edu/aat/300028051",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "ldpd:113208",
+      "ldpd.treasures.021",
+      "jewels_uta",
+      "8338d152-67ad-4548-9fc3-77484f661131",
+      "prd.urashima.001"
+    ],
+    "dc_title_ssm": [
+      "浦島 太郎"
+    ],
+    "dc_title_teim": [
+      "浦島 太郎"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "浦島 太郎"
+    ],
+    "title_si": "浦島 太郎",
+    "title_display_ssm": [
+      "浦島 太郎"
+    ],
+    "identifier_ssim": [
+      "ldpd.treasures.021",
+      "jewels_uta",
+      "8338d152-67ad-4548-9fc3-77484f661131",
+      "prd.urashima.001"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+      "3882641"
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "type_of_resource_ssm": [
+      "still image",
+      "text"
+    ],
+    "physical_description_form_aat_ssm": [
+      "books"
+    ],
+    "physical_description_form_aat_sim": [
+      "books"
+    ],
+    "lib_format_ssm": [
+      "books"
+    ],
+    "lib_format_sim": [
+      "books"
+    ],
+    "physical_description_extent_teim": [
+      "2 v. : col. ill. ; 24 cm. (38 page images)"
+    ],
+    "physical_description_extent_ssm": [
+      "2 v. : col. ill. ; 24 cm. (38 page images)"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "primary_name_ssm": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "primary_name_sim": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "origin_info_date_created_ssm": [
+      "1550"
+    ],
+    "lib_text_genre_ssim": [
+      "Illustrated books"
+    ],
+    "lib_genre_ssim": [
+      "Illustrated books"
+    ],
+    "title_ssm": [
+      "浦島 太郎",
+      "Urashima Tarō"
+    ],
+    "alternative_title_ssm": [
+      "Urashima Tarō"
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "lib_name_teim": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "lib_all_subjects_ssm": [
+      "Urashima, Tarō (Legendary character)",
+      "Urashima Tarō"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Urashima, Tarō (Legendary character)",
+      "Urashima Tarō"
+    ],
+    "lib_name_ssm": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_shelf_sim": [
+      "Call no. Special Collections PL770.A2 U73 1550"
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+      "Call no. Special Collections PL770.A2 U73 1550"
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "1550"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "Japan"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "Japan"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "temp:f6139f8bd2af79729aaca9760e99c5e21b413341281368691b037173649c2371",
+      "http://id.loc.gov/vocabulary/relators/aut",
+      "http://id.worldcat.org/fast/967377",
+      "http://id.loc.gov/vocabulary/iso639-2/jpn",
+      "http://id.library.columbia.edu/term/d0642664-03aa-4dc4-8579-a9b04b23960f",
+      "http://id.loc.gov/authorities/names/no2015061435",
+      "http://id.worldcat.org/fast/1383379",
+      "http://vocab.getty.edu/aat/300028051",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-EA"
+    ],
+    "lib_repo_short_ssim": [
+      "East Asian Library"
+    ],
+    "lib_repo_long_sim": [
+      "C.V. Starr East Asian Library"
+    ],
+    "lib_repo_full_ssim": [
+      "C.V. Starr East Asian Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Starr Collections - General",
+      "Jewels in her crown"
+    ],
+    "lib_project_full_ssim": [
+      "Starr Collections - General",
+      "Jewels in her crown"
+    ],
+    "project_key_ssim": [
+      "starr_general",
+      "jewels_crown"
+    ],
+    "lib_start_date_year_itsi": 1550,
+    "lib_end_date_year_itsi": 1550,
+    "lib_date_year_range_si": "1550-1550",
+    "lib_date_year_range_ss": "1550-1550",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+      "Japanese"
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "role_author_ssim": [
+      "Kuzuoka, Nobuyoshi, 1629-1717"
+    ],
+    "lib_untyped_notes_ssm": [
+      "On double leaves, oriental style in a wooden case."
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "MULTIPART"
+    ],
+    "cul_number_of_members_isi": 38,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "ldpd:143832",
+    "fedora_pid_uri_ssi": "info:fedora/ldpd:113208",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[Box%20cover%20front]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143842",
+    "index_ssi": "1",
+    "label_ssi": "[Box cover front]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201%20cover%20front]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143852",
+    "index_ssi": "2",
+    "label_ssi": "[vol. 1 cover front]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%201]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143854",
+    "index_ssi": "3",
+    "label_ssi": "[vol. 1,\timage 1]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%202]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143856",
+    "index_ssi": "4",
+    "label_ssi": "[vol. 1,\timage 2]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%203]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143858",
+    "index_ssi": "5",
+    "label_ssi": "[vol. 1,\timage 3]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%204]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143860",
+    "index_ssi": "6",
+    "label_ssi": "[vol. 1,\timage 4]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%205]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143782",
+    "index_ssi": "7",
+    "label_ssi": "[vol. 1,\timage 5]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%206]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143784",
+    "index_ssi": "8",
+    "label_ssi": "[vol. 1,\timage 6]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%207]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143786",
+    "index_ssi": "9",
+    "label_ssi": "[vol. 1,\timage 7]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%208]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143788",
+    "index_ssi": "10",
+    "label_ssi": "[vol. 1,\timage 8]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%209]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143790",
+    "index_ssi": "11",
+    "label_ssi": "[vol. 1,\timage 9]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2010]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143792",
+    "index_ssi": "12",
+    "label_ssi": "[vol. 1,\timage 10]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2011]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143794",
+    "index_ssi": "13",
+    "label_ssi": "[vol. 1,\timage 11]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2012]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143796",
+    "index_ssi": "14",
+    "label_ssi": "[vol. 1,\timage 12]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2013]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143798",
+    "index_ssi": "15",
+    "label_ssi": "[vol. 1,\timage 13]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2014]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143800",
+    "index_ssi": "16",
+    "label_ssi": "[vol. 1,\timage 14]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2015]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143802",
+    "index_ssi": "17",
+    "label_ssi": "[vol. 1,\timage 15]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2016]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143804",
+    "index_ssi": "18",
+    "label_ssi": "[vol. 1,\timage 16]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201,%09image%2017]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143806",
+    "index_ssi": "19",
+    "label_ssi": "[vol. 1,\timage 17]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%201%20cover%20back]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143808",
+    "index_ssi": "20",
+    "label_ssi": "[vol. 1 cover back]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202%20cover%20front]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143810",
+    "index_ssi": "21",
+    "label_ssi": "[vol. 2 cover front]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%201]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143812",
+    "index_ssi": "22",
+    "label_ssi": "[vol. 2,\timage 1]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%202]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143814",
+    "index_ssi": "23",
+    "label_ssi": "[vol. 2,\timage 2]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%203]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143816",
+    "index_ssi": "24",
+    "label_ssi": "[vol. 2,\timage 3]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%204]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143818",
+    "index_ssi": "25",
+    "label_ssi": "[vol. 2,\timage 4]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%205]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143820",
+    "index_ssi": "26",
+    "label_ssi": "[vol. 2,\timage 5]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%206]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143822",
+    "index_ssi": "27",
+    "label_ssi": "[vol. 2,\timage 6]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%207]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143824",
+    "index_ssi": "28",
+    "label_ssi": "[vol. 2,\timage 7]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%208]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143826",
+    "index_ssi": "29",
+    "label_ssi": "[vol. 2,\timage 8]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%209]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143828",
+    "index_ssi": "30",
+    "label_ssi": "[vol. 2,\timage 9]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2010]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143830",
+    "index_ssi": "31",
+    "label_ssi": "[vol. 2,\timage 10]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2011]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143832",
+    "index_ssi": "32",
+    "label_ssi": "[vol. 2,\timage 11]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2012]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143834",
+    "index_ssi": "33",
+    "label_ssi": "[vol. 2,\timage 12]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2013]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143836",
+    "index_ssi": "34",
+    "label_ssi": "[vol. 2,\timage 13]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2014]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143838",
+    "index_ssi": "35",
+    "label_ssi": "[vol. 2,\timage 14]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202,%09image%2015]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143840",
+    "index_ssi": "36",
+    "label_ssi": "[vol. 2,\timage 15]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[vol.%202%20cover%20back]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143780",
+    "index_ssi": "37",
+    "label_ssi": "[vol. 2 cover back]"
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/ldpd:113208/structMetadata/[Box%20cover%20back]",
+    "proxyIn_ssi": "info:fedora/ldpd:113208",
+    "proxyFor_ssi": "ldpd:143844",
+    "index_ssi": "38",
+    "label_ssi": "[Box cover back]"
+  }
+]

@@ -1,0 +1,305 @@
+[
+  {
+    "system_create_dtsi": "2020-02-21T08:03:45Z",
+    "system_modified_dtsi": "2025-12-25T11:26:50Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:w9ghx3fh8p",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.11\",\"dsCreateDate\":\"2025-12-25T11:26:50Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":750,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+DC+DC.11\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.8\",\"dsCreateDate\":\"2025-12-25T11:26:49Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":896,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+RELS-EXT+RELS-EXT.8\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.7\",\"dsCreateDate\":\"2025-12-25T11:26:49Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2086,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+hyacinth_core+hyacinth_core.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2020-02-21T08:03:45Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.7\",\"dsCreateDate\":\"2025-12-25T11:26:50Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4161,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+descMetadata+descMetadata.7\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.1\",\"dsCreateDate\":\"2024-06-26T07:56:46Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:w9ghx3fh8p+accessControlMetadata+accessControlMetadata.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/ldpd:ContentAggregator\",\"info:fedora/fedora-system:FedoraObject-3.0\"],\"objCreateDate\":\"2020-02-21T08:03:45Z\",\"objLastModDate\":\"2025-12-25T11:26:50Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw9ghx3fh8p/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aw9ghx3fh8p/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-j6m8-a862"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:4b8gtht95q",
+    "all_text_teim": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857",
+      "France in the Americas",
+      "14434584",
+      "Communism--Illinois",
+      "Communism--Missouri",
+      "French--Illinois",
+      "French--Missouri",
+      "Icarian Community",
+      "books",
+      "Cover title.",
+      "Signed: Mercadier, le Président; Vogel, le Secrétaire.",
+      "1857",
+      "Communauté Icarienne, St. Louis, Mo. La Gérance",
+      "Mercadier",
+      "Vogel",
+      "temp:8f3548e98e6e80d2e5c140ea841dcf6ad7eb8234f6e379128059e3e157eeba18",
+      "temp:e5b1306829553751f5e29d7a7eeec459c490484f32f87059556c63fa9ea821cb",
+      "temp:408cdb35a77b9aa91a6af0a84acf2507de074342852ef5994a7f9ba15065e94c",
+      "http://id.loc.gov/vocabulary/iso639-2/fre",
+      "temp:b24a2ac857876a3a0d6d0234898f7a2c82e2070e9189e3f4f3c8eab7df48d2f0",
+      "temp:8151997bc674bb5da370f0fed831728d270114a6f52d0e93c3c6781101c8b2a6",
+      "temp:61b4346442bca0eed65e223b844ed6995910e51d36b5ddf04a488e84f621e3a3",
+      "temp:b9bbd3d2148a723552e8868f82560320ff45850c7ebd609a52cbc38978273b11",
+      "temp:bf4f318ce4f2f3819229e0727bfc68e7476a3d81dac0c1cb0a6ba6c3398ae4a8",
+      "http://id.loc.gov/vocabulary/graphicMaterials/tgm001221",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "clio14434584",
+      "cul:w9ghx3fh8p",
+      "31e4507f-ab52-4a7c-8c5e-167d65ec1969"
+    ],
+    "dc_title_ssm": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857"
+    ],
+    "dc_title_teim": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857"
+    ],
+    "title_si": "COMPTERENDU DE LA GERANCE A LA COMMUNAUTE ICARIENNE A SAINTLOUIS SUR LA SITUATION MORALE ET MATERIELLE  DE LA COMMUNAUTE PENDANT LES MOIS DE NOVEMBRE ET DECEMBRE 1856 ET LES MOIS DE JANVIER ET FEVRIER 1857",
+    "title_display_ssm": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857"
+    ],
+    "identifier_ssim": [
+      "clio14434584",
+      "31e4507f-ab52-4a7c-8c5e-167d65ec1969"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+      "14434584"
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_topic_sim": [
+      "French--Missouri"
+    ],
+    "subject_topic_ssm": [
+      "French--Missouri"
+    ],
+    "type_of_resource_ssm": [
+      "text"
+    ],
+    "physical_description_form_aat_ssm": [
+      "books"
+    ],
+    "physical_description_form_aat_sim": [
+      "books"
+    ],
+    "lib_format_ssm": [
+      "books"
+    ],
+    "lib_format_sim": [
+      "books"
+    ],
+    "physical_description_extent_teim": [
+      "24 pages ; 19 cm"
+    ],
+    "physical_description_extent_ssm": [
+      "24 pages ; 19 cm"
+    ],
+    "primary_name_ssm": [
+      "Communauté Icarienne, St. Louis, Mo. La Gérance"
+    ],
+    "primary_name_sim": [
+      "Communauté Icarienne, St. Louis, Mo. La Gérance"
+    ],
+    "origin_info_date_issued_ssm": [
+      "1857"
+    ],
+    "origin_info_publisher_ssm": [
+      "L'Auteur"
+    ],
+    "lib_publisher_ssm": [
+      "L'Auteur"
+    ],
+    "title_ssm": [
+      "Compte-rendu de la Gérance à la Communauté Icarienne, à Saint-Louis, sur la situation morale et matérielle : de la communauté pendant les mois de novembre et décembre 1856 et les mois de janvier et février 1857"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "31e4507f-ab52-4a7c-8c5e-167d65ec1969",
+    "archive_org_identifier_ssi": "ldpd_14434584_000",
+    "archive_org_identifiers_json_ss": "[{\"displayLabel\":\"Internet Archive\",\"id\":\"ldpd_14434584_000\"}]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+      "Communauté Icarienne, St. Louis, Mo. La Gérance",
+      "Mercadier",
+      "Vogel"
+    ],
+    "lib_name_teim": [
+      "Communauté Icarienne, St. Louis, Mo. La Gérance",
+      "Mercadier",
+      "Vogel"
+    ],
+    "lib_all_subjects_ssm": [
+      "Communism--Illinois",
+      "Communism--Missouri",
+      "French--Illinois",
+      "French--Missouri",
+      "Icarian Community"
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Communism--Illinois",
+      "Communism--Missouri",
+      "French--Illinois",
+      "French--Missouri",
+      "Icarian Community"
+    ],
+    "lib_name_ssm": [
+      "Communauté Icarienne, St. Louis, Mo. La Gérance",
+      "Mercadier",
+      "Vogel"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "books"
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "1857"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+      "http://www.columbia.edu/cgi-bin/cul/resolve?clio14434584"
+    ],
+    "location_url_json_ss": "[{\"displayLabel\":\"Internet Archive\",\"url\":\"http://www.columbia.edu/cgi-bin/cul/resolve?clio14434584\"}]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+      "Paris"
+    ],
+    "origin_info_place_for_display_ssm": [
+      "Paris"
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "temp:8f3548e98e6e80d2e5c140ea841dcf6ad7eb8234f6e379128059e3e157eeba18",
+      "temp:e5b1306829553751f5e29d7a7eeec459c490484f32f87059556c63fa9ea821cb",
+      "temp:408cdb35a77b9aa91a6af0a84acf2507de074342852ef5994a7f9ba15065e94c",
+      "http://id.loc.gov/vocabulary/iso639-2/fre",
+      "temp:b24a2ac857876a3a0d6d0234898f7a2c82e2070e9189e3f4f3c8eab7df48d2f0",
+      "temp:8151997bc674bb5da370f0fed831728d270114a6f52d0e93c3c6781101c8b2a6",
+      "temp:61b4346442bca0eed65e223b844ed6995910e51d36b5ddf04a488e84f621e3a3",
+      "temp:b9bbd3d2148a723552e8868f82560320ff45850c7ebd609a52cbc38978273b11",
+      "temp:bf4f318ce4f2f3819229e0727bfc68e7476a3d81dac0c1cb0a6ba6c3398ae4a8",
+      "http://id.loc.gov/vocabulary/graphicMaterials/tgm001221",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "France in the Americas"
+    ],
+    "lib_project_full_ssim": [
+      "France in the Americas"
+    ],
+    "project_key_ssim": [
+      "france_in_the_americas"
+    ],
+    "lib_start_date_year_itsi": 1857,
+    "lib_end_date_year_itsi": 1857,
+    "lib_date_year_range_si": "1857-1857",
+    "lib_date_year_range_ss": "1857-1857",
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+      "French"
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "lib_untyped_notes_ssm": [
+      "Cover title.",
+      "Signed: Mercadier, le Président; Vogel, le Secrétaire."
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "EMPTY"
+    ],
+    "cul_number_of_members_isi": 0,
+    "structured_bsi": false,
+    "fedora_pid_uri_ssi": "info:fedora/cul:w9ghx3fh8p",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false
+  }
+]

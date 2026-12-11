@@ -1,0 +1,214 @@
+[
+  {
+    "system_create_dtsi": "2016-11-23T21:09:12Z",
+    "system_modified_dtsi": "2025-07-30T17:35:10Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "Concept",
+    "id": "cul:j9kd51c5qb",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.46\",\"dsCreateDate\":\"2025-07-30T17:35:10Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":478,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+DC+DC.46\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.78\",\"dsCreateDate\":\"2025-07-30T17:35:10Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":2034,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+RELS-EXT+RELS-EXT.78\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.15\",\"dsCreateDate\":\"2021-01-16T18:05:36Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2287,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+hyacinth_core+hyacinth_core.15\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.0\",\"dsCreateDate\":\"2016-11-28T21:36:04Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":2,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+hyacinth_struct+hyacinth_struct.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.31\",\"dsCreateDate\":\"2025-07-30T17:35:10Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1181,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+descMetadata+descMetadata.31\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descriptionText\":{\"dsLabel\":\"Textual Description of Concept\",\"dsVersionID\":\"descriptionText.2\",\"dsCreateDate\":\"2025-07-30T17:35:10Z\",\"dsState\":\"A\",\"dsMIME\":\"application/octet-stream\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":961,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+descriptionText+descriptionText.2\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2025-07-30T17:35:10Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":884,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:j9kd51c5qb+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"Sites\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:Concept\"],\"objCreateDate\":\"2016-11-23T21:09:12Z\",\"objLastModDate\":\"2025-07-30T17:35:10Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aj9kd51c5qb/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aj9kd51c5qb/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "abstract_ssim": "Welcome to the Archives of the Columbia University Record, a regular publication of what is now known as Columbia's Office of Communications and Public Affairs. Beginning as the University Record (September 1973-May 1975) and continuing to this day as the Columbia University Record (July 1975-present), this important university-wide publication is an incredibly rich resource of past Columbia activities, events, scientific research, trustee and faculty appointments, awards and honors, libraries news, departmental achievements, budget and financial reporting, faculty and staff updates, as well as containing informative profiles of campus personalities from 1973 to the present. Additionally, from 1980-Fall 2002 The Record regularly published a calendar of campus events which are not necessarily recorded elsewhere. Additional increments of recent printed issues (2016 and onwards) will be periodically digitized and added to the Archive in coming years.",
+    "description_ssim": "info:fedora/cul:j9kd51c5qb/descriptionText",
+    "ezid_doi_ssim": [
+      "doi:10.7916/D8183721"
+    ],
+    "short_title_ssim": "Sites",
+    "slug_ssim": "sites",
+    "has_model_ssim": "info:fedora/ldpd:Concept",
+    "is_constituent_of_ssim": "info:fedora/cul:np5hqbzkwx",
+    "all_text_teim": [
+      "Sites",
+      "Publish Targets",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "dc_identifier_ssim": [
+      "cul:j9kd51c5qb",
+      "47a873a3-205f-4320-8ff7-f6a58f39547e"
+    ],
+    "dc_title_ssm": [
+      "Sites"
+    ],
+    "dc_title_teim": [
+      "Sites"
+    ],
+    "dc_type_ssm": [
+      "Publish Target"
+    ],
+    "dc_type_sim": [
+      "Publish Target"
+    ],
+    "title_teim": [
+      "Sites"
+    ],
+    "title_si": "SITES",
+    "title_display_ssm": [
+      "Sites"
+    ],
+    "identifier_ssim": [
+      "47a873a3-205f-4320-8ff7-f6a58f39547e"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "title_ssm": [
+      "Sites"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "hyacinth_uuid_ssi": "47a873a3-205f-4320-8ff7-f6a58f39547e",
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+
+    ],
+    "collection_key_ssim": [
+
+    ],
+    "lib_name_sim": [
+
+    ],
+    "lib_name_teim": [
+
+    ],
+    "lib_all_subjects_ssm": [
+
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+
+    ],
+    "lib_name_ssm": [
+
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_format_sim": [
+
+    ],
+    "lib_genre_ssim": [
+
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "Publish Targets"
+    ],
+    "lib_project_full_ssim": [
+      "Publish Targets"
+    ],
+    "project_key_ssim": [
+      "publish_targets"
+    ],
+    "geo": [
+
+    ],
+    "language_language_term_text_ssim": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "copyright_statement_ssi": null,
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "concept"
+    ],
+    "index_type_label_ssi": [
+      "EMPTY"
+    ],
+    "cul_number_of_members_isi": 0,
+    "structured_bsi": false,
+    "fedora_pid_uri_ssi": "info:fedora/cul:j9kd51c5qb",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "descriptionText",
+      "hyacinth_core",
+      "hyacinth_struct"
+    ],
+    "access_control_levels_ssim": [
+
+    ],
+    "access_control_permissions_bsi": false,
+    "access_control_embargo_dtsi": null,
+    "access_control_affiliations_ssim": [
+
+    ],
+    "access_control_locations_ssim": [
+
+    ],
+    "suppress_in_random_bsi": false,
+    "description_text_ssm": "Welcome to the Archives of the Columbia University Record, a regular publication of what is now known as Columbia's Office of Communications and Public Affairs. Beginning as the University Record (September 1973-May 1975) and continuing to this day as the Columbia University Record (July 1975-present), this important university-wide publication is an incredibly rich resource of past Columbia activities, events, scientific research, trustee and faculty appointments, awards and honors, libraries news, departmental achievements, budget and financial reporting, faculty and staff updates, as well as containing informative profiles of campus personalities from 1973 to the present. Additionally, from 1980-Fall 2002 The Record regularly published a calendar of campus events which are not necessarily recorded elsewhere. Additional increments of recent printed issues (2016 and onwards) will be periodically digitized and added to the Archive in coming years."
+  }
+]

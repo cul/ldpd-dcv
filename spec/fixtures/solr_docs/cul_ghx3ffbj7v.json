@@ -1,0 +1,327 @@
+[
+  {
+    "system_create_dtsi": "2020-04-30T21:27:33Z",
+    "system_modified_dtsi": "2020-05-01T21:41:01Z",
+    "object_state_ssi": "A",
+    "active_fedora_model_ssi": "ContentAggregator",
+    "id": "cul:ghx3ffbj7v",
+    "object_profile_ssm": "{\"datastreams\":{\"DC\":{\"dsLabel\":\"Dublin Core Record for this object\",\"dsVersionID\":\"DC.3\",\"dsCreateDate\":\"2020-05-01T21:41:01Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":\"http://www.openarchives.org/OAI/2.0/oai_dc/\",\"dsControlGroup\":\"X\",\"dsSize\":564,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+DC+DC.3\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"RELS-EXT\":{\"dsLabel\":\"Fedora Object-to-Object Relationship Metadata\",\"dsVersionID\":\"RELS-EXT.3\",\"dsCreateDate\":\"2020-05-01T21:41:01Z\",\"dsState\":\"A\",\"dsMIME\":\"application/rdf+xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"X\",\"dsSize\":896,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+RELS-EXT+RELS-EXT.3\",\"dsLocationType\":null,\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_core\":{\"dsLabel\":\"hyacinth_core\",\"dsVersionID\":\"hyacinth_core.0\",\"dsCreateDate\":\"2020-04-30T21:27:33Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":1940,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+hyacinth_core+hyacinth_core.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"hyacinth_struct\":{\"dsLabel\":\"hyacinth_struct\",\"dsVersionID\":\"hyacinth_struct.1\",\"dsCreateDate\":\"2020-04-30T21:39:56Z\",\"dsState\":\"A\",\"dsMIME\":\"application/json\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":18,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+hyacinth_struct+hyacinth_struct.1\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"descMetadata\":{\"dsLabel\":\"descMetadata\",\"dsVersionID\":\"descMetadata.0\",\"dsCreateDate\":\"2020-05-01T21:41:01Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":4579,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+descMetadata+descMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"structMetadata\":{\"dsLabel\":null,\"dsVersionID\":\"structMetadata.0\",\"dsCreateDate\":\"2020-05-01T21:41:01Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":170,\"dsVersionable\":true,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+structMetadata+structMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"},\"accessControlMetadata\":{\"dsLabel\":\"accessControlMetadata\",\"dsVersionID\":\"accessControlMetadata.0\",\"dsCreateDate\":\"2020-05-01T21:41:01Z\",\"dsState\":\"A\",\"dsMIME\":\"text/xml\",\"dsFormatURI\":null,\"dsControlGroup\":\"M\",\"dsSize\":22,\"dsVersionable\":false,\"dsInfoType\":null,\"dsLocation\":\"cul:ghx3ffbj7v+accessControlMetadata+accessControlMetadata.0\",\"dsLocationType\":\"INTERNAL_ID\",\"dsChecksumType\":\"DISABLED\",\"dsChecksum\":\"none\"}},\"objLabel\":\"A. Isaacs \\u0026 Co. Bill or receipt\",\"objOwnerId\":\"fedoraAdmin\",\"objModels\":[\"info:fedora/fedora-system:FedoraObject-3.0\",\"info:fedora/ldpd:ContentAggregator\"],\"objCreateDate\":\"2020-04-30T21:27:33Z\",\"objLastModDate\":\"2020-05-01T21:41:01Z\",\"objDissIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aghx3ffbj7v/methods/fedora-system%3A3/viewMethodIndex\",\"objItemIndexViewURL\":\"http://repository.cul.columbia.edu:8080/fedora/objects/cul%3Aghx3ffbj7v/methods/fedora-system%3A3/viewItemIndex\",\"objState\":\"A\"}",
+    "rdf_type_ssim": [
+      "http://purl.oclc.org/NET/CUL/Aggregator",
+      "http://pcdm.org/models#Object"
+    ],
+    "publisher_ssim": "info:fedora/cul:vmcvdnck2d",
+    "ezid_doi_ssim": [
+      "doi:10.7916/d8-wzj7-my58"
+    ],
+    "has_model_ssim": "info:fedora/ldpd:ContentAggregator",
+    "is_constituent_of_ssim": "info:fedora/cul:vx0k6djkd2",
+    "all_text_teim": [
+      "A. Isaacs & Co. Bill or receipt",
+      "John H. Yardley Collection of Architectural Letterheads",
+      "United States New York New York (N.Y.) Manhattan 58 Beekman Street",
+      "United States",
+      "New York",
+      "Manhattan",
+      "New York (N.Y.)",
+      "58 Beekman Street",
+      "Buildings",
+      "A. Isaacs & Co.",
+      "printed ephemera",
+      "NNC-A",
+      "Avery Library Avery Architectural & Fine Arts Library",
+      "English",
+      "1892",
+      "Yardley, John H., 1945-2006",
+      "http://id.library.columbia.edu/term/2fe2380f-aa07-4168-b099-ff93977806f5",
+      "temp:62acd64b8d1f4322c323fa12cdc1759c30ebc5410def7c81a9857daf1743edc0",
+      "http://id.loc.gov/vocabulary/relators/isb",
+      "http://id.loc.gov/authorities/names/no2014134625",
+      "http://id.loc.gov/vocabulary/relators/col",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/12c8f9a0-9a61-4cce-a09a-ceeb7ddf4f06",
+      "http://id.worldcat.org/fast/840962",
+      "temp:837b5eb6688e0209d4666529187f0cfb0b0d8728081bfb9ef6ab6dbd1b8ae248",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300264821"
+    ],
+    "dc_identifier_ssim": [
+      "ave_yardley_00013",
+      "cul:ghx3ffbj7v",
+      "59ee5a4e-5cac-4f6b-b10b-04a9bcca0563"
+    ],
+    "dc_title_ssm": [
+      "A. Isaacs & Co. Bill or receipt"
+    ],
+    "dc_title_teim": [
+      "A. Isaacs & Co. Bill or receipt"
+    ],
+    "dc_type_ssm": [
+      "InteractiveResource"
+    ],
+    "dc_type_sim": [
+      "InteractiveResource"
+    ],
+    "title_teim": [
+      "A. Isaacs & Co. Bill or receipt"
+    ],
+    "title_si": "A ISAACS  CO BILL OR RECEIPT",
+    "title_display_ssm": [
+      "A. Isaacs & Co. Bill or receipt"
+    ],
+    "lib_collection_ssm": [
+      "John H. Yardley Collection of Architectural Letterheads"
+    ],
+    "identifier_ssim": [
+      "ave_yardley_00013",
+      "59ee5a4e-5cac-4f6b-b10b-04a9bcca0563"
+    ],
+    "accession_number_ssm": [
+
+    ],
+    "clio_ssim": [
+
+    ],
+    "abstract_ssm": [
+
+    ],
+    "table_of_contents_ssm": [
+
+    ],
+    "subject_hierarchical_geographic_country_ssim": [
+      "United States"
+    ],
+    "subject_hierarchical_geographic_state_ssim": [
+      "New York"
+    ],
+    "subject_hierarchical_geographic_borough_ssim": [
+      "Manhattan"
+    ],
+    "subject_hierarchical_geographic_city_ssim": [
+      "New York (N.Y.)"
+    ],
+    "subject_hierarchical_geographic_street_ssim": [
+      "58 Beekman Street"
+    ],
+    "subject_topic_sim": [
+      "Buildings"
+    ],
+    "subject_topic_ssm": [
+      "Buildings"
+    ],
+    "subject_geographic_sim": [
+      "New York (N.Y.)"
+    ],
+    "type_of_resource_ssm": [
+      "still image"
+    ],
+    "physical_description_form_aat_ssm": [
+      "printed ephemera"
+    ],
+    "physical_description_form_aat_sim": [
+      "printed ephemera"
+    ],
+    "lib_format_ssm": [
+      "printed ephemera"
+    ],
+    "lib_format_sim": [
+      "printed ephemera"
+    ],
+    "physical_description_digital_origin_ssm": [
+      "reformatted digital"
+    ],
+    "primary_name_ssm": [
+      "A. Isaacs & Co."
+    ],
+    "primary_name_sim": [
+      "A. Isaacs & Co."
+    ],
+    "language_language_term_text_ssim": [
+      "English"
+    ],
+    "origin_info_date_created_ssm": [
+      "1892"
+    ],
+    "title_ssm": [
+      "A. Isaacs & Co. Bill or receipt"
+    ],
+    "alternative_title_ssm": [
+
+    ],
+    "archive_org_identifier_ssi": null,
+    "archive_org_identifiers_json_ss": "[]",
+    "archives_space_identifier_ssim": [
+
+    ],
+    "lib_collection_sim": [
+      "John H. Yardley Collection of Architectural Letterheads"
+    ],
+    "collection_key_ssim": [
+      "9575911"
+    ],
+    "lib_name_sim": [
+      "A. Isaacs & Co.",
+      "Yardley, John H., 1945-2006"
+    ],
+    "lib_name_teim": [
+      "A. Isaacs & Co.",
+      "Yardley, John H., 1945-2006"
+    ],
+    "lib_all_subjects_ssm": [
+      "Buildings",
+      "New York (N.Y.)",
+      "A. Isaacs & Co."
+    ],
+    "durst_subjects_ssim": [
+
+    ],
+    "lib_all_subjects_teim": [
+      "Buildings",
+      "New York (N.Y.)",
+      "A. Isaacs & Co."
+    ],
+    "lib_name_ssm": [
+      "A. Isaacs & Co.",
+      "Yardley, John H., 1945-2006"
+    ],
+    "lib_author_sim": [
+
+    ],
+    "lib_recipient_sim": [
+
+    ],
+    "lib_genre_ssim": [
+      "printed ephemera"
+    ],
+    "lib_shelf_sim": [
+
+    ],
+    "lib_shelf_box_sim": null,
+    "lib_shelf_folder_sim": null,
+    "location_shelf_locator_ssm": [
+
+    ],
+    "lib_enumeration_ssim": [
+
+    ],
+    "lib_sublocation_sim": [
+
+    ],
+    "lib_sublocation_ssm": [
+
+    ],
+    "lib_date_textual_ssm": [
+      "1892"
+    ],
+    "lib_item_in_context_url_ssm": [
+
+    ],
+    "lib_non_item_in_context_url_ssm": [
+
+    ],
+    "location_url_json_ss": "[]",
+    "lib_project_url_ssm": [
+      "http://www.columbia.edu/cgi-bin/cul/resolve?clio10976901"
+    ],
+    "origin_info_place_ssm": [
+
+    ],
+    "origin_info_place_for_display_ssm": [
+
+    ],
+    "classification_other_ssim": [
+
+    ],
+    "value_uri_ssim": [
+      "http://id.library.columbia.edu/term/2fe2380f-aa07-4168-b099-ff93977806f5",
+      "temp:62acd64b8d1f4322c323fa12cdc1759c30ebc5410def7c81a9857daf1743edc0",
+      "http://id.loc.gov/vocabulary/relators/isb",
+      "http://id.loc.gov/authorities/names/no2014134625",
+      "http://id.loc.gov/vocabulary/relators/col",
+      "http://id.loc.gov/vocabulary/iso639-2/eng",
+      "http://id.library.columbia.edu/term/12c8f9a0-9a61-4cce-a09a-ceeb7ddf4f06",
+      "http://id.worldcat.org/fast/840962",
+      "temp:837b5eb6688e0209d4666529187f0cfb0b0d8728081bfb9ef6ab6dbd1b8ae248",
+      "http://id.loc.gov/authorities/names/n79007751",
+      "http://vocab.getty.edu/aat/300264821",
+      "http://id.loc.gov/vocabulary/iso639-2/eng"
+    ],
+    "lib_repo_code_ssim": [
+      "NNC-A"
+    ],
+    "lib_repo_short_ssim": [
+      "Avery Library"
+    ],
+    "lib_repo_long_sim": [
+      "Avery Architectural & Fine Arts Library"
+    ],
+    "lib_repo_full_ssim": [
+      "Avery Architectural & Fine Arts Library, Columbia University"
+    ],
+    "lib_repo_text_ssm": null,
+    "lib_project_short_ssim": [
+      "John H. Yardley Collection of Architectural Letterheads"
+    ],
+    "lib_project_full_ssim": [
+      "John H. Yardley Collection of Architectural Letterheads"
+    ],
+    "project_key_ssim": [
+
+    ],
+    "lib_start_date_year_itsi": 1892,
+    "lib_end_date_year_itsi": 1892,
+    "lib_date_year_range_si": "1892-1892",
+    "lib_date_year_range_ss": "1892-1892",
+    "geo": [
+
+    ],
+    "language_language_term_code_ssim": [
+
+    ],
+    "archival_context_json_ss": "[{\"@context\":{\"dc\":\"http://purl.org/dc/terms/\"},\"@id\":\"http://id.library.columbia.edu/term/2fe2380f-aa07-4168-b099-ff93977806f5\",\"dc:title\":\"John H. Yardley Collection of Architectural Letterheads\",\"dc:bibliographicCitation\":{\"@id\":\"https://clio.columbia.edu/catalog/9575911\",\"@type\":\"dc:BibliographicResource\"},\"dc:coverage\":[]}]",
+    "role_issuing_body_ssim": [
+      "A. Isaacs & Co."
+    ],
+    "role_collector_ssim": [
+      "Yardley, John H., 1945-2006"
+    ],
+    "copyright_statement_ssi": "http://rightsstatements.org/vocab/NoC-US/1.0/",
+    "search_scope_ssi": null,
+    "reading_room_ssim": [
+
+    ],
+    "descriptor_ssi": [
+      "mods"
+    ],
+    "format_ssi": [
+      "multipartitem"
+    ],
+    "index_type_label_ssi": [
+      "SINGLE PART"
+    ],
+    "cul_number_of_members_isi": 1,
+    "structured_bsi": true,
+    "representative_generic_resource_pid_ssi": "cul:r7sqv9s6ph",
+    "fedora_pid_uri_ssi": "info:fedora/cul:ghx3ffbj7v",
+    "datastreams_ssim": [
+      "DC",
+      "RELS-EXT",
+      "accessControlMetadata",
+      "descMetadata",
+      "hyacinth_core",
+      "hyacinth_struct",
+      "structMetadata"
+    ]
+  },
+  {
+    "type_ssim": [
+      "http://www.openarchives.org/ore/terms/Proxy",
+      "http://www.shared-canvas.org/ns/Canvas"
+    ],
+    "id": "info:fedora/cul:ghx3ffbj7v/structMetadata/Recto",
+    "proxyIn_ssi": "info:fedora/cul:ghx3ffbj7v",
+    "proxyFor_ssi": "cul:r7sqv9s6ph",
+    "index_ssi": "1",
+    "label_ssi": "Recto"
+  }
+]
