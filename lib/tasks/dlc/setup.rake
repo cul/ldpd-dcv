@@ -100,7 +100,7 @@ namespace :dlc do
 
     desc 'Set up sample users for local development'
     task sample_users: :environment do
-      abort 'Sample users are for development only.' if Rails.env.production?
+      abort 'Sample users are for development only.' unless Rails.env.development?
 
       [
         { uid: 'testuser', email: 'testuser@example.com' },
