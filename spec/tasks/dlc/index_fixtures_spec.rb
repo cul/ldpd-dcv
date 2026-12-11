@@ -16,21 +16,16 @@ RSpec.describe 'dlc:index:fixtures' do # rubocop:disable RSpec/DescribeClass
     allow(Dlc::Solr).to receive_messages(add: nil, commit: nil, delete_all: nil, count: 3)
   end
 
-  # Run the task with the dir/clear options in env, restoring ENV afterwards. A task runs once per
-  # process unless re-enabled.
-  around do |example|
-    saved = ENV.to_h.slice('dir', 'clear')
-    example.run
-  ensure
-    ENV.delete('dir')
-    ENV.delete('clear')
-    ENV.update(saved)
+  # A task runs once per process unless re-enabled.
+  after do
     task.reenable
     FileUtils.remove_entry(dir)
   end
 
+  # Run the task with only the dir/clear options in env set. stub_const swaps ENV for a plain Hash
+  # for this example alone, so nothing needs restoring afterwards.
   def run_task
-    env.each { |name, value| ENV[name] = value }
+    stub_const('ENV', ENV.to_h.except('dir', 'clear').merge(env))
     task.invoke
   end
 
@@ -45,7 +40,7 @@ RSpec.describe 'dlc:index:fixtures' do # rubocop:disable RSpec/DescribeClass
     expect(Dlc::Solr).to have_received(:commit)
   end
 
-  it 'keeps what is already in the core' do
+  it 'does not perform any deletion operations on solr core documents' do
     expect { run_task }.to output.to_stdout
     expect(Dlc::Solr).not_to have_received(:delete_all)
   end
@@ -69,7 +64,7 @@ RSpec.describe 'dlc:index:fixtures' do # rubocop:disable RSpec/DescribeClass
   context 'with clear set to anything but true' do
     let(:env) { { 'dir' => dir, 'clear' => 'yes' } }
 
-    it 'keeps what is already in the core' do
+    it 'does not perform any deletion operations on solr core documents' do
       expect { run_task }.to output.to_stdout
       expect(Dlc::Solr).not_to have_received(:delete_all)
     end

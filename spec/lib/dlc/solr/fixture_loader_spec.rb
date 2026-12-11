@@ -21,8 +21,8 @@ RSpec.describe Dlc::Solr::FixtureLoader do
 
   after { FileUtils.remove_entry(dir) }
 
-  def write_file(name, content)
-    path = File.join(dir, name)
+  def write_file(dest_dir, name, content)
+    path = File.join(dest_dir, name)
     File.write(path, content.is_a?(String) ? content : JSON.generate(content))
     path
   end
@@ -35,10 +35,10 @@ RSpec.describe Dlc::Solr::FixtureLoader do
 
   describe '#files' do
     it 'lists the .json files in the directory, sorted' do
-      write_file('cul_b.json', [asset_doc])
-      write_file('cul_a.json', [asset_doc])
-      write_file('README.md', 'not a fixture')
-      write_file('.keep', '')
+      write_file(dir, 'cul_b.json', [asset_doc])
+      write_file(dir, 'cul_a.json', [asset_doc])
+      write_file(dir, 'README.md', 'not a fixture')
+      write_file(dir, '.keep', '')
       expect(loader.files.map { |path| File.basename(path) }).to eq(%w[cul_a.json cul_b.json])
     end
 
@@ -49,45 +49,45 @@ RSpec.describe Dlc::Solr::FixtureLoader do
 
   describe '#documents_from' do
     it 'returns every document in an array file' do
-      path = write_file('cul_item1.json', item_docs)
+      path = write_file(dir, 'cul_item1.json', item_docs)
       expect(loader.documents_from(path).pluck('id')).to eq(['cul:item1', 'info:fedora/cul:item1/structMetadata/1'])
     end
 
     it 'accepts a file holding a single document' do
-      path = write_file('cul_asset1.json', asset_doc)
+      path = write_file(dir, 'cul_asset1.json', asset_doc)
       expect(loader.documents_from(path)).to eq([asset_doc])
     end
 
     it 'drops fields whose value is null' do
-      path = write_file('cul_item1.json', item_docs)
+      path = write_file(dir, 'cul_item1.json', item_docs)
       expect(loader.documents_from(path).first).to eq('id' => 'cul:item1', 'title_ssm' => ['An item'])
     end
 
     it 'raises JSON::ParserError for invalid JSON' do
-      path = write_file('broken.json', '[{"id": "cul:1",')
+      path = write_file(dir, 'broken.json', '[{"id": "cul:1",')
       expect { loader.documents_from(path) }.to raise_error(JSON::ParserError)
     end
 
     it 'raises ArgumentError for an empty array' do
-      path = write_file('empty.json', [])
+      path = write_file(dir, 'empty.json', [])
       expect { loader.documents_from(path) }.to raise_error(ArgumentError, /non-empty array/)
     end
 
     it 'raises ArgumentError for JSON that is not documents' do
-      path = write_file('strings.json', %w[a b])
+      path = write_file(dir, 'strings.json', %w[a b])
       expect { loader.documents_from(path) }.to raise_error(ArgumentError, /JSON object/)
     end
 
     it 'raises ArgumentError when a document has no id' do
-      path = write_file('no_id.json', [asset_doc, { 'title_ssm' => ['No id'] }])
+      path = write_file(dir, 'no_id.json', [asset_doc, { 'title_ssm' => ['No id'] }])
       expect { loader.documents_from(path) }.to raise_error(ArgumentError, 'every document needs an id')
     end
   end
 
   describe '#run' do
     before do
-      write_file('cul_asset1.json', [asset_doc])
-      write_file('cul_item1.json', item_docs)
+      write_file(dir, 'cul_asset1.json', [asset_doc])
+      write_file(dir, 'cul_item1.json', item_docs)
     end
 
     it 'sends each file to Solr in one request, then commits once' do
@@ -126,7 +126,7 @@ RSpec.describe Dlc::Solr::FixtureLoader do
     end
 
     context 'when a file cannot be read' do
-      before { write_file('cul_broken.json', '{"id": ') }
+      before { write_file(dir, 'cul_broken.json', '{"id": ') }
 
       it 'skips that file and indexes the others' do
         expect(loader.run.files_loaded).to eq(2)
@@ -140,7 +140,7 @@ RSpec.describe Dlc::Solr::FixtureLoader do
     end
 
     context 'when a file is not a list of documents' do
-      before { write_file('cul_no_id.json', [{ 'title_ssm' => ['No id'] }]) }
+      before { write_file(dir, 'cul_no_id.json', [{ 'title_ssm' => ['No id'] }]) }
 
       it 'reports why' do
         expect(loader.run.failures).to eq(['cul_no_id.json: every document needs an id'])
