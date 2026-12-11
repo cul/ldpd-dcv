@@ -2,6 +2,8 @@
 
 class SubsitesController < ApplicationController
   before_action :load_subsite
+  before_action :authenticate_user!, if: -> { @subsite.access_restricted? }
+  before_action :require_access
 
   # GET /:locale/:subsite_key
   # Renders the subsite's chosen home page if it has one, otherwise its search page.
@@ -45,5 +47,12 @@ class SubsitesController < ApplicationController
 
   def load_subsite
     @subsite = Subsite.find_by!(key: params[:subsite_key])
+  end
+
+  # 403 page if the subsite has an access_restrictions['uids'] list that doesn't contain the logged-in user's uid.
+  def require_access
+    return if @subsite.accessible_by?(current_user)
+
+    render file: Rails.public_path.join('403.html'), status: :forbidden, layout: false
   end
 end

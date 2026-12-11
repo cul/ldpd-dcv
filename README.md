@@ -14,6 +14,7 @@ The Digital Library Collections application at the Columbia University Libraries
 - `npm install`
 - `bundle exec rails db:migrate`
 - `bundle exec rails dlc:setup:sample_subsites`
+- `bundle exec rails dlc:setup:sample_users`
 
 # Running the app (during development)
 
