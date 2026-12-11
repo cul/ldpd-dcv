@@ -18,8 +18,8 @@ RSpec.describe 'User sessions', type: :request do
     it 'returns a 200 OK response with the login form' do
       get '/users/sign_in'
       expect(response).to have_http_status(:ok)
-      expect(response.body).to include('name="user[email]"')
-      expect(response.body).to include('name="user[password]"')
+      assert_select 'input[name="user[email]"]'
+      assert_select 'input[name="user[password]"]'
     end
 
     it 'returns a login form that posts to /users/sign_in and keeps the locale in a hidden field' do
