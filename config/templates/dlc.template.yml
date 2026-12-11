@@ -1,5 +1,7 @@
 default: &default
   default_locale: en
+  # Hyacinth sends this as: Authorization: Token token=<key>
+  publish_request_api_key: 'sample_publish_request_api_key'
 
 development:
   <<: *default
