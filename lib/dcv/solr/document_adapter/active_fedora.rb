@@ -224,6 +224,13 @@ module Dcv::Solr::DocumentAdapter
       end
     end
 
+    # build the solr documents that update_index would add, without sending them to solr
+    # @return [Array<Hash>] the ActiveFedora object's document followed by any structMetadata proxy documents
+    def solr_documents
+      proxy_docs = has_struct_metadata? ? proxy_document_enumerator.to_a.compact : []
+      [to_solr()].concat(proxy_docs)
+    end
+
     # add relevant solr documents to index
     # @param [Hash] params
     #  RSolr params

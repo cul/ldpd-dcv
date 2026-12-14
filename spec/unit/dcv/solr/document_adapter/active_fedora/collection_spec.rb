@@ -88,5 +88,19 @@ describe Dcv::Solr::DocumentAdapter::ActiveFedora::Collection, type: :unit do
 				end
 			end
 		end
+		describe '#solr_documents' do
+			before do
+				allow(ActiveFedora::Base).to receive(:find).and_return(double('ActiveFedora::Base', pid: 'test:schema_image'))
+			end
+			it "returns the object document followed by proxy documents, without contacting solr" do
+				expect(ActiveFedora::SolrService).not_to receive(:add)
+				solr_documents = adapter.solr_documents
+				expect(solr_documents.length).to be 8
+				expect(solr_documents.first.stringify_keys['id']).to eql(fedora_pid)
+				solr_documents.drop(1).each do |proxy|
+					expect(proxy.keys).to include("id", "label_ssi", "proxyFor_ssi", "proxyIn_ssi", "type_ssim")
+				end
+			end
+		end
 	end
 end
