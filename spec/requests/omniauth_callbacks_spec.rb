@@ -7,8 +7,14 @@ RSpec.describe 'Columbia CAS login callback', type: :request do
   let(:ticket) { 'ST-12345-example-ticket' }
   let(:callback_path) { '/users/auth/columbia_cas/callback' }
 
-  before do
+  around do |example|
+    original_test_mode_value = OmniAuth.config.test_mode
     OmniAuth.config.test_mode = true
+    example.run
+    OmniAuth.config.test_mode = original_test_mode_value
+  end
+
+  before do
     allow(Omniauth::Cul::ColumbiaCas).to receive(:validation_callback).and_return([uid, []])
 
     Subsite.create!(
@@ -17,8 +23,6 @@ RSpec.describe 'Columbia CAS login callback', type: :request do
       access_restrictions: { uids: [uid] }
     )
   end
-
-  after { OmniAuth.config.test_mode = false }
 
   describe 'GET /users/auth/columbia_cas/callback' do
     context 'when CAS validates the ticket for a uid that already has an account' do
