@@ -87,6 +87,7 @@ jobs:
     strategy:
       matrix:
         ruby-version: ['4.0']
+        node: ['26']
 
     steps:
       - name: Checkout code
@@ -98,5 +99,11 @@ jobs:
         with:
           ruby-version: ${{ matrix.ruby-version }}
           bundler-cache: true
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install JavaScript dependencies
+        run: npm ci
       - name: Run specs
         run: bundle exec rspec
