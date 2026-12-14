@@ -2,18 +2,17 @@
 
 module Api
   module V1
-    class PublishController < ApplicationController
-      skip_forgery_protection
+    class PublishController < BaseController
       before_action :authenticate_publisher
 
       # PUT /api/v1/publish/:id
       def update
-        render status: status, json: { 'success' => true }
+        render json: { 'success' => true }
       end
 
       # DELETE /api/v1/publish/:id
       def destroy
-        render status: status, json: { 'success' => true }
+        render json: { 'success' => true }
       end
 
       private
