@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_04_000001) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_04_190722) do
   create_table "subsite_pages", force: :cascade do |t|
     t.bigint "subsite_id", null: false
     t.string "slug", null: false
@@ -32,8 +32,20 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_04_000001) do
     t.datetime "updated_at", null: false
     t.bigint "home_page_id"
     t.json "supported_locales", null: false
+    t.json "access_restrictions", null: false
     t.index ["home_page_id"], name: "index_subsites_on_home_page_id"
     t.index ["key"], name: "index_subsites_on_key", unique: true
+  end
+
+  create_table "users", force: :cascade do |t|
+    t.string "email", default: "", null: false
+    t.string "encrypted_password", default: "", null: false
+    t.datetime "remember_created_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.string "uid", null: false
+    t.index ["email"], name: "index_users_on_email", unique: true
+    t.index ["uid"], name: "index_users_on_uid", unique: true
   end
 
   add_foreign_key "subsite_pages", "subsites"

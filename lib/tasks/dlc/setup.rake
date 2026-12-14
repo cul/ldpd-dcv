@@ -60,7 +60,58 @@ namespace :dlc do
       )
       example_subsite.update!(home_page: example_home_page)
 
-      puts 'Sample subsites set up: collections, example'
+      # Restricted subsite, viewable at /en/restricted, /es/restricted, /en/restricted/search and /en/restricted/about
+      # Only accessible by testuser and devuser (not otheruser)
+      restricted_subsite = Subsite.find_or_initialize_by(key: 'restricted')
+      restricted_subsite.update!(
+        access_restrictions: { 'uids' => %w[testuser devuser] },
+        title_translations: { 'en' => 'Example Restricted Collection', 'es' => 'Colección restringida de ejemplo' },
+        description_translations: {
+          'en' => 'An example restricted subsite.',
+          'es' => 'Un subsitio restringido de ejemplo.'
+        },
+        search_filters: { 'collection' => ['Example Collection'] },
+        supported_locales: %w[en es]
+      )
+
+      restricted_about_page = restricted_subsite.pages.find_or_initialize_by(slug: 'about')
+      restricted_about_page.update!(
+        title_translations: { 'en' => 'About', 'es' => 'Acerca de' },
+        body_translations: {
+          'en' => '<p>About this collection.</p>',
+          'es' => '<p>Acerca de esta colección.</p>'
+        }
+      )
+
+      # Rendered at /en/restricted in place of the search page
+      restricted_home_page = restricted_subsite.pages.find_or_initialize_by(slug: 'welcome')
+      restricted_home_page.update!(
+        layout: :subsite_home,
+        title_translations: { 'en' => 'Welcome', 'es' => 'Bienvenidos' },
+        body_translations: {
+          'en' => '<p>Welcome to the Example Restricted Collection.</p>',
+          'es' => '<p>Bienvenidos a la Colección de ejemplo.</p>'
+        }
+      )
+      restricted_subsite.update!(home_page: restricted_home_page)
+
+      puts 'Sample subsites set up: collections, example, restricted'
+    end
+
+    desc 'Set up sample users for local development'
+    task sample_users: :environment do
+      abort 'Sample users are for development only.' unless Rails.env.development?
+
+      [
+        { uid: 'testuser', email: 'testuser@example.com' },
+        { uid: 'otheruser', email: 'otheruser@example.com' },
+        { uid: 'devuser', email: 'devuser@example.com' }
+      ].each do |attrs|
+        user = User.find_or_initialize_by(uid: attrs[:uid])
+        user.update!(email: attrs[:email], password: 'password123')
+      end
+
+      puts 'Sample users set up: testuser, otheruser, devuser (password: password123)'
     end
   end
 end

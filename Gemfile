@@ -28,6 +28,11 @@ gem 'vite_rails'
 # Solr client
 gem 'rsolr', '~> 2.6'
 
+# Authentication
+gem 'devise', '~> 5.0', '>= 5.0.4'
+gem 'omniauth', '~> 2.1'
+gem 'omniauth-cul', '~> 0.3'
+
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 
