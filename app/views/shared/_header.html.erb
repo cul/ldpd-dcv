@@ -2,7 +2,14 @@
 	  <div class="container">
 		<div id="CULnavbar" class="flex-grow-1">
 		  <a href="https://library.columbia.edu/" class="navbar-brand">
-			<img id="CULbrand" class="img-fluid" src="https://toolkit-dev.library.columbia.edu/v5/assets/cul-text-logo.svg" alt="Columbia University Libraries">
+			<%=
+				# This import works because we include some @columbia-libraries/cul-toolkit
+				# assets in our build via vite.json config.
+				vite_image_tag(
+					'/node_modules/@columbia-libraries/cul-toolkit/dist/assets/cul-text-logo.svg',
+					id: "CULbrand", class: "img-fluid", alt: "Columbia University Libraries"
+				)
+			%>
 		  </a>
 		</div>
 		<nav id="global-menu" class="navbar d-none d-lg-flex">
@@ -51,8 +58,16 @@
         </nav>
 	<div class="offcanvas offcanvas-end" tabindex="-1" id="CULsidebar" aria-labelledby="CULsidebarLabel">
 		<div class="offcanvas-header">
-			<img class="me-2" style="max-height:1.3em;" src="https://toolkit-dev.library.columbia.edu/v5/assets/columbia_crown_logo-square-135x135.svg"
-				alt="Columbia University Libraries">
+			<%=
+				# This import works because we include some @columbia-libraries/cul-toolkit
+				# assets in our build via vite.json config.
+				vite_image_tag(
+					'/node_modules/@columbia-libraries/cul-toolkit/dist/assets/columbia_crown_logo-square-135x135.svg',
+					class: "me-2",
+					style: "max-height:1.3em;",
+					alt: "Columbia University Libraries"
+				)
+			%>
 			<h5 class="offcanvas-title" id="CULsidebarLabel">Table of Contents</h5>
 			<button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
 		</div>
