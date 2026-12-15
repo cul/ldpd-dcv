@@ -84,7 +84,16 @@
             <div class="col-2">
                 <a href="http://www.columbia.edu">
                     <span class="brand visually-hidden">Columbia University</span>
-                    <img src="https://toolkit.library.columbia.edu/v3/img/cu-blue-logo.svg" alt="Columbia University Logo" class="img-responsive w-100">
+										<%=
+											# NOTE: The image below is be broken until we add cu-blue-logo.svg to our 5.x cul-toolkit branch.
+											# This import works because we include some @columbia-libraries/cul-toolkit
+											# assets in our build via vite.json config.
+											vite_image_tag(
+												'/node_modules/@columbia-libraries/cul-toolkit/dist/assets/cu-blue-logo.svg',
+												class: "img-responsive w-100",
+												alt: "Columbia University Logo"
+											)
+										%>
                 </a>
             </div>
             <div class="col small text-end">
@@ -95,8 +104,9 @@
     </div>
 </footer>
 
-<script src="https://toolkit-dev.library.columbia.edu/v5/js/typeahead-0.11.1.bundle.min.js"></script>
-<script src="https://toolkit-dev.library.columbia.edu/v5/js/quicksearch.js"></script>
+<!-- TODO: Delete the two lines below if we end up not wanting quicksearch suggestions in the DLC search box -->
+<!-- script src="https://toolkit.library.columbia.edu/v5/js/typeahead-0.11.1.bundle.min.js"></script -->
+<!-- script src="https://toolkit.library.columbia.edu/v5/js/quicksearch.js"></script -->
 
 <!-- FontAwesome 6 -->
 <script id="fa-script" async src="https://kit.fontawesome.com/b5775b608d.js" crossorigin="anonymous"></script>

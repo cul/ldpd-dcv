@@ -14,5 +14,10 @@
   "devDependencies": {
     "vite": "^8.4.1",
     "vite-plugin-ruby": "^5.2.6"
+  },
+  "dependencies": {
+    "@columbia-libraries/cul-toolkit": "^5.4.1",
+    "bootstrap": "^5.3.9",
+    "sass-embedded": "^1.109.0"
   }
 }

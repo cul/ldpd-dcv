@@ -1,6 +1,10 @@
 {
   "all": {
     "sourceCodeDir": "app/frontend",
+    "additionalEntrypoints": [
+      "~/{assets,fonts,icons,images}/**/*",
+      "node_modules/@columbia-libraries/cul-toolkit/dist/assets/*.svg"
+    ],
     "watchAdditionalPaths": []
   },
   "development": {

@@ -1,0 +1,13 @@
+// Step 1: CUL Toolkit variables (must come before Bootstrap variables)
+@import '@columbia-libraries/cul-toolkit/src/scss/_variables';
+
+// Step 2: Your project-specific variables
+@import '../src/styles/variables';
+// @import '../src/styles/fontawesome-pro'; // NOTE: Not currently using fontawesome-pro icons
+
+// Step 3: Bootstrap core
+@import 'bootstrap';
+
+// Step 4: CUL Toolkit components
+@import '@columbia-libraries/cul-toolkit/src/scss/_cul';
+@import '@columbia-libraries/cul-toolkit/src/scss/_sidebars';

@@ -1,6 +1,7 @@
-console.log('Vite ⚡️ Rails')
+import '@columbia-libraries/cul-toolkit/setup';
 
-console.log('Visit the guide for more information: ', 'https://vite-ruby.netlify.app/guide/rails')
+import { makeCULmenu } from '@columbia-libraries/cul-toolkit';
 
-// Example: Import a stylesheet in app/frontend/index.css
-// import '~/index.css'
+// NOTE: One day we might uncomment the lines below to dynamically update menu items.
+// const MENU_URL = 'https://toolkit.library.columbia.edu/v5/assets/cul-main-menu.json';
+// makeCULmenu(MENU_URL);
