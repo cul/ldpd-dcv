@@ -53,7 +53,7 @@ module Admin
 
     def subsite_params
       permitted = params.expect(
-        subsite: [:key, :supported_locales_text, :search_filters_json, :home_page_id,
+        subsite: [:key, :supported_locales_text, :search_filters_json, :restricted_uids_text, :home_page_id,
                   { title_translations: {}, description_translations: {} }]
       ).to_h
       # Drop blank translations so those languages fall back to the default locale

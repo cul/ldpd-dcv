@@ -27,6 +27,20 @@
     <dt class="col-sm-3">Search filters</dt>
     <dd class="col-sm-9"><pre class="mb-0"><%= @subsite.search_filters_json %></pre></dd>
 
+    <dt class="col-sm-3">Access</dt>
+    <dd class="col-sm-9">
+      <% if @subsite.access_restricted? %>
+        Restricted to UIDs:
+        <ul class="list-unstyled mb-0">
+          <% @subsite.restricted_uids.each do |uid| %>
+            <li><code><%= uid %></code></li>
+          <% end %>
+        </ul>
+      <% else %>
+        Public
+      <% end %>
+    </dd>
+
     <dt class="col-sm-3">Pages</dt>
     <dd class="col-sm-9">
       <% if @subsite.pages.any? %>
