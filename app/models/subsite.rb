@@ -79,6 +79,17 @@ class Subsite < ApplicationRecord
     self.supported_locales = text.to_s.downcase.split(/[\s,]+/).compact_blank.uniq
   end
 
+  # restricted_uids as text for a form field, one uid per line.
+  def restricted_uids_text
+    restricted_uids.join("\n")
+  end
+
+  # Accepts uids separated by whitespace or commas.
+  # Blank text removes the restriction, making a subsite public.
+  def restricted_uids_text=(text)
+    self.access_restrictions = { 'uids' => text.to_s.split(/[\s,]+/).compact_blank.uniq }
+  end
+
   # search_filters as JSON text for a form field. Invalid JSON is kept as typed and reported as a validation error.
   def search_filters_json
     @search_filters_json || JSON.pretty_generate(search_filters || {})

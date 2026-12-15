@@ -13,6 +13,7 @@
           <th scope="col">Title (<%= I18n.default_locale %>)</th>
           <th scope="col">Languages</th>
           <th scope="col">Pages</th>
+          <th scope="col">Access</th>
           <th scope="col"><span class="visually-hidden">Actions</span></th>
         </tr>
       </thead>
@@ -23,6 +24,7 @@
             <td><%= subsite.title(I18n.default_locale) %></td>
             <td><%= subsite.supported_locales.join(', ') %></td>
             <td><%= subsite.pages.size %></td>
+            <td><%= subsite.access_restricted? ? "Restricted (#{subsite.restricted_uids.size})" : 'Public' %></td>
             <td class="text-end">
               <%= link_to 'Edit', edit_admin_subsite_path(subsite), class: 'btn btn-sm btn-outline-secondary' %>
               <%= link_to 'View site', subsite_path(subsite, locale: I18n.default_locale), class: 'btn btn-sm btn-outline-secondary' %>

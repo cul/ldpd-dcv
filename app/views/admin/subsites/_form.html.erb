@@ -74,6 +74,16 @@
     </div>
   </div>
 
+  <div class="mb-3">
+    <%= form.label :restricted_uids_text, 'Restrict access to users', class: 'form-label' %>
+    <%= form.text_area :restricted_uids_text, class: 'form-control font-monospace', rows: 4,
+                                              aria: { describedby: 'restricted-uids-help' } %>
+    <div id="restricted-uids-help" class="form-text">
+      User UIDs allowed to view this subsite, one per line.
+      Leave blank to make the subsite public.
+    </div>
+  </div>
+
   <%= form.submit subsite.persisted? ? 'Save changes' : 'Create subsite', class: 'btn btn-primary' %>
   <%= link_to 'Cancel', subsite.persisted? ? admin_subsite_path(subsite.key_in_database) : admin_subsites_path,
               class: 'btn btn-link' %>
