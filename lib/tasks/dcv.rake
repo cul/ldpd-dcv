@@ -73,13 +73,10 @@ namespace :dcv do
 
     # Write solr JSON for each pid to output_dir/<pid with non-alphanumerics as underscores>.json
     # instead of indexing it. Each file holds an array: the object's doc, then any proxy docs.
-    # By default this also exports, once each:
-    #   - each listed pid's direct members in the Fedora resource index (one level, not recursive);
-    #     turn off with include_members=false. A member is skipped unless it is published to a site
-    #     and is public (or has no access level), because Fedora also returns closed and unpublished
-    #     members that prod does not index.
-    #   - the publish targets (sites) in publisher_ssim of each listed pid and member, but not the
-    #     publish targets' own publishers or members; turn off with include_publishers=false
+    # By default this also exports, once each, each listed pid's direct members in the Fedora
+    # resource index (one level, not recursive); turn off with include_members=false. A member is
+    # skipped unless it is published to a site and is public (or has no access level), because
+    # Fedora also returns closed and unpublished members that prod does not index.
     # e.g. bundle exec rake dcv:index:export list=tmp/fixture_pids.txt output_dir=tmp/fixtures
     task :export => :environment do
       Dlc::Index.log_level = Logger::INFO
@@ -88,22 +85,19 @@ namespace :dcv do
       raise "output_dir is required (e.g. output_dir=/path/to/some/directory)" if output_dir.empty?
       FileUtils.mkdir_p(output_dir)
 
-      start_at           = ENV['start_at'].to_s.strip
-      started            = start_at.empty? # If start_at was given, process everything.
-      include_members    = (ENV['include_members'] != 'false')
-      include_publishers = (ENV['include_publishers'] != 'false')
-      failed             = []
-      skipped            = [] # members that are not public and published
-      exported           = Set.new # each pid is exported at most once, however many ways it is reached
-      start_time         = Time.now
+      start_at        = ENV['start_at'].to_s.strip
+      started         = start_at.empty? # If start_at was given, process everything.
+      include_members = (ENV['include_members'] != 'false')
+      failed          = []
+      skipped         = [] # members that are not public and published
+      exported        = Set.new # each pid is exported at most once, however many ways it is reached
+      start_time      = Time.now
 
-      # Export pid unless it has already been exported, then (if include_publishers and follow_publishers)
-      # its publish targets. Publish targets are exported with follow_publishers false, so the
-      # publish targets they are themselves published to (which prod may not index) are left out.
+      # Export pid unless it has already been exported.
       # @param description [String] how this pid was reached, for progress output
       # @param public_only [Boolean] skip the pid unless it is public and published to a site
       # @return [Boolean] false if the export failed
-      export = lambda do |pid, description, indent: '', follow_publishers: true, public_only: false|
+      export = lambda do |pid, description, indent: '', public_only: false|
         return true if exported.include?(pid) || skipped.include?(pid)
         solr_docs = Dcv::Solr::FedoraIndexer.export_documents(pid)
         unless solr_docs
@@ -118,13 +112,6 @@ namespace :dcv do
         path = Dcv::Solr::FedoraIndexer.write_export(pid, solr_docs, output_dir)
         exported << pid
         puts "#{indent}Exported #{pid} to #{path} | #{description} | #{Time.now - start_time} seconds"
-        if include_publishers && follow_publishers
-          main_doc = solr_docs.first
-          publisher_uris = Array(main_doc['publisher_ssim'])
-          publisher_uris.map { |uri| uri.to_s.sub('info:fedora/', '') }.each do |publisher_pid|
-            export.call(publisher_pid, "publisher of #{pid}", indent: '  ', follow_publishers: false)
-          end
-        end
         true
       end
 
