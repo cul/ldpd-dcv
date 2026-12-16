@@ -4,3 +4,11 @@ inherit_gem:
 AllCops:
   TargetRubyVersion: 4.0.10
   TargetRailsVersion: 8.1.4
+
+# routes.rb is one long DSL block by design
+Metrics/BlockLength:
+  inherit_mode:
+    merge:
+      - Exclude
+  Exclude:
+    - 'config/routes.rb'
