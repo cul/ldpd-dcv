@@ -28,6 +28,9 @@ gem 'vite_rails'
 # Solr client
 gem 'rsolr', '~> 2.6'
 
+# Background jobs, backed by Redis
+gem 'resque', '~> 3.0'
+
 # Authentication
 gem 'devise', '~> 5.0', '>= 5.0.4'
 gem 'omniauth', '~> 2.1'
