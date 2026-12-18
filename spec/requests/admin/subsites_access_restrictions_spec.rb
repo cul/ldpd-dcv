@@ -10,7 +10,7 @@ RSpec.describe 'Admin subsite access restrictions', type: :request do
       access_restrictions: { uids: %w[existing-uid] }
     )
   end
-  let(:user) { User.create!(uid: 'admin-uid', email: 'admin@example.com', password: 'password123') }
+  let(:user) { User.create!(uid: 'admin-uid', email: 'admin@example.com', password: 'password123', is_admin: true) }
 
   before { sign_in user }
 
