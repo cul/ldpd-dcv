@@ -111,7 +111,11 @@ namespace :dlc do
         user.update!(email: attrs[:email], password: 'password123')
       end
 
-      puts 'Sample users set up: testuser, otheruser, devuser (password: password123)'
+      # An admin user, who can use /admin and /resque
+      admin_user = User.find_or_initialize_by(uid: 'adminuser')
+      admin_user.update!(email: 'adminuser@example.com', password: 'password123', is_admin: true)
+
+      puts 'Sample users set up: testuser, otheruser, devuser, adminuser (password: password123; adminuser is an admin)'
     end
   end
 end

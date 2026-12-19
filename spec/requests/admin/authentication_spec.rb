@@ -3,7 +3,8 @@
 require 'rails_helper'
 
 RSpec.describe 'Admin authentication', type: :request do
-  let(:user) { User.create!(uid: 'admin-uid', email: 'admin@example.com', password: 'password123') }
+  let(:user) { User.create!(uid: 'regular-uid', email: 'regular@example.com', password: 'password123') }
+  let(:admin) { User.create!(uid: 'admin-uid', email: 'admin@example.com', password: 'password123', is_admin: true) }
 
   admin_requests = [
     [:get, '/admin/subsites'],
@@ -36,8 +37,29 @@ RSpec.describe 'Admin authentication', type: :request do
     end
   end
 
-  context 'when logged in' do
+  context 'when logged in as a user who is not an admin' do
     before { sign_in user }
+
+    admin_requests.each do |verb, path|
+      it "returns a 403 Forbidden response for #{verb.upcase} #{path}" do
+        public_send(verb, path)
+        expect(response).to have_http_status(:forbidden)
+      end
+    end
+
+    it 'does not create a subsite' do
+      expect {
+        post '/admin/subsites', params: { subsite: { key: 'new-one', title_translations: { en: 'New' } } }
+      }.not_to change(Subsite, :count)
+    end
+
+    it 'does not delete a subsite' do
+      expect { delete '/admin/subsites/example' }.not_to change(Subsite, :count)
+    end
+  end
+
+  context 'when logged in as an admin' do
+    before { sign_in admin }
 
     admin_requests.select { |verb, _path| verb == :get }.each do |verb, path|
       it "returns a 200 OK response for #{verb.upcase} #{path}" do
@@ -46,7 +68,7 @@ RSpec.describe 'Admin authentication', type: :request do
       end
     end
 
-    it 'lets a logged in user delete a subsite' do
+    it 'lets an admin delete a subsite' do
       expect { delete '/admin/subsites/example' }.to change(Subsite, :count).by(-1)
       expect(response).to redirect_to('/admin/subsites')
     end

@@ -29,6 +29,11 @@ module Dlc
     config.dlc = config_for(:dlc)
     config.solr = config_for(:solr)
 
+    # Use Resque for ActiveJob
+    config.active_job.queue_adapter = config_for(:resque)[:run_jobs_inline] ? :inline : :resque
+    config.active_job.queue_name_prefix = "dlc.#{Rails.env}"
+    config.active_job.queue_name_delimiter = '.'
+
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.

@@ -36,6 +36,8 @@
 # Ignore certain config files
 /config/database.yml
 /config/dlc.yml
+/config/redis.yml
+/config/resque.yml
 /config/solr.yml
 
 # OS files
