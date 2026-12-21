@@ -32,9 +32,13 @@ Terminal 2: `rails s` # Run the rails server
 
 Then visit: `http://localhost:3000`
 
+Start the Resque workers to run background jobs: `bin/rails resque:start_workers`
+
+The Resque web interface (`http://localhost:3000/resque`) and the admin pages (`/admin`) are only available to admin users with `is_admin` set. The `adminuser` sample user is an admin.
+
 # Stopping the app (during development)
 
-Stop the vite server and rails server processes, and then stop the Docker Compose services.
+Stop the vite server and rails server processes, stop any Resque workers with `bin/rails resque:stop_workers`, and then stop the Docker Compose services.
 
 You can stop the Docker Compose services by running `npm run docker-development-stop` (to stop) or `npm run docker-development-down` (to stop AND destroy the containers).
 

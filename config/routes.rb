@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require 'resque/server'
+
 Rails.application.routes.draw do
   devise_for :users, controllers: { omniauth_callbacks: 'users/omniauth_callbacks' }
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
@@ -37,6 +39,13 @@ Rails.application.routes.draw do
       put 'publish/:id', to: 'publish#update'
       delete 'publish/:id', to: 'publish#destroy'
     end
+  end
+
+  # Resque web interface, for admin users only. Logged out visitors are sent to the login page,
+  # and logged in users who are not admins get a 404.
+  # This must come after `devise_for :users` (the first line of this file), which sets up the login session.
+  authenticate :user, ->(user) { user.is_admin? } do
+    mount Resque::Server.new, at: '/resque'
   end
 
   # The home page, rendered in the default locale (default_locale in config/dlc.yml) since the url has none
