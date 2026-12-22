@@ -30,7 +30,10 @@ Rails.application.routes.draw do
   # Admin section. Declared before the locale-less redirect below, which would otherwise catch /admin/subsites.
   namespace :admin do
     get '/', to: redirect('/admin/subsites')
-    resources :subsites, param: :subsite_key, constraints: { subsite_key: Subsite::KEY_PATTERN }
+    resources :subsites, param: :subsite_key, constraints: { subsite_key: Subsite::KEY_PATTERN } do
+      # Page where the user types the subsite key to confirm deleting it
+      get :confirm_delete, on: :member
+    end
   end
 
   # Publish API

@@ -75,6 +75,5 @@
     </tbody>
   </table>
 
-  <%= button_to 'Delete subsite', admin_subsite_path(@subsite), method: :delete, class: 'btn btn-outline-danger mt-3',
-                form: { onsubmit: "return confirm('Delete this subsite and all of its pages?')" } %>
+  <%= link_to 'Delete subsite', confirm_delete_admin_subsite_path(@subsite), class: 'btn btn-outline-danger mt-3' %>
 </main>

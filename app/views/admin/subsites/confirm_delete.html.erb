@@ -1,0 +1,22 @@
+<% content_for :title, "Delete #{@subsite.key} | Admin" %>
+<main class="container py-4">
+  <p><%= link_to '← Back', back_path %></p>
+  <h1 class="h2 mb-3">Delete subsite <code><%= @subsite.key %></code></h1>
+
+  <div class="alert alert-danger" role="alert">
+    This permanently deletes the subsite <code><%= @subsite.key %></code><%= @subsite.pages.empty? ? ' that has no pages' : " and its #{pluralize(@subsite.pages.size, 'page')}" %>. This cannot be undone.
+  </div>
+
+  <%= form_with url: admin_subsite_path(@subsite), method: :delete do |form| %>
+    <%= hidden_field_tag :from, params[:from] if params[:from] %>
+    <div class="mb-3">
+      <%= form.label :confirmation, class: 'form-label' do %>
+        Type <code><%= @subsite.key %></code> to confirm
+      <% end %>
+      <%= form.text_field :confirmation, class: 'form-control', required: true, autofocus: true, autocomplete: 'off' %>
+    </div>
+
+    <%= form.submit 'Delete', class: 'btn btn-danger' %>
+    <%= link_to 'Cancel', back_path, class: 'btn btn-link' %>
+  <% end %>
+</main>

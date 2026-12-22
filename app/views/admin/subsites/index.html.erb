@@ -26,8 +26,9 @@
             <td><%= subsite.pages.size %></td>
             <td><%= subsite.access_restricted? ? "Restricted (#{subsite.restricted_uids.size})" : 'Public' %></td>
             <td class="text-end">
-              <%= link_to 'Edit', edit_admin_subsite_path(subsite), class: 'btn btn-sm btn-outline-secondary' %>
+              <%= link_to 'Edit', edit_admin_subsite_path(subsite, from: 'list'), class: 'btn btn-sm btn-outline-secondary' %>
               <%= link_to 'View site', subsite_path(subsite, locale: I18n.default_locale), class: 'btn btn-sm btn-outline-secondary' %>
+              <%= link_to 'Delete', confirm_delete_admin_subsite_path(subsite, from: 'list'), class: 'btn btn-sm btn-outline-danger' %>
             </td>
           </tr>
         <% end %>

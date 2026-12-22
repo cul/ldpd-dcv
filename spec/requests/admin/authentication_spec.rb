@@ -11,6 +11,7 @@ RSpec.describe 'Admin authentication', type: :request do
     [:get, '/admin/subsites/new'],
     [:get, '/admin/subsites/example'],
     [:get, '/admin/subsites/example/edit'],
+    [:get, '/admin/subsites/example/confirm_delete'],
     [:post, '/admin/subsites'],
     [:patch, '/admin/subsites/example'],
     [:delete, '/admin/subsites/example']
@@ -33,7 +34,9 @@ RSpec.describe 'Admin authentication', type: :request do
     end
 
     it 'does not delete a subsite' do
-      expect { delete '/admin/subsites/example' }.not_to change(Subsite, :count)
+      expect {
+        delete '/admin/subsites/example', params: { confirmation: 'example' }
+      }.not_to change(Subsite, :count)
     end
   end
 
@@ -54,7 +57,9 @@ RSpec.describe 'Admin authentication', type: :request do
     end
 
     it 'does not delete a subsite' do
-      expect { delete '/admin/subsites/example' }.not_to change(Subsite, :count)
+      expect {
+        delete '/admin/subsites/example', params: { confirmation: 'example' }
+      }.not_to change(Subsite, :count)
     end
   end
 
@@ -69,7 +74,7 @@ RSpec.describe 'Admin authentication', type: :request do
     end
 
     it 'lets an admin delete a subsite' do
-      expect { delete '/admin/subsites/example' }.to change(Subsite, :count).by(-1)
+      expect { delete '/admin/subsites/example', params: { confirmation: 'example' } }.to change(Subsite, :count).by(-1)
       expect(response).to redirect_to('/admin/subsites')
     end
   end

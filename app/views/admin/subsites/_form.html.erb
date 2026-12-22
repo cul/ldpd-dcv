@@ -2,6 +2,7 @@
 <%# Use the key as saved, so a failed key change doesn't send the form to a url that doesn't exist. %>
 <% url = subsite.persisted? ? admin_subsite_path(subsite.key_in_database) : admin_subsites_path %>
 <%= form_with model: subsite, scope: :subsite, url: url do |form| %>
+  <%= hidden_field_tag :from, params[:from] if params[:from] %>
   <% if subsite.errors.any? %>
     <div class="alert alert-danger" role="alert">
       <p class="mb-1">This subsite could not be saved:</p>
@@ -85,6 +86,5 @@
   </div>
 
   <%= form.submit subsite.persisted? ? 'Save changes' : 'Create subsite', class: 'btn btn-primary' %>
-  <%= link_to 'Cancel', subsite.persisted? ? admin_subsite_path(subsite.key_in_database) : admin_subsites_path,
-              class: 'btn btn-link' %>
+  <%= link_to 'Cancel', subsite.persisted? ? back_path : admin_subsites_path, class: 'btn btn-link' %>
 <% end %>
