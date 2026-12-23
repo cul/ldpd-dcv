@@ -13,7 +13,7 @@
       <%= form.label :confirmation, class: 'form-label' do %>
         Type <code><%= @subsite.key %></code> to confirm
       <% end %>
-      <%= form.text_field :confirmation, class: 'form-control', required: true, autofocus: true, autocomplete: 'off' %>
+      <%= form.text_field :confirmation, class: 'form-control', required: true, autofocus: true, autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: false %>
     </div>
 
     <%= form.submit 'Delete', class: 'btn btn-danger' %>
