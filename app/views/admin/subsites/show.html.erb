@@ -6,6 +6,7 @@
     <h1 class="h2 mb-0"><%= @subsite.title(I18n.default_locale) %> <small class="text-body-secondary">(<%= @subsite.key %>)</small></h1>
     <div>
       <%= link_to 'View site', subsite_path(@subsite, locale: I18n.default_locale), class: 'btn btn-outline-secondary' %>
+      <%= link_to 'Pages', admin_subsite_pages_path(@subsite), class: 'btn btn-outline-secondary' %>
       <%= link_to 'Edit', edit_admin_subsite_path(@subsite), class: 'btn btn-primary' %>
     </div>
   </div>

@@ -34,6 +34,13 @@ class SubsitePage < ApplicationRecord
     subsite.home_page_id == id
   end
 
+  # Locales to show translation fields for when editing: the default locale first, then the
+  # subsite's supported locales, then any other locale that already has a translation.
+  def editable_locales
+    ([I18n.default_locale.to_s] + Array(subsite.supported_locales) +
+      title_translations.keys + body_translations.keys).uniq
+  end
+
   private
 
   def default_locale_title_present

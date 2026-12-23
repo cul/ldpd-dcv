@@ -14,10 +14,20 @@ RSpec.describe 'Admin authentication', type: :request do
     [:get, '/admin/subsites/example/confirm_delete'],
     [:post, '/admin/subsites'],
     [:patch, '/admin/subsites/example'],
-    [:delete, '/admin/subsites/example']
+    [:delete, '/admin/subsites/example'],
+    [:get, '/admin/subsites/example/pages'],
+    [:get, '/admin/subsites/example/pages/new'],
+    [:get, '/admin/subsites/example/pages/about'],
+    [:get, '/admin/subsites/example/pages/about/edit'],
+    [:post, '/admin/subsites/example/pages'],
+    [:patch, '/admin/subsites/example/pages/about'],
+    [:delete, '/admin/subsites/example/pages/about']
   ]
 
-  before { Subsite.create!(key: 'example', title_translations: { 'en' => 'Example Subsite' }) }
+  before do
+    subsite = Subsite.create!(key: 'example', title_translations: { 'en' => 'Example Subsite' })
+    subsite.pages.create!(slug: 'about', title_translations: { 'en' => 'About' })
+  end
 
   context 'when logged out' do
     admin_requests.each do |verb, path|
@@ -37,6 +47,10 @@ RSpec.describe 'Admin authentication', type: :request do
       expect {
         delete '/admin/subsites/example', params: { confirmation: 'example' }
       }.not_to change(Subsite, :count)
+    end
+
+    it 'does not delete a page' do
+      expect { delete '/admin/subsites/example/pages/about' }.not_to change(SubsitePage, :count)
     end
   end
 
@@ -61,6 +75,10 @@ RSpec.describe 'Admin authentication', type: :request do
         delete '/admin/subsites/example', params: { confirmation: 'example' }
       }.not_to change(Subsite, :count)
     end
+
+    it 'does not delete a page' do
+      expect { delete '/admin/subsites/example/pages/about' }.not_to change(SubsitePage, :count)
+    end
   end
 
   context 'when logged in as an admin' do
@@ -76,6 +94,11 @@ RSpec.describe 'Admin authentication', type: :request do
     it 'lets an admin delete a subsite' do
       expect { delete '/admin/subsites/example', params: { confirmation: 'example' } }.to change(Subsite, :count).by(-1)
       expect(response).to redirect_to('/admin/subsites')
+    end
+
+    it 'lets an admin delete a page' do
+      expect { delete '/admin/subsites/example/pages/about' }.to change(SubsitePage, :count).by(-1)
+      expect(response).to redirect_to('/admin/subsites/example/pages')
     end
   end
 end

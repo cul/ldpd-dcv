@@ -1,0 +1,53 @@
+<% content_for :title, "#{@page.slug} | Pages | #{@subsite.key} | Admin" %>
+<main class="container py-4">
+  <p><%= link_to '← Pages', admin_subsite_pages_path(@subsite) %></p>
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h2 mb-0"><%= @page.title(I18n.default_locale) %> <small class="text-body-secondary">(<%= @page.slug %>)</small></h1>
+    <div>
+      <%= link_to 'View page', subsite_page_path(@subsite, @page, locale: I18n.default_locale), class: 'btn btn-outline-secondary' %>
+      <%= link_to 'Edit', edit_admin_subsite_page_path(@subsite, @page), class: 'btn btn-primary' %>
+    </div>
+  </div>
+
+  <dl class="row">
+    <dt class="col-sm-3">Subsite</dt>
+    <dd class="col-sm-9"><%= link_to @subsite.key, admin_subsite_path(@subsite) %></dd>
+
+    <dt class="col-sm-3">Slug</dt>
+    <dd class="col-sm-9"><code><%= @page.slug %></code></dd>
+
+    <dt class="col-sm-3">Layout</dt>
+    <dd class="col-sm-9"><%= @page.layout %></dd>
+  </dl>
+
+  <h2 class="h4 mt-4">Translations</h2>
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Language</th>
+        <th scope="col">Title</th>
+        <th scope="col">Body</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @page.editable_locales.each do |locale| %>
+        <tr>
+          <td><%= language_name(locale) %> (<%= locale %>)</td>
+          <td lang="<%= locale %>"><%= @page.title_translations[locale].presence || tag.em('Not translated', class: 'text-body-secondary') %></td>
+          <td lang="<%= locale %>">
+            <% if (body = @page.body_translations[locale].presence) %>
+              <pre class="mb-0 text-wrap"><%= body %></pre>
+            <% else %>
+              <em class="text-body-secondary">Not translated</em>
+            <% end %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+
+  <%= button_to 'Delete page', admin_subsite_page_path(@subsite, @page), method: :delete,
+                class: 'btn btn-outline-danger mt-3',
+                form: { onsubmit: "return confirm('Delete page #{@page.slug}?')" } %>
+</main>

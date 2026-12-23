@@ -1,0 +1,6 @@
+<% content_for :title, "Edit #{@page.slug_in_database} | Pages | #{@subsite.key} | Admin" %>
+<main class="container py-4">
+  <p><%= link_to '← Back', admin_subsite_page_path(@subsite, @page.slug_in_database) %></p>
+  <h1 class="h2 mb-3">Edit page <code><%= @page.slug_in_database %></code></h1>
+  <%= render 'form', subsite: @subsite, page: @page %>
+</main>
