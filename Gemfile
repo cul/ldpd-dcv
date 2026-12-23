@@ -25,6 +25,9 @@ gem 'nokogiri', force_ruby_platform: true
 # Vite for css and js
 gem 'vite_rails'
 
+# Reusable, testable view components
+gem 'view_component', '~> 4.25'
+
 # Solr client
 gem 'rsolr', '~> 2.6'
 

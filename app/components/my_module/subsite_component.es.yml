@@ -1,0 +1,9 @@
+es:
+  eyebrow: "Resumen de la colección"
+  no_description: "Esta colección todavía no tiene descripción."
+  help_html: "Use <strong>%{search}</strong> para explorar esta colección."
+  languages: "Disponible en:"
+  page_count:
+    zero: "Esta colección no tiene páginas."
+    one: "Esta colección tiene 1 página."
+    other: "Esta colección tiene %{count} páginas."

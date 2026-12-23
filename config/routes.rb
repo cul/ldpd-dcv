@@ -18,6 +18,8 @@ Rails.application.routes.draw do
   scope ':locale', constraints: { locale: Dlc::Locales::ROUTE_CONSTRAINT } do
     # Home page: links to every subsite
     get '/', to: 'pages#home', as: :home
+    # Proof of concept page for ViewComponent translation sidecar files(Demo only).
+    get 'poc', to: 'poc#show', as: :poc
 
     scope ':subsite_key', constraints: { subsite_key: Subsite::KEY_PATTERN } do
       get '/', to: 'subsites#show', as: :subsite

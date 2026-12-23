@@ -1,0 +1,10 @@
+en:
+  eyebrow: "Collection overview"
+  no_description: "This collection has no description yet."
+  help_html: "Use <strong>%{search}</strong> to look inside this collection."
+  languages: "Available in:"
+  english_only: "Fallback example text - English only."
+  page_count:
+    zero: "This collection has no pages."
+    one: "This collection has 1 page."
+    other: "This collection has %{count} pages."

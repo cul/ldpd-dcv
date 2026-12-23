@@ -1,0 +1,34 @@
+<article class="card shadow-sm mb-4">
+  <div class="card-header bg-body d-flex flex-wrap justify-content-between align-items-start gap-3">
+    <div>
+      <%# Component strings: sidecar files, keys start with a dot %>
+      <p class="text-body-secondary text-uppercase small fw-semibold mb-1"><%= t('.eyebrow') %></p>
+      <%# Subsite content: comes from the database, translated by the Translatable concern %>
+      <h2 class="h4 mb-0"><%= @subsite.title %></h2>
+    </div>
+    <div class="text-md-end">
+      <p class="text-body-secondary small mb-1"><%= t('.languages') %></p>
+      <% language_names.each do |name| %>
+        <span class="badge text-bg-light border fw-normal"><%= name %></span>
+      <% end %>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <p class="card-text"><%= @subsite.description.presence || t('.no_description') %></p>
+    <p class="fw-semibold mb-3"><%= t('.page_count', count: @subsite.pages.size) %></p>
+
+    <%# Shared strings: config/locales, full keys %>
+    <h3 class="h6 text-body-secondary"><%= t('subsites.sidebar.search_heading') %></h3>
+    <p class="mb-0"><%= t('.help_html', search: t('subsites.nav.search')) %></p>
+  </div>
+
+  <div class="card-footer bg-body d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div>
+      <%= link_to t('subsites.nav.search'), subsite_search_path(@subsite, locale: I18n.locale), class: 'btn btn-primary btn-sm' %>
+      <%= link_to t('subsites.nav.home'), subsite_path(@subsite, locale: I18n.locale), class: 'btn btn-outline-secondary btn-sm' %>
+    </div>
+    <%# This string only exists in English on purpose, to show the fallback %>
+    <span class="text-body-secondary small"><%= t('.english_only') %></span>
+  </div>
+</article>

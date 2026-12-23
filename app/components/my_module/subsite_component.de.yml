@@ -1,0 +1,9 @@
+de:
+  eyebrow: "Überblick über die Sammlung"
+  no_description: "Diese Sammlung hat noch keine Beschreibung."
+  help_html: "Verwenden Sie <strong>%{search}</strong>, um diese Sammlung zu durchsuchen."
+  languages: "Verfügbar in:"
+  page_count:
+    zero: "Diese Sammlung hat keine Seiten."
+    one: "Diese Sammlung hat 1 Seite."
+    other: "Diese Sammlung hat %{count} Seiten."

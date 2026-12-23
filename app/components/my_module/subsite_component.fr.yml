@@ -1,0 +1,9 @@
+fr:
+  eyebrow: "Aperçu de la collection"
+  no_description: "Cette collection n'a pas encore de description."
+  help_html: "Utilisez <strong>%{search}</strong> pour explorer cette collection."
+  languages: "Disponible en :"
+  page_count:
+    zero: "Cette collection n'a aucune page."
+    one: "Cette collection compte 1 page."
+    other: "Cette collection compte %{count} pages."

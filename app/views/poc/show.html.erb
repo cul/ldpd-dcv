@@ -1,0 +1,27 @@
+<% content_for :title, 'ViewComponent translations proof of concept' %>
+<main role="main" class="container py-4">
+  <h1 class="h2 mb-3">Subsite component</h1>
+  <p>
+    The same component <code>(MyModule::SubsiteComponent)</code>, is shown below once for each subsite.
+    Switch the language and watch which text changes.
+  </p>
+
+  <p class="text-body-secondary small mb-2">Language</p>
+  <ul class="nav nav-pills mb-4">
+    <% %w[en es fr de mr hi te ta].each do |locale| %>
+      <% current = locale == I18n.locale.to_s %>
+      <li class="nav-item">
+        <%= link_to language_name(locale), poc_path(locale: locale), class: "nav-link#{' active' if current}",
+                                                                      aria: { current: ('page' if current) } %>
+      </li>
+    <% end %>
+  </ul>
+
+  <% if @subsites.any? %>
+    <% @subsites.each do |subsite| %>
+      <%= render MyModule::SubsiteComponent.new(subsite: subsite) %>
+    <% end %>
+  <% else %>
+    <p>There are no subsites yet.</p>
+  <% end %>
+</main>
