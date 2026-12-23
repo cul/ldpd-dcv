@@ -33,6 +33,7 @@ Rails.application.routes.draw do
     resources :subsites, param: :subsite_key, constraints: { subsite_key: Subsite::KEY_PATTERN } do
       # Page where the user types the subsite key to confirm deleting it
       get :confirm_delete, on: :member
+      resources :pages, controller: 'subsite_pages', param: :slug, constraints: { slug: Subsite::KEY_PATTERN }
     end
   end
 

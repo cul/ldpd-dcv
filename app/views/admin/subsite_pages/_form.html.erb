@@ -1,0 +1,62 @@
+<%# locals: (subsite:, page:) %>
+<%# Use the slug as saved, so a failed slug change doesn't send the form to a url that doesn't exist. %>
+<% url = page.persisted? ? admin_subsite_page_path(subsite, page.slug_in_database) : admin_subsite_pages_path(subsite) %>
+<%= form_with model: page, scope: :subsite_page, url: url do |form| %>
+  <% if page.errors.any? %>
+    <div class="alert alert-danger" role="alert">
+      <p class="mb-1">This page could not be saved:</p>
+      <ul class="mb-0">
+        <% page.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="mb-3">
+    <%= form.label :slug, class: 'form-label' %>
+    <%= form.text_field :slug, class: 'form-control', required: true, aria: { describedby: 'slug-help' } %>
+    <div id="slug-help" class="form-text">
+      Used in urls, e.g. /<%= I18n.default_locale %>/<%= subsite.key %>/<strong>slug</strong>.
+      Lowercase letters and numbers, separated by - or _. Changing it changes the url of this page.
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :layout, class: 'form-label' %>
+    <%= form.select :layout, SubsitePage.layouts.keys.map { |layout| [layout.humanize, layout] }, {},
+                    class: 'form-select', aria: { describedby: 'layout-help' } %>
+    <div id="layout-help" class="form-text">
+      Standard is a simple full-width page. Subsite home has a wide image header and a small right-hand sidebar.
+    </div>
+  </div>
+
+  <fieldset class="mb-3">
+    <legend class="h5">Title and body</legend>
+    <p class="form-text">Languages left blank fall back to <%= language_name(I18n.default_locale) %>.</p>
+    <% page.editable_locales.each do |locale| %>
+      <div class="card mb-2">
+        <div class="card-body">
+          <h3 class="h6 card-title"><%= language_name(locale) %> (<%= locale %>)</h3>
+          <div class="mb-2">
+            <%= label_tag "subsite_page_title_translations_#{locale}", 'Title', class: 'form-label' %>
+            <%= text_field_tag "subsite_page[title_translations][#{locale}]", page.title_translations[locale],
+                               id: "subsite_page_title_translations_#{locale}", class: 'form-control', lang: locale,
+                               required: locale == I18n.default_locale.to_s %>
+          </div>
+          <div>
+            <%= label_tag "subsite_page_body_translations_#{locale}", 'Body', class: 'form-label' %>
+            <%= text_area_tag "subsite_page[body_translations][#{locale}]", page.body_translations[locale],
+                              id: "subsite_page_body_translations_#{locale}", class: 'form-control font-monospace',
+                              lang: locale, rows: 8 %>
+          </div>
+        </div>
+      </div>
+    <% end %>
+    <div class="form-text">The body is HTML. Scripts and other unsafe markup are removed when the page is shown.</div>
+  </fieldset>
+
+  <%= form.submit page.persisted? ? 'Save changes' : 'Create page', class: 'btn btn-primary' %>
+  <%= link_to 'Cancel', page.persisted? ? admin_subsite_page_path(subsite, page.slug_in_database) : admin_subsite_pages_path(subsite),
+              class: 'btn btn-link' %>
+<% end %>

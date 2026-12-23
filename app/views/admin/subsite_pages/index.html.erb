@@ -1,0 +1,40 @@
+<% content_for :title, "Pages | #{@subsite.key} | Admin" %>
+<main class="container py-4">
+  <p><%= link_to "← #{@subsite.key}", admin_subsite_path(@subsite) %></p>
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h2 mb-0">Pages of <code><%= @subsite.key %></code></h1>
+    <%= link_to 'New page', new_admin_subsite_page_path(@subsite), class: 'btn btn-primary' %>
+  </div>
+
+  <% if @pages.any? %>
+    <table class="table align-middle">
+      <thead>
+        <tr>
+          <th scope="col">Slug</th>
+          <th scope="col">Title (<%= I18n.default_locale %>)</th>
+          <th scope="col">Layout</th>
+          <th scope="col"><span class="visually-hidden">Actions</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @pages.each do |page| %>
+          <tr>
+            <td><code><%= link_to page.slug, admin_subsite_page_path(@subsite, page) %></code></td>
+            <td><%= page.title(I18n.default_locale) %></td>
+            <td><%= page.layout %></td>
+            <td class="text-end">
+              <%= link_to 'View page', subsite_page_path(@subsite, page, locale: I18n.default_locale), class: 'btn btn-sm btn-outline-secondary' %>
+              <%= link_to 'Edit', edit_admin_subsite_page_path(@subsite, page), class: 'btn btn-sm btn-outline-secondary' %>
+              <%= button_to 'Delete', admin_subsite_page_path(@subsite, page), method: :delete,
+                            class: 'btn btn-sm btn-outline-danger', form_class: 'd-inline',
+                            form: { onsubmit: "return confirm('Delete page #{page.slug}?')" } %>
+            </td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% else %>
+    <p>This subsite has no pages yet.</p>
+  <% end %>
+</main>
