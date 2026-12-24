@@ -3,8 +3,10 @@
 class SubsitePage < ApplicationRecord
   include Translatable
 
-  # Slugs that would collide with routes shared by every subsite.
-  RESERVED_SLUGS = %w[search].freeze
+  # Slugs that would collide with routes:
+  # search - the /:locale/:subsite_key/search route shared by every subsite
+  # new    - the /admin/subsites/:subsite_key/pages/new route
+  RESERVED_SLUGS = %w[search new].freeze
 
   translates :title, :body
 
