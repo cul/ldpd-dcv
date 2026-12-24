@@ -111,7 +111,8 @@ RSpec.describe 'Admin subsite pages', type: :request do
     end
 
     {
-      'a reserved slug' => 'search',
+      'the reserved slug search' => 'search',
+      'the reserved slug new' => 'new',
       'a slug the subsite already has' => 'about',
       'a slug with invalid characters' => 'Bad Slug'
     }.each do |description, slug|
@@ -160,6 +161,12 @@ RSpec.describe 'Admin subsite pages', type: :request do
       patch "#{pages_path}/about", params: { subsite_page: { slug: 'Bad Slug', title_translations: { en: 'About' } } }
       expect(response).to have_http_status(:unprocessable_content)
       assert_select 'form[action=?]', "#{pages_path}/about"
+      expect(page.reload.slug).to eq('about')
+    end
+
+    it 'does not rename a page to a reserved slug' do
+      patch "#{pages_path}/about", params: { subsite_page: { slug: 'new', title_translations: { en: 'About' } } }
+      expect(response).to have_http_status(:unprocessable_content)
       expect(page.reload.slug).to eq('about')
     end
   end
