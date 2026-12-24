@@ -1,11 +1,16 @@
 # frozen_string_literal: true
 
-class Subsite < ApplicationRecord
+class Subsite < ApplicationRecord # rubocop:disable Metrics/ClassLength
   include Translatable
 
   # Used for subsite keys and page slugs. KEY_PATTERN is unanchored for use in route constraints.
   KEY_PATTERN = /[a-z0-9]+(?:[-_][a-z0-9]+)*/
   KEY_FORMAT = /\A#{KEY_PATTERN.source}\z/
+
+  # Keys that would collide with routes:
+  #   new - the /admin/subsites/new route
+  #   the others - top-level routes (/admin, /api, /rails, /resque, /up, /users), which are matched before /:subsite_key
+  RESERVED_KEYS = %w[admin api new rails resque up users].freeze
 
   translates :title, :description
 
@@ -23,7 +28,7 @@ class Subsite < ApplicationRecord
   # Optional page rendered at /:locale/:subsite_key. Without one, the subsite's search page is rendered there.
   belongs_to :home_page, class_name: 'SubsitePage', optional: true
 
-  validates :key, presence: true, uniqueness: true, format: { with: KEY_FORMAT }
+  validates :key, presence: true, uniqueness: true, format: { with: KEY_FORMAT }, exclusion: { in: RESERVED_KEYS }
   validate :default_locale_title_present
   validate :search_filters_shape
   validate :home_page_belongs_to_subsite
